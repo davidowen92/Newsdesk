@@ -1,8 +1,8 @@
 {
   "edition": "2026-12-05-evening",
-  "generated_at": "2026-12-05T19:01:15.592Z",
+  "generated_at": "2026-12-05T22:55:05.751Z",
   "feeds": 32,
-  "items": 1220,
+  "items": 1298,
   "stories": 90,
   "markets_ok": 14,
   "markets_total": 15,
@@ -10,16 +10,8 @@
     {
       "feed": "engineeringnews",
       "error": "Status code 403"
-    },
-    {
-      "feed": "gn-times-uk",
-      "error": "Status code 429"
-    },
-    {
-      "feed": "gn-sa-listed-prop",
-      "error": "Status code 429"
     }
   ],
   "summariser": "extractive",
-  "duration_ms": 4899
+  "duration_ms": 4948
 }
