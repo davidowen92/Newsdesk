@@ -1,8 +1,8 @@
 {
-  "edition": "2026-12-08-morning",
-  "generated_at": "2026-12-08T05:31:38.190Z",
+  "edition": "2026-12-08-midday",
+  "generated_at": "2026-12-08T16:29:29.544Z",
   "feeds": 32,
-  "items": 900,
+  "items": 1339,
   "stories": 90,
   "markets_ok": 14,
   "markets_total": 15,
@@ -12,22 +12,10 @@
       "error": "Status code 403"
     },
     {
-      "feed": "gn-reuters-markets",
-      "error": "Status code 429"
-    },
-    {
-      "feed": "gn-us",
-      "error": "Status code 429"
-    },
-    {
-      "feed": "gn-middleeast",
-      "error": "Status code 429"
-    },
-    {
-      "feed": "gn-sa-listed-prop",
+      "feed": "gn-businessday-sa",
       "error": "Status code 429"
     }
   ],
   "summariser": "extractive",
-  "duration_ms": 5461
+  "duration_ms": 6159
 }
