@@ -1,8 +1,8 @@
 {
-  "edition": "2026-12-09-morning",
-  "generated_at": "2026-12-09T02:16:25.790Z",
+  "edition": "2026-12-09-evening",
+  "generated_at": "2026-12-09T18:46:29.588Z",
   "feeds": 32,
-  "items": 1186,
+  "items": 1321,
   "stories": 90,
   "markets_ok": 14,
   "markets_total": 15,
@@ -12,26 +12,14 @@
       "error": "Status code 403"
     },
     {
-      "feed": "gn-china",
+      "feed": "gn-middleeast",
       "error": "Status code 429"
     },
     {
-      "feed": "gn-us",
-      "error": "Status code 429"
-    },
-    {
-      "feed": "gn-uk-cre-dev",
-      "error": "Status code 429"
-    },
-    {
-      "feed": "gn-uk-cre-invest",
-      "error": "Status code 429"
-    },
-    {
-      "feed": "gn-bisnow-uk",
+      "feed": "gn-sa-cre",
       "error": "Status code 429"
     }
   ],
   "summariser": "extractive",
-  "duration_ms": 5018
+  "duration_ms": 5370
 }
