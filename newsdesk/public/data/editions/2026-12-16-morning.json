@@ -1,7 +1,7 @@
 {
   "id": "2026-12-16-morning",
   "label": "Morning",
-  "created_at": "2026-12-16T04:54:40.564Z",
+  "created_at": "2026-12-16T07:51:35.789Z",
   "ukDate": "2026-12-16",
   "story_count": 90,
   "executiveSummary": [
@@ -23,6 +23,20 @@
       ],
       "status": "ONGOING",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdVM1LUlWSl80UWJTTjZsby1STVhmQzhkcFhveXRjcFJFRkE0MmVzWEM0VzZtSEpLMWtlWHRVOHZUczlGa09YRkd5RDlYNmtLYmFCLWd6ZXhSV1JjQnd6T3pjc21WZGpHVlJkdllvVlZxNndOajNPbXFuQ0Z2YWp1NDFPNnJYNDVJX2htbWFMbE4?oc=5"
+    },
+    {
+      "title": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
+      "source": "Bloomberg",
+      "tone": "negative",
+      "flags": [
+        {
+          "id": "distress",
+          "label": "DISTRESS",
+          "tone": "negative"
+        }
+      ],
+      "status": "NEW",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5"
     },
     {
       "title": "Canyon Partners Real Estate Provides $90.3M Senior Loan to Refinance Miami Office Campus",
@@ -79,31 +93,39 @@
       ],
       "status": "ONGOING",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjNvRHhXc2hSazN2Vnl6dlZTc0N3Y0pKS2x6cGN1WndZbEh0a092YVpxR3NHYjJybnhqekJ1NUllcUtfcFNyS0hSMl9OTEF3T211QnRWc2tmRkpBeVZHbFJuRTRKM3FwRkUzVnhySk9HSjhBYU9VLTFFcWtwT0VkX05DSTBYYzVob3Y3aThobmVBSTQ3TVRhdE0ySEVTSHd4bjJSUG9qNVlTbF9aem1ZUUhPdkI?oc=5"
-    },
-    {
-      "title": "Halford signs 777,500 sq ft pre-lease at SEGRO Park Coventry",
-      "source": "Property Week",
-      "tone": "neutral",
-      "flags": [
-        {
-          "id": "big-let",
-          "label": "10k+ SQ FT LET",
-          "tone": "neutral"
-        },
-        {
-          "id": "reit",
-          "label": "REIT UPDATE",
-          "tone": "neutral"
-        }
-      ],
-      "status": "ONGOING",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbTNuYWVQSmdZb1hmM29wdDlYRGtsenpWWGo1Zlcya01jSHRlTkZlQm4xQzN4Sk5Qb2pIN3IxTzdSOHNGS1ByZXQ2d1A5RUdTMW5NVFpKcUZHb3FSWHFyRDlyT1gwRE1RNDFKZlRmT1RCeUdfUVZaSHRwbGpPdjlHa0gzbWRibFJMdVZuMGtVcDBfczRUWXdQTw?oc=5"
     }
   ],
   "sections": {
     "uk": {
       "title": "United Kingdom",
       "stories": [
+        {
+          "id": "4e5e39f552b9a6ce",
+          "title": "Banks are booming, fears are mounting",
+          "url": "https://www.ft.com/content/d9ca4b76-1cea-4f1c-abda-89548599f792?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-16T05:00:25.000Z",
+          "snippet": "Higher interest rates and mounting economic and cyber risks threaten to end a ‘Goldilocks’ era for lenders",
+          "score": 32,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "6391251b6f60a72a",
+          "cluster_id": "6f3f47338e42",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/d9ca4b76-1cea-4f1c-abda-89548599f792?syn-25a6b1a6=1"
+            }
+          ],
+          "summary": "Higher interest rates and mounting economic and cyber risks threaten to end a ‘Goldilocks’ era for lenders…",
+          "status": "NEW"
+        },
         {
           "id": "062f7a2d9b4f765e",
           "title": "Scottish government rejects Burnham’s draft plan to fund BBC",
@@ -115,7 +137,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T20:18:51.000Z",
           "snippet": "SNP administration says it would oppose the proposal to finance the broadcaster through a levy on council tax bills",
-          "score": 29.2,
+          "score": 28.3,
           "flags": [
             {
               "id": "distress",
@@ -139,38 +161,31 @@
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
-          "id": "fbebf6d65c657905",
-          "title": "Trump’s Triumphal Arch is a matter of life or death, administration says",
-          "url": "https://www.ft.com/content/33689aa8-7853-4079-9ace-96b1da4626ed?syn-25a6b1a6=1",
+          "id": "45402057f93249ca",
+          "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+          "url": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
           "source": "Financial Times",
           "section": "uk",
           "subsection": "business",
           "geo": "uk",
           "feedWeight": 8,
-          "published_at": "2026-12-15T19:45:11.000Z",
-          "snippet": "Justice department argues that 250ft-high project is a ‘military and national security emergency’",
-          "score": 29,
-          "flags": [
-            {
-              "id": "distress",
-              "label": "DISTRESS",
-              "tone": "negative"
-            }
-          ],
-          "tone": "negative",
-          "content_hash": "515c24b8839f6b25",
-          "cluster_id": "bfaaee11a5bf",
+          "published_at": "2026-12-16T05:00:14.000Z",
+          "snippet": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
+          "score": 27,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "ef9187868c83d706",
+          "cluster_id": "b034c43030c5",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
               "source": "Financial Times",
-              "url": "https://www.ft.com/content/33689aa8-7853-4079-9ace-96b1da4626ed?syn-25a6b1a6=1"
+              "url": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1"
             }
           ],
-          "summary": "Justice department argues that 250ft-high project is a ‘military and national security emergency’…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
+          "summary": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs…",
+          "status": "NEW"
         },
         {
           "id": "65370b326e233c71",
@@ -260,39 +275,44 @@
     },
     "sa": {
       "title": "South Africa",
-      "stories": [
-        {
-          "id": "23f02abb02c4b3d7",
-          "title": "Africa must compete harder for Gulf capital",
-          "url": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/africa-must-compete-harder-for-gulf-capital/",
-          "source": "Moneyweb",
-          "section": "sa",
-          "subsection": "economy",
-          "geo": "sa",
-          "feedWeight": 7,
-          "published_at": "2026-12-16T02:00:29.000Z",
-          "snippet": "Geopolitical instability is reshaping Gulf investment priorities, forcing African economies to compete harder with bankable projects and stronger investment environments.",
-          "score": 23,
-          "flags": [],
-          "tone": "positive",
-          "content_hash": "c4dc3a73876689d9",
-          "cluster_id": "ef9712a2a1b1",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Moneyweb",
-              "url": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/africa-must-compete-harder-for-gulf-capital/"
-            }
-          ],
-          "summary": "Geopolitical instability is reshaping Gulf investment priorities, forcing African economies to compete harder with bankable projects and stronger investment environments.",
-          "status": "NEW"
-        }
-      ]
+      "stories": []
     },
     "global": {
       "title": "Global News",
       "stories": [
+        {
+          "id": "d3b3488b489c7cf8",
+          "title": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5",
+          "source": "Bloomberg",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2026-12-16T03:33:00.000Z",
+          "snippet": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default Bloomberg",
+          "score": 38.9,
+          "flags": [
+            {
+              "id": "distress",
+              "label": "DISTRESS",
+              "tone": "negative"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "dcdd85f5c1e1051e",
+          "cluster_id": "65f3bb979e68",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5"
+            }
+          ],
+          "summary": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default Bloomberg…",
+          "status": "NEW"
+        },
         {
           "id": "548ce69946a277a1",
           "title": "Distressed Debt Funds Are Gearing Up for Once-in-Career Bonanza",
@@ -304,7 +324,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-15T12:00:01.000Z",
           "snippet": "Distressed Debt Funds Are Gearing Up for Once-in-Career Bonanza Bloomberg",
-          "score": 32.9,
+          "score": 32.3,
           "flags": [
             {
               "id": "distress",
@@ -338,7 +358,7 @@
           "feedWeight": 5,
           "published_at": "2026-12-15T22:35:05.000Z",
           "snippet": "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 points. Moomoo",
-          "score": 29,
+          "score": 28,
           "flags": [],
           "tone": "neutral",
           "content_hash": "fa7369996e1f669f",
@@ -366,7 +386,7 @@
           "feedWeight": 5,
           "published_at": "2026-12-16T00:19:36.000Z",
           "snippet": "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs The Boar",
-          "score": 27.8,
+          "score": 26.6,
           "flags": [],
           "tone": "neutral",
           "content_hash": "a2bec6c202c228e7",
@@ -380,6 +400,34 @@
             }
           ],
           "summary": "Bank of England raises interest rates to 4% as Middle East conflict pushes up energy costs The Boar…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-16T04:54:40.564Z"
+        },
+        {
+          "id": "b7cf9088770f0551",
+          "title": "IMF approves release of $900 million for Argentina, urges global debt market return",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR21KN0lDS2lKTmFwXzRQWjFIUmluVTJFbUs2NE1JOFpRR2pPTEZJcUxtWEV0VzMxa0kwVVVLMEs5SGd2ZEdobjI3RGFTTDhXRm9yOFQyaGRhZmVEQnFBY3lNVlFyTUFHU29hcEs0X3FVb05Va1NxeVlaaTZoWGxHZ2stM3pHU3pJcGpF?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2026-12-16T01:44:33.000Z",
+          "snippet": "IMF approves release of $900 million for Argentina, urges global debt market return Reuters",
+          "score": 23.1,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "45e8db2f691d27b7",
+          "cluster_id": "24b81b559d88",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR21KN0lDS2lKTmFwXzRQWjFIUmluVTJFbUs2NE1JOFpRR2pPTEZJcUxtWEV0VzMxa0kwVVVLMEs5SGd2ZEdobjI3RGFTTDhXRm9yOFQyaGRhZmVEQnFBY3lNVlFyTUFHU29hcEs0X3FVb05Va1NxeVlaaTZoWGxHZ2stM3pHU3pJcGpF?oc=5"
+            }
+          ],
+          "summary": "IMF approves release of $900 million for Argentina, urges global debt market return Reuters…",
           "status": "NEW"
         },
         {
@@ -393,7 +441,7 @@
           "feedWeight": 5,
           "published_at": "2026-12-16T02:25:46.000Z",
           "snippet": "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets FXStreet",
-          "score": 25,
+          "score": 22.4,
           "flags": [],
           "tone": "positive",
           "content_hash": "33c2238fcbf67d77",
@@ -413,116 +461,8 @@
             }
           ],
           "summary": "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets FXStreet…",
-          "status": "NEW"
-        },
-        {
-          "id": "58fd0b3304363fc7",
-          "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-          "source": "Reuters",
-          "section": "global",
-          "subsection": "markets",
-          "geo": "global",
-          "feedWeight": 7,
-          "published_at": "2026-12-16T02:07:14.000Z",
-          "snippet": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl Reuters",
-          "score": 23,
-          "flags": [],
-          "tone": "negative",
-          "content_hash": "85e79cc19d7d73eb",
-          "cluster_id": "47fad72dd0bb",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5"
-            }
-          ],
-          "summary": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl Reuters…",
-          "status": "NEW"
-        },
-        {
-          "id": "a6d95204d8b99bbf",
-          "title": "US Federal Reserve raises interest rates by 0.25 percentage points",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWpncFBQcTB2WEdyWV9VMmNvWl9VYXU1TGRvR192c0YxTXdwSHlaWTduZ2JlSmwyVDZReVc4N1IwM0lUejRwcmhoRjdPQUpGd3J6NEhZTDExS2Itdk1pc3QxRC1OTmMxMkRpREZEY0ZkM1Q2OUVCRS1iY3RSR2plUEpXV0x2Qk9JM2NIRkRFNEpOT0MyLW5J?oc=5",
-          "source": "News On AIR",
-          "section": "global",
-          "subsection": "us",
-          "geo": "us",
-          "feedWeight": 5,
-          "published_at": "2026-12-15T21:11:46.000Z",
-          "snippet": "US Federal Reserve raises interest rates by 0.25 percentage points News On AIR",
-          "score": 22.5,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "4769887afc8305bd",
-          "cluster_id": "57bac68494a9",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "News On AIR",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWpncFBQcTB2WEdyWV9VMmNvWl9VYXU1TGRvR192c0YxTXdwSHlaWTduZ2JlSmwyVDZReVc4N1IwM0lUejRwcmhoRjdPQUpGd3J6NEhZTDExS2Itdk1pc3QxRC1OTmMxMkRpREZEY0ZkM1Q2OUVCRS1iY3RSR2plUEpXV0x2Qk9JM2NIRkRFNEpOT0MyLW5J?oc=5"
-            }
-          ],
-          "summary": "US Federal Reserve raises interest rates by 0.25 percentage points News On AIR…",
           "status": "ONGOING",
-          "first_seen": "2026-12-12T03:54:31.847Z"
-        },
-        {
-          "id": "992475ff3d23af63",
-          "title": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
-          "source": "Bloomberg",
-          "section": "global",
-          "subsection": "markets",
-          "geo": "global",
-          "feedWeight": 7,
-          "published_at": "2026-12-15T23:30:11.000Z",
-          "snippet": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace Bloomberg",
-          "score": 22.4,
-          "flags": [],
-          "tone": "negative",
-          "content_hash": "9375155564b77f7d",
-          "cluster_id": "15c36314dfe1",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5"
-            }
-          ],
-          "summary": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace Bloomberg…",
-          "status": "NEW"
-        },
-        {
-          "id": "9b7186be2f9c6779",
-          "title": "Core PPI Rise Keeps Federal Reserve Rate Hike in Play for January",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEpDbk9BUDdsTndEX1RrM3hGcUJfYlB3b0N3ZWwzc1NFLUtlX1Z1SWRRbnFUZXpJV2xpQTc5RXJyUmtVcHdiSWpHQnlOaUdORWEwRU1oZ21lUU1GeHJnTmdscUVQS1RCVWY3N2JHSEhCYzRJci1YTlk1b05fSkxRZDlZMExHdEs4MDFwU2d6VDIwamg2YlFQdQ?oc=5",
-          "source": "gadget.qoo10.co.id",
-          "section": "global",
-          "subsection": "us",
-          "geo": "us",
-          "feedWeight": 5,
-          "published_at": "2026-12-15T20:43:50.000Z",
-          "snippet": "Core PPI Rise Keeps Federal Reserve Rate Hike in Play for January gadget.qoo10.co.id",
-          "score": 22.3,
-          "flags": [],
-          "tone": "positive",
-          "content_hash": "f5a35f32a997b395",
-          "cluster_id": "c6a3109d31f2",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "gadget.qoo10.co.id",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEpDbk9BUDdsTndEX1RrM3hGcUJfYlB3b0N3ZWwzc1NFLUtlX1Z1SWRRbnFUZXpJV2xpQTc5RXJyUmtVcHdiSWpHQnlOaUdORWEwRU1oZ21lUU1GeHJnTmdscUVQS1RCVWY3N2JHSEhCYzRJci1YTlk1b05fSkxRZDlZMExHdEs4MDFwU2d6VDIwamg2YlFQdQ?oc=5"
-            }
-          ],
-          "summary": "Core PPI Rise Keeps Federal Reserve Rate Hike in Play for January gadget.qoo10.co.id…",
-          "status": "NEW"
+          "first_seen": "2026-12-16T04:54:40.564Z"
         }
       ]
     },
@@ -579,7 +519,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T13:30:00.000Z",
           "snippet": "Canyon Partners Real Estate Provides $90.3M Senior Loan to Refinance Miami Office Campus PR Newswire",
-          "score": 37.2,
+          "score": 36.6,
           "flags": [
             {
               "id": "refi",
@@ -613,7 +553,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-15T20:28:58.000Z",
           "snippet": "News | Distressed office sales could reshape Philadelphia’s leasing competition CoStar",
-          "score": 35.3,
+          "score": 34.3,
           "flags": [
             {
               "id": "distress",
@@ -647,7 +587,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T12:07:01.000Z",
           "snippet": "$733 Billion in Commercial Real Estate Debt Comes Due in 2027: 2 Fortress REITs Built to Profit (and Continue Raising Their Dividends). The Motley Fool",
-          "score": 34.9,
+          "score": 34.3,
           "flags": [
             {
               "id": "reit",
@@ -681,7 +621,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-14T16:28:46.000Z",
           "snippet": "Halford signs 777,500 sq ft pre-lease at SEGRO Park Coventry Property Week",
-          "score": 32.3,
+          "score": 32.1,
           "flags": [
             {
               "id": "big-let",
@@ -708,6 +648,40 @@
           "summary": "Halford signs 777,500 sq ft pre-lease at SEGRO Park Coventry Property Week…",
           "status": "ONGOING",
           "first_seen": "2026-12-14T22:14:23.754Z"
+        },
+        {
+          "id": "1697a75a75fc8c1e",
+          "title": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iT1FuTkFac3paaUJ5bGVsLUtmdVlWMXJNcG85RTliMzl1Q2FOSzM3UGlMd0tuQ1licl9ITGNQMEVmajc2QTNPS3lodnJ4ekNjQ2FMVEhDLUFZdlluQVBPX0l1aGt2c0FG?oc=5",
+          "source": "Motor1.com",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-16T05:39:57.000Z",
+          "snippet": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars Motor1.com",
+          "score": 31,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "29190cb7cb9c9d2a",
+          "cluster_id": "7a5b8ef3676a",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Motor1.com",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iT1FuTkFac3paaUJ5bGVsLUtmdVlWMXJNcG85RTliMzl1Q2FOSzM3UGlMd0tuQ1licl9ITGNQMEVmajc2QTNPS3lodnJ4ekNjQ2FMVEhDLUFZdlluQVBPX0l1aGt2c0FG?oc=5"
+            }
+          ],
+          "summary": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars Motor1.com…",
+          "status": "ONGOING",
+          "first_seen": "2026-06-03T07:50:52.500Z"
         },
         {
           "id": "5a5b3402b79b3edc",
@@ -744,16 +718,16 @@
           "first_seen": "2026-12-14T22:14:23.754Z"
         },
         {
-          "id": "1cb1e2a521d4a6f9",
-          "title": "IND vs SL, 2nd ODI: Gambhir's India look to save series in Virat Kohli's fortress",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSFM1dkktUkFFcXBFY0swenczMTNhSHY0OFNoX3dJUFVUUXd1eEJ6cllMVldKbmE5d3FlamtNa04tOXpKNUlpWEpPdzVoUDIyUUVrOWlfYXlVN080bUZ4cG1NTzM0SGVsWjhUNHBOU1MyNTJjWmp6S1pHQlBsbXgyd1VaOFZNSnFiVllqWktPQng1ZVNJN2FTZUZOOVlUeXpoaWtjMGNNaFBISy02SElwcXJJeU0yQlZEYlJ3UXZlaVpEYzVuY2IyQVFBcS1yNzZYRTR1eUY4bXF0UkdT0gHiAUFVX3lxTFBJUnF2N1gydUJBRlphbmFLbHNTVm9qQjA0WG5kRloxVEhfX2UtOUZaVjI3S09pdUdiM1lHRkRfQWhfTTZ0b25jam50NE9fcUNNSUpRM0Vqa1lVTHRjOEd0RzhJRFNleFh6eEZZZVo2YTdiNDNfbU1SQTM0U1dZaWdhemg2VTFFMVVORDZ5OU1CZ1FjdkhPeWJzMEtvTWdhaHZZSWJMdTJhMkxyMzY0ZnpqOU5LOVRpS3NFbk04Y09tenhtcXMyalI5WUdRYVRHOHZQTjRvSElSNXhndG9qLVhxdlE?oc=5",
-          "source": "India Today",
+          "id": "16108a873fb3f128",
+          "title": "Fortress raids Nuveen again with Asia wealth head hire",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbW9xZG5VVkRqU0tCOGJyMS16d05tZlplaGlfZjNZLVcyYVdzOVhIRlhuVk5ONVRLWlc4VjdRcGRLWUtGbk45VGNhTmZGcTJtZUkxQlpXS1JyZFlJOW15eXpzWnlJYXowdnRhNnFwMjJsZHRxaTQtcV90OU1yQXl3S3hRVHl0ZUVHUFprOWI0MXBleEdhRUpESGpn?oc=5",
+          "source": "Citywire",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-16T02:00:58.000Z",
-          "snippet": "IND vs SL, 2nd ODI: Gambhir's India look to save series in Virat Kohli's fortress India Today",
+          "published_at": "2026-12-16T05:18:36.000Z",
+          "snippet": "Fortress raids Nuveen again with Asia wealth head hire Citywire",
           "score": 30,
           "flags": [
             {
@@ -762,32 +736,32 @@
               "tone": "neutral"
             }
           ],
-          "tone": "neutral",
-          "content_hash": "13eb4f3b5aba5271",
-          "cluster_id": "956e9a884c41",
+          "tone": "positive",
+          "content_hash": "2bc02c478632a3c6",
+          "cluster_id": "64375728cc10",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "India Today",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSFM1dkktUkFFcXBFY0swenczMTNhSHY0OFNoX3dJUFVUUXd1eEJ6cllMVldKbmE5d3FlamtNa04tOXpKNUlpWEpPdzVoUDIyUUVrOWlfYXlVN080bUZ4cG1NTzM0SGVsWjhUNHBOU1MyNTJjWmp6S1pHQlBsbXgyd1VaOFZNSnFiVllqWktPQng1ZVNJN2FTZUZOOVlUeXpoaWtjMGNNaFBISy02SElwcXJJeU0yQlZEYlJ3UXZlaVpEYzVuY2IyQVFBcS1yNzZYRTR1eUY4bXF0UkdT0gHiAUFVX3lxTFBJUnF2N1gydUJBRlphbmFLbHNTVm9qQjA0WG5kRloxVEhfX2UtOUZaVjI3S09pdUdiM1lHRkRfQWhfTTZ0b25jam50NE9fcUNNSUpRM0Vqa1lVTHRjOEd0RzhJRFNleFh6eEZZZVo2YTdiNDNfbU1SQTM0U1dZaWdhemg2VTFFMVVORDZ5OU1CZ1FjdkhPeWJzMEtvTWdhaHZZSWJMdTJhMkxyMzY0ZnpqOU5LOVRpS3NFbk04Y09tenhtcXMyalI5WUdRYVRHOHZQTjRvSElSNXhndG9qLVhxdlE?oc=5"
+              "source": "Citywire",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbW9xZG5VVkRqU0tCOGJyMS16d05tZlplaGlfZjNZLVcyYVdzOVhIRlhuVk5ONVRLWlc4VjdRcGRLWUtGbk45VGNhTmZGcTJtZUkxQlpXS1JyZFlJOW15eXpzWnlJYXowdnRhNnFwMjJsZHRxaTQtcV90OU1yQXl3S3hRVHl0ZUVHUFprOWI0MXBleEdhRUpESGpn?oc=5"
             }
           ],
-          "summary": "IND vs SL, 2nd ODI: Gambhir's India look to save series in Virat Kohli's fortress India Today…",
+          "summary": "Fortress raids Nuveen again with Asia wealth head hire Citywire…",
           "status": "NEW"
         },
         {
-          "id": "724c566202c0932c",
-          "title": "Haengchon-dong, home to the Hanyangdoseong Fortress Wall, to be redeveloped into a 23-story residential complex",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1RU5meE9ZaXF4XzBPNGFMSVhabnYtOU03WDNIbGc2NVFrVHNJeGdoNV9hdDVOLWtsNDJadDh3TFZpQmxmaDJpRU8wS0UzRGpXSU5CcmxxamxIaFRWVnFVZnRn?oc=5",
-          "source": "재경일보",
+          "id": "7dadd0719e4d19b4",
+          "title": "Parkville Board to revisit Redefine Route 9 project design plans",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSER0VjZJTmxJOTVZYjNuaHFQb1dCWE1IZ1pIS3dyRzlObHp4dVhlWDRIRVR3azk0NUdCYTlsbDg0ZGJlYVdNTkdaTVl1RWp6cWxobEw3Y2pOMlh5eTJkOWZKalhhZUZaSW8wSklickFXdkNiYXFNMEpaWFkydkxQNl83WlNJMWw4X3FzVTNSamkxR3fSAZgBQVVfeXFMTVlIY0JIb3pybUtWcS1nU1NfYTBRaE4xQkYwVGo3TXdJZ0xRUGZ1OVpVMVZZTFhGTFBaOGpJeTRSRTQ5OV94WDlneXJaRHhSVVVPZTRmV3lWeTI1aVpkRXhDMEJWODJLS1JjNFFGaW5kLVBNa1I0bVY2ZThkLUkxd2R6bDY0NzkwRE8zMDNGZmRjNU1RY2RRcGQ?oc=5",
+          "source": "FOX4KC.com",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-16T03:25:06.000Z",
-          "snippet": "Haengchon-dong, home to the Hanyangdoseong Fortress Wall, to be redeveloped into a 23-story residential complex 재경일보",
-          "score": 30,
+          "published_at": "2026-12-16T04:08:17.000Z",
+          "snippet": "Parkville Board to revisit Redefine Route 9 project design plans FOX4KC.com",
+          "score": 29.1,
           "flags": [
             {
               "id": "reit",
@@ -796,18 +770,58 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "35968f7cef41b72a",
-          "cluster_id": "8e7a2b2de967",
+          "content_hash": "601e27abee54304f",
+          "cluster_id": "2c5bc20d94e9",
+          "duplicate_count": 2,
+          "also_in": [
+            "Yahoo"
+          ],
+          "all_links": [
+            {
+              "source": "FOX4KC.com",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSER0VjZJTmxJOTVZYjNuaHFQb1dCWE1IZ1pIS3dyRzlObHp4dVhlWDRIRVR3azk0NUdCYTlsbDg0ZGJlYVdNTkdaTVl1RWp6cWxobEw3Y2pOMlh5eTJkOWZKalhhZUZaSW8wSklickFXdkNiYXFNMEpaWFkydkxQNl83WlNJMWw4X3FzVTNSamkxR3fSAZgBQVVfeXFMTVlIY0JIb3pybUtWcS1nU1NfYTBRaE4xQkYwVGo3TXdJZ0xRUGZ1OVpVMVZZTFhGTFBaOGpJeTRSRTQ5OV94WDlneXJaRHhSVVVPZTRmV3lWeTI1aVpkRXhDMEJWODJLS1JjNFFGaW5kLVBNa1I0bVY2ZThkLUkxd2R6bDY0NzkwRE8zMDNGZmRjNU1RY2RRcGQ?oc=5"
+            },
+            {
+              "source": "Yahoo",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT0JtaGEyWmhFSDZVRWt6MHVtelRYNWtzblJWeWNJd25zS2VCa1ZMeHlSRDZHUWI5aFhUbmxfN0dwVlBna3hwQTdoVXZ1Z2gycG1fbDcxTmVWN2wyM1Uxc3doX2JtRTN2eG0xdUhlYlZva1VlMlBaWWVqY0lHaXRpeWp6MkYwb0EwYkMwaDA1bGs?oc=5"
+            }
+          ],
+          "summary": "Parkville Board to revisit Redefine Route 9 project design plans FOX4KC.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "f7669a3fce6d089e",
+          "title": "British Land’s Portfolio Split Puts Leasing and Valuations Under Review (LSE:BLND)",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnpHVzRLT1R4a2dSY0N0aGlodHlvdnJueklrQXlkenFxME56U2lpOU5DSEFrZzBvSVVVWjh3LXZVem9BVG5PY2JvLUE0ZGlwZnJpR2JWTXVEUmp5eGQtZEEzd2hKODJaeEpHVXhVSkNMYXdTTmhyZ3hBQ2FMZjR4bFpNX3BpcWJVUklzX1JZZGRpdzFnWkdVTFZ0YnhFUWZ3QllhVERXdnBVQW1CRndwSlJTbzh6eFcw?oc=5",
+          "source": "kalkine.co.uk",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-14T12:14:00.000Z",
+          "snippet": "British Land’s Portfolio Split Puts Leasing and Valuations Under Review (LSE:BLND) kalkine.co.uk",
+          "score": 29,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "1ebb74195544c530",
+          "cluster_id": "93f890fe9c6b",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "재경일보",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1RU5meE9ZaXF4XzBPNGFMSVhabnYtOU03WDNIbGc2NVFrVHNJeGdoNV9hdDVOLWtsNDJadDh3TFZpQmxmaDJpRU8wS0UzRGpXSU5CcmxxamxIaFRWVnFVZnRn?oc=5"
+              "source": "kalkine.co.uk",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnpHVzRLT1R4a2dSY0N0aGlodHlvdnJueklrQXlkenFxME56U2lpOU5DSEFrZzBvSVVVWjh3LXZVem9BVG5PY2JvLUE0ZGlwZnJpR2JWTXVEUmp5eGQtZEEzd2hKODJaeEpHVXhVSkNMYXdTTmhyZ3hBQ2FMZjR4bFpNX3BpcWJVUklzX1JZZGRpdzFnWkdVTFZ0YnhFUWZ3QllhVERXdnBVQW1CRndwSlJTbzh6eFcw?oc=5"
             }
           ],
-          "summary": "Haengchon-dong, home to the Hanyangdoseong Fortress Wall, to be redeveloped into a 23-story residential complex 재경일보…",
-          "status": "NEW"
+          "summary": "British Land’s Portfolio Split Puts Leasing and Valuations Under Review (LSE:BLND) kalkine.co.uk…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-14T22:14:23.754Z"
         },
         {
           "id": "527910b685f266a0",
@@ -820,7 +834,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-15T13:59:42.000Z",
           "snippet": "Lendlease signs ULaw for 107,000 sq ft letting in Stratford Cross Property Week",
-          "score": 29.4,
+          "score": 28.7,
           "flags": [
             {
               "id": "big-let",
@@ -865,7 +879,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T20:44:51.000Z",
           "snippet": "Administration List Editorial Administration List",
-          "score": 29.4,
+          "score": 28.4,
           "flags": [
             {
               "id": "distress",
@@ -889,17 +903,17 @@
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
-          "id": "f7669a3fce6d089e",
-          "title": "British Land’s Portfolio Split Puts Leasing and Valuations Under Review (LSE:BLND)",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnpHVzRLT1R4a2dSY0N0aGlodHlvdnJueklrQXlkenFxME56U2lpOU5DSEFrZzBvSVVVWjh3LXZVem9BVG5PY2JvLUE0ZGlwZnJpR2JWTXVEUmp5eGQtZEEzd2hKODJaeEpHVXhVSkNMYXdTTmhyZ3hBQ2FMZjR4bFpNX3BpcWJVUklzX1JZZGRpdzFnWkdVTFZ0YnhFUWZ3QllhVERXdnBVQW1CRndwSlJTbzh6eFcw?oc=5",
-          "source": "kalkine.co.uk",
+          "id": "724c566202c0932c",
+          "title": "Haengchon-dong, home to the Hanyangdoseong Fortress Wall, to be redeveloped into a 23-story residential complex",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1RU5meE9ZaXF4XzBPNGFMSVhabnYtOU03WDNIbGc2NVFrVHNJeGdoNV9hdDVOLWtsNDJadDh3TFZpQmxmaDJpRU8wS0UzRGpXSU5CcmxxamxIaFRWVnFVZnRn?oc=5",
+          "source": "재경일보",
           "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-14T12:14:00.000Z",
-          "snippet": "British Land’s Portfolio Split Puts Leasing and Valuations Under Review (LSE:BLND) kalkine.co.uk",
-          "score": 29,
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-16T03:25:06.000Z",
+          "snippet": "Haengchon-dong, home to the Hanyangdoseong Fortress Wall, to be redeveloped into a 23-story residential complex 재경일보",
+          "score": 27.8,
           "flags": [
             {
               "id": "reit",
@@ -908,19 +922,19 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "1ebb74195544c530",
-          "cluster_id": "93f890fe9c6b",
+          "content_hash": "35968f7cef41b72a",
+          "cluster_id": "8e7a2b2de967",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "kalkine.co.uk",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNnpHVzRLT1R4a2dSY0N0aGlodHlvdnJueklrQXlkenFxME56U2lpOU5DSEFrZzBvSVVVWjh3LXZVem9BVG5PY2JvLUE0ZGlwZnJpR2JWTXVEUmp5eGQtZEEzd2hKODJaeEpHVXhVSkNMYXdTTmhyZ3hBQ2FMZjR4bFpNX3BpcWJVUklzX1JZZGRpdzFnWkdVTFZ0YnhFUWZ3QllhVERXdnBVQW1CRndwSlJTbzh6eFcw?oc=5"
+              "source": "재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1RU5meE9ZaXF4XzBPNGFMSVhabnYtOU03WDNIbGc2NVFrVHNJeGdoNV9hdDVOLWtsNDJadDh3TFZpQmxmaDJpRU8wS0UzRGpXSU5CcmxxamxIaFRWVnFVZnRn?oc=5"
             }
           ],
-          "summary": "British Land’s Portfolio Split Puts Leasing and Valuations Under Review (LSE:BLND) kalkine.co.uk…",
+          "summary": "Haengchon-dong, home to the Hanyangdoseong Fortress Wall, to be redeveloped into a 23-story residential complex 재경일보…",
           "status": "ONGOING",
-          "first_seen": "2026-12-14T22:14:23.754Z"
+          "first_seen": "2026-12-16T04:54:40.564Z"
         },
         {
           "id": "69208941f99b3cf9",
@@ -933,7 +947,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T23:10:11.000Z",
           "snippet": "Amanah urged to redefine Islamic identity ahead of GE16 NST Online",
-          "score": 28.3,
+          "score": 27.2,
           "flags": [
             {
               "id": "reit",
@@ -957,6 +971,40 @@
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
+          "id": "1cb1e2a521d4a6f9",
+          "title": "IND vs SL, 2nd ODI: Gambhir's India look to save series in Virat Kohli's fortress",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSFM1dkktUkFFcXBFY0swenczMTNhSHY0OFNoX3dJUFVUUXd1eEJ6cllMVldKbmE5d3FlamtNa04tOXpKNUlpWEpPdzVoUDIyUUVrOWlfYXlVN080bUZ4cG1NTzM0SGVsWjhUNHBOU1MyNTJjWmp6S1pHQlBsbXgyd1VaOFZNSnFiVllqWktPQng1ZVNJN2FTZUZOOVlUeXpoaWtjMGNNaFBISy02SElwcXJJeU0yQlZEYlJ3UXZlaVpEYzVuY2IyQVFBcS1yNzZYRTR1eUY4bXF0UkdT0gHiAUFVX3lxTFBJUnF2N1gydUJBRlphbmFLbHNTVm9qQjA0WG5kRloxVEhfX2UtOUZaVjI3S09pdUdiM1lHRkRfQWhfTTZ0b25jam50NE9fcUNNSUpRM0Vqa1lVTHRjOEd0RzhJRFNleFh6eEZZZVo2YTdiNDNfbU1SQTM0U1dZaWdhemg2VTFFMVVORDZ5OU1CZ1FjdkhPeWJzMEtvTWdhaHZZSWJMdTJhMkxyMzY0ZnpqOU5LOVRpS3NFbk04Y09tenhtcXMyalI5WUdRYVRHOHZQTjRvSElSNXhndG9qLVhxdlE?oc=5",
+          "source": "India Today",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-16T02:00:58.000Z",
+          "snippet": "IND vs SL, 2nd ODI: Gambhir's India look to save series in Virat Kohli's fortress India Today",
+          "score": 27.2,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "13eb4f3b5aba5271",
+          "cluster_id": "956e9a884c41",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "India Today",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSFM1dkktUkFFcXBFY0swenczMTNhSHY0OFNoX3dJUFVUUXd1eEJ6cllMVldKbmE5d3FlamtNa04tOXpKNUlpWEpPdzVoUDIyUUVrOWlfYXlVN080bUZ4cG1NTzM0SGVsWjhUNHBOU1MyNTJjWmp6S1pHQlBsbXgyd1VaOFZNSnFiVllqWktPQng1ZVNJN2FTZUZOOVlUeXpoaWtjMGNNaFBISy02SElwcXJJeU0yQlZEYlJ3UXZlaVpEYzVuY2IyQVFBcS1yNzZYRTR1eUY4bXF0UkdT0gHiAUFVX3lxTFBJUnF2N1gydUJBRlphbmFLbHNTVm9qQjA0WG5kRloxVEhfX2UtOUZaVjI3S09pdUdiM1lHRkRfQWhfTTZ0b25jam50NE9fcUNNSUpRM0Vqa1lVTHRjOEd0RzhJRFNleFh6eEZZZVo2YTdiNDNfbU1SQTM0U1dZaWdhemg2VTFFMVVORDZ5OU1CZ1FjdkhPeWJzMEtvTWdhaHZZSWJMdTJhMkxyMzY0ZnpqOU5LOVRpS3NFbk04Y09tenhtcXMyalI5WUdRYVRHOHZQTjRvSElSNXhndG9qLVhxdlE?oc=5"
+            }
+          ],
+          "summary": "IND vs SL, 2nd ODI: Gambhir's India look to save series in Virat Kohli's fortress India Today…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-16T04:54:40.564Z"
+        },
+        {
           "id": "91bebd1d5936f21a",
           "title": "Air-quality progress in Interior Alaska prompts plan to redefine enforcement areas",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZHNrSFBLQ0R1OGRuVE93RzNtRnQwOVUxejE2bDlldllidkZhQXNDNjhpS1JpZkdjVUhRNERHUThwc1pVTmljRFYxS2w0cHRKZnhCMWtIZWt1NXZXdWVVSllhbEdmU21jcUR1Yy1GOTNKYk1lMW1fbDNRSU9uQm82cDZmTTBsRmlRclZ2OE1LZElMWi1qNDBrN1ZOblNEVnhLSzZCMUNacFExMkozZ2FpZEVMZmFCUks0eTdr?oc=5",
@@ -967,7 +1015,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T23:03:35.000Z",
           "snippet": "Air-quality progress in Interior Alaska prompts plan to redefine enforcement areas Alaska Beacon",
-          "score": 28.2,
+          "score": 27.1,
           "flags": [
             {
               "id": "reit",
@@ -991,39 +1039,6 @@
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
-          "id": "edfa051731268435",
-          "title": "Fortress Sarawak vs. Vassal Sabah: Why GPS Sarawak’s 77 Seat Sweep Should Terrify GRS Sabah",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjZ5Nll5QTdBT1RtVHJhN2w5cGd5NG1NaEoyTzFVWFo0dkR5M0c3X09nRXVrbktaZmRHeFV4M0JsdVBNc2l1SENIMW1QMVp3V1l2cnAwcGRick5JMzllUS1rRDhaLWw2eUZhYk53UUc2eU16RWhTbkNuQ2hDcGUtUlMwU3JNTXdBMGhVSExlS0VXd1lDd2JRQWc2OHQxRnRsT01qUDg5ZjBVYy1IZGZkR0w4a2pVWGJIUGRnSU9ubU5aa1BaWmc?oc=5",
-          "source": "Jesselton Times",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-16T00:29:00.000Z",
-          "snippet": "Fortress Sarawak vs. Vassal Sabah: Why GPS Sarawak’s 77 Seat Sweep Should Terrify GRS Sabah Jesselton Times",
-          "score": 27.8,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "7a57762f6c79e843",
-          "cluster_id": "df07b01cb1fd",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Jesselton Times",
-              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjZ5Nll5QTdBT1RtVHJhN2w5cGd5NG1NaEoyTzFVWFo0dkR5M0c3X09nRXVrbktaZmRHeFV4M0JsdVBNc2l1SENIMW1QMVp3V1l2cnAwcGRick5JMzllUS1rRDhaLWw2eUZhYk53UUc2eU16RWhTbkNuQ2hDcGUtUlMwU3JNTXdBMGhVSExlS0VXd1lDd2JRQWc2OHQxRnRsT01qUDg5ZjBVYy1IZGZkR0w4a2pVWGJIUGRnSU9ubU5aa1BaWmc?oc=5"
-            }
-          ],
-          "summary": "Fortress Sarawak vs. Vassal Sabah: Why GPS Sarawak’s 77 Seat Sweep Should Terrify GRS Sabah Jesselton Times…",
-          "status": "NEW"
-        },
-        {
           "id": "4c6db2007cb8e7e4",
           "title": "Ruins to Fortress Finally Leaves Early Access With Its 1.0 Release",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNHh3UnJNcHJzVFdRUXdVSGJWVDZraktBSzJMdGQycG9PTFRBZ01xZGZOel82SW1nYXdFbW9ubWhhUVJBVFlkeHZaZ3IxTVVDZmR3UjBhVkplaW1tUW9oUExiUWlsYXVhSXFIRlJvZFZVZ3VqeXJtam1tSE54SFY4cXc5OUNURHZHcG80dzhnem80Zmw4b0NIbmlaT0dick9rMkE?oc=5",
@@ -1034,7 +1049,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T10:17:11.000Z",
           "snippet": "Ruins to Fortress Finally Leaves Early Access With Its 1.0 Release COGconnected",
-          "score": 27.6,
+          "score": 27,
           "flags": [
             {
               "id": "reit",
@@ -1058,45 +1073,17 @@
           "first_seen": "2026-12-15T13:09:32.628Z"
         },
         {
-          "id": "a75c55a85ffdd492",
-          "title": "News | Proposed Houston office development hits fully leased mark",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlFRd0Y2aTRqZTJiM0xWNWhnNGdLREg5cmFyM2JWdFl1UEh6dm1LS0NvcGJqMzRueHAzNnowWnYtX3ZYaHl3cDhwUFRoalZFUE9GcllRRlNKWExJSlpqYy0zUjFUWVpxQ21OS1R0RGVRNXZYZEdUUkFuREdlTGpTM2t4Q2NrOEJMV01YRGg3czJUWEhaUTFIdHBxbGh1SmRm?oc=5",
-          "source": "CoStar",
-          "section": "realestate",
-          "subsection": "uk-transactions",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-15T23:49:06.000Z",
-          "snippet": "News | Proposed Houston office development hits fully leased mark CoStar",
-          "score": 27.5,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "4e4208fba6928f24",
-          "cluster_id": "b981e6475863",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "CoStar",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlFRd0Y2aTRqZTJiM0xWNWhnNGdLREg5cmFyM2JWdFl1UEh6dm1LS0NvcGJqMzRueHAzNnowWnYtX3ZYaHl3cDhwUFRoalZFUE9GcllRRlNKWExJSlpqYy0zUjFUWVpxQ21OS1R0RGVRNXZYZEdUUkFuREdlTGpTM2t4Q2NrOEJMV01YRGg3czJUWEhaUTFIdHBxbGh1SmRm?oc=5"
-            }
-          ],
-          "summary": "News | Proposed Houston office development hits fully leased mark CoStar…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
-        },
-        {
-          "id": "e7bd2c13038af840",
-          "title": "Israel's New Security Cabinet Must Redefine The Country's Security Strategy - Analysis",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYmdQSVI5ZjctY3RoNVFuNFB3UHJFbGpKSl9raExJNkFHN0d5andMTFNOWS1TX3Y4THl2aVBfdkRwakFTR3lDQ0hxYXRzZGhwb2dtcE02a1FoeHlvMmJMVC1mdkNXUk9zZ3VDZ2JZSXFDcFQxUDhENDFFbGZHaTFOVlI1cEdXVERZX2xfSHg5Mk9OSC1XSlJReG5TYTBKR09RWFpBcllRRVZ1UFhqWlh0VjdhUWNwdzJvWHBfcGtpV1FaODl0WjZfMHk3TmZwQmpJN2lv?oc=5",
-          "source": "i24NEWS",
+          "id": "edfa051731268435",
+          "title": "Fortress Sarawak vs. Vassal Sabah: Why GPS Sarawak’s 77 Seat Sweep Should Terrify GRS Sabah",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjZ5Nll5QTdBT1RtVHJhN2w5cGd5NG1NaEoyTzFVWFo0dkR5M0c3X09nRXVrbktaZmRHeFV4M0JsdVBNc2l1SENIMW1QMVp3V1l2cnAwcGRick5JMzllUS1rRDhaLWw2eUZhYk53UUc2eU16RWhTbkNuQ2hDcGUtUlMwU3JNTXdBMGhVSExlS0VXd1lDd2JRQWc2OHQxRnRsT01qUDg5ZjBVYy1IZGZkR0w4a2pVWGJIUGRnSU9ubU5aa1BaWmc?oc=5",
+          "source": "Jesselton Times",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-15T20:10:38.000Z",
-          "snippet": "Israel's New Security Cabinet Must Redefine The Country's Security Strategy - Analysis i24NEWS",
-          "score": 27.2,
+          "published_at": "2026-12-16T00:29:00.000Z",
+          "snippet": "Fortress Sarawak vs. Vassal Sabah: Why GPS Sarawak’s 77 Seat Sweep Should Terrify GRS Sabah Jesselton Times",
+          "score": 26.6,
           "flags": [
             {
               "id": "reit",
@@ -1105,53 +1092,19 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "c1522b4f30856c85",
-          "cluster_id": "a62a301350de",
+          "content_hash": "7a57762f6c79e843",
+          "cluster_id": "df07b01cb1fd",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "i24NEWS",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYmdQSVI5ZjctY3RoNVFuNFB3UHJFbGpKSl9raExJNkFHN0d5andMTFNOWS1TX3Y4THl2aVBfdkRwakFTR3lDQ0hxYXRzZGhwb2dtcE02a1FoeHlvMmJMVC1mdkNXUk9zZ3VDZ2JZSXFDcFQxUDhENDFFbGZHaTFOVlI1cEdXVERZX2xfSHg5Mk9OSC1XSlJReG5TYTBKR09RWFpBcllRRVZ1UFhqWlh0VjdhUWNwdzJvWHBfcGtpV1FaODl0WjZfMHk3TmZwQmpJN2lv?oc=5"
+              "source": "Jesselton Times",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjZ5Nll5QTdBT1RtVHJhN2w5cGd5NG1NaEoyTzFVWFo0dkR5M0c3X09nRXVrbktaZmRHeFV4M0JsdVBNc2l1SENIMW1QMVp3V1l2cnAwcGRick5JMzllUS1rRDhaLWw2eUZhYk53UUc2eU16RWhTbkNuQ2hDcGUtUlMwU3JNTXdBMGhVSExlS0VXd1lDd2JRQWc2OHQxRnRsT01qUDg5ZjBVYy1IZGZkR0w4a2pVWGJIUGRnSU9ubU5aa1BaWmc?oc=5"
             }
           ],
-          "summary": "Israel's New Security Cabinet Must Redefine The Country's Security Strategy - Analysis i24NEWS…",
+          "summary": "Fortress Sarawak vs. Vassal Sabah: Why GPS Sarawak’s 77 Seat Sweep Should Terrify GRS Sabah Jesselton Times…",
           "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
-        },
-        {
-          "id": "644f7915f1d87422",
-          "title": "Jurchen fortress reveals unusual defences developed against the Mongols",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb0FxZzhfRnpBTThkTDZmMUxVcmsya2ZER1VmTXlLZmtmTHpIcnFLS0o3VWxzODVZV2V0U2JQanlZcHo0MkZUTjQ4YWY1UkoxbmlwV0NZU3lUQzN3MkZzRVh6Y3BXTUczRVFlZWdOeGRBcDdVVU9GZnE1RUdfS2owSEQ3cjBIdG5FT0tFUl9yZHhxWi03S0ozZm55ME5GY2VEeHBnMXVnODExQVEtZ1ZZUnRPeWpwcTg?oc=5",
-          "source": "HeritageDaily",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T22:43:30.000Z",
-          "snippet": "Jurchen fortress reveals unusual defences developed against the Mongols HeritageDaily",
-          "score": 27.1,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "positive",
-          "content_hash": "c6748cca70e4d098",
-          "cluster_id": "0a333773f3d2",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "HeritageDaily",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb0FxZzhfRnpBTThkTDZmMUxVcmsya2ZER1VmTXlLZmtmTHpIcnFLS0o3VWxzODVZV2V0U2JQanlZcHo0MkZUTjQ4YWY1UkoxbmlwV0NZU3lUQzN3MkZzRVh6Y3BXTUczRVFlZWdOeGRBcDdVVU9GZnE1RUdfS2owSEQ3cjBIdG5FT0tFUl9yZHhxWi03S0ozZm55ME5GY2VEeHBnMXVnODExQVEtZ1ZZUnRPeWpwcTg?oc=5"
-            }
-          ],
-          "summary": "Jurchen fortress reveals unusual defences developed against the Mongols HeritageDaily…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
+          "first_seen": "2026-12-16T04:54:40.564Z"
         },
         {
           "id": "014c49e368605cf0",
@@ -1164,7 +1117,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-14T21:24:49.000Z",
           "snippet": "Hudson Hotel Ch. 11 Could Redefine Ground Leases Law360",
-          "score": 26.7,
+          "score": 26.5,
           "flags": [
             {
               "id": "reit",
@@ -1188,17 +1141,17 @@
           "first_seen": "2026-12-15T08:10:26.144Z"
         },
         {
-          "id": "8508b129ff564b90",
-          "title": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQllQNTJsV3ZrampZS0JpZ05iRWwxQ0lCb2pILVRTcHBoLUVhWEJvQnJmMldhOFRVRllYeVdNdE82Q0tIbTRtWjBTVGJ5NWRzVTNYejJzTWp0NWJ2NEJGNlNVeHl4d01PbmhtbndYelllNE5sSWM2ZU0wX0lNNGhnS0pKX1VHeHF3NGN6X3hUMUJNNTJtaHQxaVBjZVl4WkphQVpWaEJYbE9GdDBpODFyQ25MNlR0UnhYMzBJOWp0cFBBWWt1OTRIWmRJeUpQdW03VlpZ?oc=5",
-          "source": "TradingView",
+          "id": "e7bd2c13038af840",
+          "title": "Israel's New Security Cabinet Must Redefine The Country's Security Strategy - Analysis",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYmdQSVI5ZjctY3RoNVFuNFB3UHJFbGpKSl9raExJNkFHN0d5andMTFNOWS1TX3Y4THl2aVBfdkRwakFTR3lDQ0hxYXRzZGhwb2dtcE02a1FoeHlvMmJMVC1mdkNXUk9zZ3VDZ2JZSXFDcFQxUDhENDFFbGZHaTFOVlI1cEdXVERZX2xfSHg5Mk9OSC1XSlJReG5TYTBKR09RWFpBcllRRVZ1UFhqWlh0VjdhUWNwdzJvWHBfcGtpV1FaODl0WjZfMHk3TmZwQmpJN2lv?oc=5",
+          "source": "i24NEWS",
           "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
+          "subsection": "sa-listed",
+          "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-15T21:05:00.000Z",
-          "snippet": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure TradingView",
-          "score": 26.5,
+          "published_at": "2026-12-15T20:10:38.000Z",
+          "snippet": "Israel's New Security Cabinet Must Redefine The Country's Security Strategy - Analysis i24NEWS",
+          "score": 26.2,
           "flags": [
             {
               "id": "reit",
@@ -1207,100 +1160,17 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "9b79f9336046c554",
-          "cluster_id": "4ec805dc6784",
+          "content_hash": "c1522b4f30856c85",
+          "cluster_id": "a62a301350de",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQllQNTJsV3ZrampZS0JpZ05iRWwxQ0lCb2pILVRTcHBoLUVhWEJvQnJmMldhOFRVRllYeVdNdE82Q0tIbTRtWjBTVGJ5NWRzVTNYejJzTWp0NWJ2NEJGNlNVeHl4d01PbmhtbndYelllNE5sSWM2ZU0wX0lNNGhnS0pKX1VHeHF3NGN6X3hUMUJNNTJtaHQxaVBjZVl4WkphQVpWaEJYbE9GdDBpODFyQ25MNlR0UnhYMzBJOWp0cFBBWWt1OTRIWmRJeUpQdW03VlpZ?oc=5"
+              "source": "i24NEWS",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYmdQSVI5ZjctY3RoNVFuNFB3UHJFbGpKSl9raExJNkFHN0d5andMTFNOWS1TX3Y4THl2aVBfdkRwakFTR3lDQ0hxYXRzZGhwb2dtcE02a1FoeHlvMmJMVC1mdkNXUk9zZ3VDZ2JZSXFDcFQxUDhENDFFbGZHaTFOVlI1cEdXVERZX2xfSHg5Mk9OSC1XSlJReG5TYTBKR09RWFpBcllRRVZ1UFhqWlh0VjdhUWNwdzJvWHBfcGtpV1FaODl0WjZfMHk3TmZwQmpJN2lv?oc=5"
             }
           ],
-          "summary": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure TradingView…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
-        },
-        {
-          "id": "bc304dc807e052e3",
-          "title": "UK Office Series: Investment And Development",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMmd1N1VacDU3RW9CYzVDa1d3cDNVbmRUb3RqRmo3UVBQSXNhckNXOHZmdXl5dkhiOXB4OW13YlpKZFRhRzRob2RhbGEyNHhVZzJFTTExWGVwY0R4RXM3SjdPZGNaZE1SV21Zd3JNdWItdk5fVnhYNmJ1TkFsaGFUMFA1TFk2RjQzTGl6LXZkMlpEQnFqTFA0bw?oc=5",
-          "source": "Bisnow",
-          "section": "realestate",
-          "subsection": "uk-leasing",
-          "geo": "uk",
-          "feedWeight": 6,
-          "published_at": "2026-12-16T01:03:26.000Z",
-          "snippet": "UK Office Series: Investment And Development Bisnow",
-          "score": 26.1,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "4095b0850ce3a768",
-          "cluster_id": "c8dcda8c0cb4",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Bisnow",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMmd1N1VacDU3RW9CYzVDa1d3cDNVbmRUb3RqRmo3UVBQSXNhckNXOHZmdXl5dkhiOXB4OW13YlpKZFRhRzRob2RhbGEyNHhVZzJFTTExWGVwY0R4RXM3SjdPZGNaZE1SV21Zd3JNdWItdk5fVnhYNmJ1TkFsaGFUMFA1TFk2RjQzTGl6LXZkMlpEQnFqTFA0bw?oc=5"
-            }
-          ],
-          "summary": "UK Office Series: Investment And Development Bisnow…",
-          "status": "NEW"
-        },
-        {
-          "id": "2671a526bfc827e8",
-          "title": "DRC Savills IM lends €360m across 2026 to transform London offices",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUJCOFl2Z0JuWm02WVgyMGtqRTIzdmdrZkJPbldUMjQ4Ump4RkctX1o0bnFBTHVDX05wU3gzalVjVzRNeHNPODhkUnI1RFd0RkUxdXAyaDQtOWo3M0h5YkhXUWd0RUp5M09YR0dUbUlyNjRoNUVJeUpGb2w0S3hGdWc2YmhhcUZrS0FiOTNOeDNZSEVjZklwWjQxYmRVVTFsemxSbHc4LUFueV9ZTDh0UzZB?oc=5",
-          "source": "PEI PERE",
-          "section": "realestate",
-          "subsection": "uk-transactions",
-          "geo": "uk",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T16:17:24.000Z",
-          "snippet": "DRC Savills IM lends €360m across 2026 to transform London offices PEI PERE",
-          "score": 26,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "11b77f1ffc66a293",
-          "cluster_id": "c0927d7d85a2",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "PEI PERE",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUJCOFl2Z0JuWm02WVgyMGtqRTIzdmdrZkJPbldUMjQ4Ump4RkctX1o0bnFBTHVDX05wU3gzalVjVzRNeHNPODhkUnI1RFd0RkUxdXAyaDQtOWo3M0h5YkhXUWd0RUp5M09YR0dUbUlyNjRoNUVJeUpGb2w0S3hGdWc2YmhhcUZrS0FiOTNOeDNZSEVjZklwWjQxYmRVVTFsemxSbHc4LUFueV9ZTDh0UzZB?oc=5"
-            }
-          ],
-          "summary": "DRC Savills IM lends €360m across 2026 to transform London offices PEI PERE…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
-        },
-        {
-          "id": "8edcae100d27523f",
-          "title": "News | Global law firm secures lease in downtown Charleston office building",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmM3TG5rQ2VnbHQ4Qy1RQTViSUdMc3BPOGR0UTN5alJXeVZ0VnFlV29XRXlwckxCQTRRSm44eGhQb0x6Tlk5Q3JUcExGMTB6NUZkY0pERU1KYUZzamxZNVlmLW5VMC1SQ0V6U2ZTYVVadFJ0NVdnaTU5SF9ZeHd4bG5GclJpOEtsbU1peU4yVHZuaFItYTM5TFJiYXJjNzRIMzZIb2hZRWkyRUM0anc?oc=5",
-          "source": "CoStar",
-          "section": "realestate",
-          "subsection": "uk-transactions",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-16T02:57:23.000Z",
-          "snippet": "News | Global law firm secures lease in downtown Charleston office building CoStar",
-          "score": 26,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "898642ade314a79d",
-          "cluster_id": "a2c3370f9ad3",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "CoStar",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmM3TG5rQ2VnbHQ4Qy1RQTViSUdMc3BPOGR0UTN5alJXeVZ0VnFlV29XRXlwckxCQTRRSm44eGhQb0x6Tlk5Q3JUcExGMTB6NUZkY0pERU1KYUZzamxZNVlmLW5VMC1SQ0V6U2ZTYVVadFJ0NVdnaTU5SF9ZeHd4bG5GclJpOEtsbU1peU4yVHZuaFItYTM5TFJiYXJjNzRIMzZIb2hZRWkyRUM0anc?oc=5"
-            }
-          ],
-          "summary": "News | Global law firm secures lease in downtown Charleston office building CoStar…",
+          "summary": "Israel's New Security Cabinet Must Redefine The Country's Security Strategy - Analysis i24NEWS…",
           "status": "ONGOING",
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
@@ -1339,16 +1209,16 @@
           "first_seen": "2026-12-14T22:14:23.754Z"
         },
         {
-          "id": "038c54353c55bfd2",
-          "title": "The site of a fierce battle 80 years ago has been transformed into a live performance stage called \"Radiant Flower Fortress\".",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQU4yUVZiX3lSOVlvZlBISHhUZFJWYTJEYnlNQlROSmhTU242eVBwLVpSaWNsaFRVSEFnZWpYTnlfY012dGEyOE1fb0dIYzFaNkg3WjBSTl9zblhGNVVZckY2TDdmOGxpVno0c3ROYXZkTElXcmJPS0VoY3F2cjN4ZEhGQ3pvbERrbEFSd2VBNlVtYzVDVGhtMFRGaUtXUWpONE9mdEFpM3RZMkJ0dmR3?oc=5",
-          "source": "Vietnam.vn",
+          "id": "644f7915f1d87422",
+          "title": "Jurchen fortress reveals unusual defences developed against the Mongols",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb0FxZzhfRnpBTThkTDZmMUxVcmsya2ZER1VmTXlLZmtmTHpIcnFLS0o3VWxzODVZV2V0U2JQanlZcHo0MkZUTjQ4YWY1UkoxbmlwV0NZU3lUQzN3MkZzRVh6Y3BXTUczRVFlZWdOeGRBcDdVVU9GZnE1RUdfS2owSEQ3cjBIdG5FT0tFUl9yZHhxWi03S0ozZm55ME5GY2VEeHBnMXVnODExQVEtZ1ZZUnRPeWpwcTg?oc=5",
+          "source": "HeritageDaily",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-15T19:43:56.000Z",
-          "snippet": "The site of a fierce battle 80 years ago has been transformed into a live performance stage called \"Radiant Flower Fortress\". Vietnam.vn",
+          "published_at": "2026-12-15T22:43:30.000Z",
+          "snippet": "Jurchen fortress reveals unusual defences developed against the Mongols HeritageDaily",
           "score": 26,
           "flags": [
             {
@@ -1357,101 +1227,33 @@
               "tone": "neutral"
             }
           ],
-          "tone": "neutral",
-          "content_hash": "b0cf53113a9d3693",
-          "cluster_id": "b63d99dfd323",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Vietnam.vn",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQU4yUVZiX3lSOVlvZlBISHhUZFJWYTJEYnlNQlROSmhTU242eVBwLVpSaWNsaFRVSEFnZWpYTnlfY012dGEyOE1fb0dIYzFaNkg3WjBSTl9zblhGNVVZckY2TDdmOGxpVno0c3ROYXZkTElXcmJPS0VoY3F2cjN4ZEhGQ3pvbERrbEFSd2VBNlVtYzVDVGhtMFRGaUtXUWpONE9mdEFpM3RZMkJ0dmR3?oc=5"
-            }
-          ],
-          "summary": "The site of a fierce battle 80 years ago has been transformed into a live performance stage called \"Radiant Flower Fortress\".",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
-        },
-        {
-          "id": "e564aa115fe44de5",
-          "title": "Alienware's upcoming laptop could redefine its approach to portable gaming",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS2R4cGpnVlctRGRsZ1ROTm5wbHVjNzdneE1tUmplUjhqUFQzSXVZSFFCSzI0UTBfb2ltelJZMTc3M3kxaHQ5a1k4SDdGWXdCekdSRTlzSUhJaG8tX29NNFNpNmFJRzMtMTlkUElOOUhlLXFWbFNsV3h4LXVVUXVKNWxpS1ZCcUhIbUFEWVVIek50WGRNRW96cEVnb3NYdW1NbHpvdUtlM2FNam1ZYVpQWEYwS1AzRVRzdGc?oc=5",
-          "source": "DLCompare.com",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T16:00:00.000Z",
-          "snippet": "Alienware's upcoming laptop could redefine its approach to portable gaming DLCompare.com",
-          "score": 25.9,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "3f298a5d3299d373",
-          "cluster_id": "aa528bcfcc42",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "DLCompare.com",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS2R4cGpnVlctRGRsZ1ROTm5wbHVjNzdneE1tUmplUjhqUFQzSXVZSFFCSzI0UTBfb2ltelJZMTc3M3kxaHQ5a1k4SDdGWXdCekdSRTlzSUhJaG8tX29NNFNpNmFJRzMtMTlkUElOOUhlLXFWbFNsV3h4LXVVUXVKNWxpS1ZCcUhIbUFEWVVIek50WGRNRW96cEVnb3NYdW1NbHpvdUtlM2FNam1ZYVpQWEYwS1AzRVRzdGc?oc=5"
-            }
-          ],
-          "summary": "Alienware's upcoming laptop could redefine its approach to portable gaming DLCompare.com…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
-        },
-        {
-          "id": "7a0f4d80d5a6fae6",
-          "title": "Liverpool desperate to make Anfield a fortress again",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWV3ay1uUDdHQ0VaQW5Ka1dtRU50NUFMSmxjWWNXcmdoQlJiTmxtUjV6UVM5Slkxa1MxVGZ4VU1BRVNqY09TUkZjX2tpMTd3Y0J0cDZjOERmMk9jeTkxLU0wbzFQYm9HRW91UW1JbllBXzdTV3JQTjNkWmxzYzB3RGRWaDNRTnI4aTdCQnNxcVNkRVU?oc=5",
-          "source": "BeSoccer Livescore",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T19:00:03.000Z",
-          "snippet": "Liverpool desperate to make Anfield a fortress again BeSoccer Livescore",
-          "score": 25.8,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
           "tone": "positive",
-          "content_hash": "a25a812fb7528a70",
-          "cluster_id": "6f2b3ed51407",
+          "content_hash": "c6748cca70e4d098",
+          "cluster_id": "0a333773f3d2",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "BeSoccer Livescore",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWV3ay1uUDdHQ0VaQW5Ka1dtRU50NUFMSmxjWWNXcmdoQlJiTmxtUjV6UVM5Slkxa1MxVGZ4VU1BRVNqY09TUkZjX2tpMTd3Y0J0cDZjOERmMk9jeTkxLU0wbzFQYm9HRW91UW1JbllBXzdTV3JQTjNkWmxzYzB3RGRWaDNRTnI4aTdCQnNxcVNkRVU?oc=5"
+              "source": "HeritageDaily",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb0FxZzhfRnpBTThkTDZmMUxVcmsya2ZER1VmTXlLZmtmTHpIcnFLS0o3VWxzODVZV2V0U2JQanlZcHo0MkZUTjQ4YWY1UkoxbmlwV0NZU3lUQzN3MkZzRVh6Y3BXTUczRVFlZWdOeGRBcDdVVU9GZnE1RUdfS2owSEQ3cjBIdG5FT0tFUl9yZHhxWi03S0ozZm55ME5GY2VEeHBnMXVnODExQVEtZ1ZZUnRPeWpwcTg?oc=5"
             }
           ],
-          "summary": "Liverpool desperate to make Anfield a fortress again BeSoccer Livescore…",
+          "summary": "Jurchen fortress reveals unusual defences developed against the Mongols HeritageDaily…",
           "status": "ONGOING",
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
-          "id": "1ec6a6e675ab98c2",
-          "title": "Netflix taps Kieran Culkin to redefine what counts as a holiday film",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQk5RSURnYnhGMlNmdTFHcTM1NmpYb1RHX3BGMkFFb0ZjT216MjBpUDdocmJvR2kxTmtHN1pSTzlMb1ZvNGFVX2xlRHZhNzZ3MkdsSjROSkluYXV3OEl5a1R2UDdOUWhSYlpwOFVUUXBSekdfOFdqRWREcUN2cWU4Y09XYUUxTTBxOXF6b2tmTWRkNnc2bGs2VXlGbUQzMURTTEVFeFVmYmU0ZHQzck5kQQ?oc=5",
-          "source": "Marketing Dive",
+          "id": "8508b129ff564b90",
+          "title": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQllQNTJsV3ZrampZS0JpZ05iRWwxQ0lCb2pILVRTcHBoLUVhWEJvQnJmMldhOFRVRllYeVdNdE82Q0tIbTRtWjBTVGJ5NWRzVTNYejJzTWp0NWJ2NEJGNlNVeHl4d01PbmhtbndYelllNE5sSWM2ZU0wX0lNNGhnS0pKX1VHeHF3NGN6X3hUMUJNNTJtaHQxaVBjZVl4WkphQVpWaEJYbE9GdDBpODFyQ25MNlR0UnhYMzBJOWp0cFBBWWt1OTRIWmRJeUpQdW03VlpZ?oc=5",
+          "source": "TradingView",
           "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
+          "subsection": "uk-debt",
+          "geo": "uk",
           "feedWeight": 8,
-          "published_at": "2026-12-15T15:19:06.000Z",
-          "snippet": "Netflix taps Kieran Culkin to redefine what counts as a holiday film Marketing Dive",
-          "score": 25.7,
+          "published_at": "2026-12-15T21:05:00.000Z",
+          "snippet": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure TradingView",
+          "score": 25.5,
           "flags": [
             {
               "id": "reit",
@@ -1460,51 +1262,45 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "147f2f47fbc49d6c",
-          "cluster_id": "314a4fe5cfd9",
+          "content_hash": "9b79f9336046c554",
+          "cluster_id": "4ec805dc6784",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Marketing Dive",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQk5RSURnYnhGMlNmdTFHcTM1NmpYb1RHX3BGMkFFb0ZjT216MjBpUDdocmJvR2kxTmtHN1pSTzlMb1ZvNGFVX2xlRHZhNzZ3MkdsSjROSkluYXV3OEl5a1R2UDdOUWhSYlpwOFVUUXBSekdfOFdqRWREcUN2cWU4Y09XYUUxTTBxOXF6b2tmTWRkNnc2bGs2VXlGbUQzMURTTEVFeFVmYmU0ZHQzck5kQQ?oc=5"
+              "source": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQllQNTJsV3ZrampZS0JpZ05iRWwxQ0lCb2pILVRTcHBoLUVhWEJvQnJmMldhOFRVRllYeVdNdE82Q0tIbTRtWjBTVGJ5NWRzVTNYejJzTWp0NWJ2NEJGNlNVeHl4d01PbmhtbndYelllNE5sSWM2ZU0wX0lNNGhnS0pKX1VHeHF3NGN6X3hUMUJNNTJtaHQxaVBjZVl4WkphQVpWaEJYbE9GdDBpODFyQ25MNlR0UnhYMzBJOWp0cFBBWWt1OTRIWmRJeUpQdW03VlpZ?oc=5"
             }
           ],
-          "summary": "Netflix taps Kieran Culkin to redefine what counts as a holiday film Marketing Dive…",
+          "summary": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure TradingView…",
           "status": "ONGOING",
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
-          "id": "824fd8c78e0f9906",
-          "title": "Councils face £512m in housing cuts over leasehold reforms, RE:UK says",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzRBWnZnSzIzc2ZMQ19IemRkaXh5RUtZSElUdC1IRVBWYk1Iand4YkRUU3FpdG5YQVNTNE56Q0E0MWtOc3paYjQyZkJfMDEyZ1RKTlVfR2pGQTRtdUJfNVlIZzJjOWNaVC1majgycnB4UWdjT2tFM2dyV2hIa0YyQ1pDLUlaZW1jckxuR2Frd1RDRTdRaDdIRDloNHdaSTNSTXdSQ2xmSDVMUGJv?oc=5",
-          "source": "Property Week",
+          "id": "2671a526bfc827e8",
+          "title": "DRC Savills IM lends €360m across 2026 to transform London offices",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUJCOFl2Z0JuWm02WVgyMGtqRTIzdmdrZkJPbldUMjQ4Ump4RkctX1o0bnFBTHVDX05wU3gzalVjVzRNeHNPODhkUnI1RFd0RkUxdXAyaDQtOWo3M0h5YkhXUWd0RUp5M09YR0dUbUlyNjRoNUVJeUpGb2w0S3hGdWc2YmhhcUZrS0FiOTNOeDNZSEVjZklwWjQxYmRVVTFsemxSbHc4LUFueV9ZTDh0UzZB?oc=5",
+          "source": "PEI PERE",
           "section": "realestate",
           "subsection": "uk-transactions",
           "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-15T14:12:06.000Z",
-          "snippet": "Councils face £512m in housing cuts over leasehold reforms, RE:UK says Property Week",
-          "score": 25.4,
-          "flags": [
-            {
-              "id": "big-deal",
-              "label": "£20m+ DEAL",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "negative",
-          "content_hash": "fa8ed9c370b6b167",
-          "cluster_id": "e220a5f91288",
+          "feedWeight": 8,
+          "published_at": "2026-12-15T16:17:24.000Z",
+          "snippet": "DRC Savills IM lends €360m across 2026 to transform London offices PEI PERE",
+          "score": 25.2,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "11b77f1ffc66a293",
+          "cluster_id": "c0927d7d85a2",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Property Week",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzRBWnZnSzIzc2ZMQ19IemRkaXh5RUtZSElUdC1IRVBWYk1Iand4YkRUU3FpdG5YQVNTNE56Q0E0MWtOc3paYjQyZkJfMDEyZ1RKTlVfR2pGQTRtdUJfNVlIZzJjOWNaVC1majgycnB4UWdjT2tFM2dyV2hIa0YyQ1pDLUlaZW1jckxuR2Frd1RDRTdRaDdIRDloNHdaSTNSTXdSQ2xmSDVMUGJv?oc=5"
+              "source": "PEI PERE",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUJCOFl2Z0JuWm02WVgyMGtqRTIzdmdrZkJPbldUMjQ4Ump4RkctX1o0bnFBTHVDX05wU3gzalVjVzRNeHNPODhkUnI1RFd0RkUxdXAyaDQtOWo3M0h5YkhXUWd0RUp5M09YR0dUbUlyNjRoNUVJeUpGb2w0S3hGdWc2YmhhcUZrS0FiOTNOeDNZSEVjZklwWjQxYmRVVTFsemxSbHc4LUFueV9ZTDh0UzZB?oc=5"
             }
           ],
-          "summary": "Councils face £512m in housing cuts over leasehold reforms, RE:UK says Property Week…",
+          "summary": "DRC Savills IM lends €360m across 2026 to transform London offices PEI PERE…",
           "status": "ONGOING",
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
@@ -1519,7 +1315,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-14T17:59:00.000Z",
           "snippet": "Valve has started handing out gifts in Team Fortress 2 — an update with maps, a loot box, and vulnerability fixes in “Mann vs. Machine” mode has been released iXBT.games",
-          "score": 25.4,
+          "score": 25.2,
           "flags": [
             {
               "id": "reit",
@@ -1543,6 +1339,136 @@
           "first_seen": "2026-12-14T22:14:23.754Z"
         },
         {
+          "id": "e564aa115fe44de5",
+          "title": "Alienware's upcoming laptop could redefine its approach to portable gaming",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS2R4cGpnVlctRGRsZ1ROTm5wbHVjNzdneE1tUmplUjhqUFQzSXVZSFFCSzI0UTBfb2ltelJZMTc3M3kxaHQ5a1k4SDdGWXdCekdSRTlzSUhJaG8tX29NNFNpNmFJRzMtMTlkUElOOUhlLXFWbFNsV3h4LXVVUXVKNWxpS1ZCcUhIbUFEWVVIek50WGRNRW96cEVnb3NYdW1NbHpvdUtlM2FNam1ZYVpQWEYwS1AzRVRzdGc?oc=5",
+          "source": "DLCompare.com",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-15T16:00:00.000Z",
+          "snippet": "Alienware's upcoming laptop could redefine its approach to portable gaming DLCompare.com",
+          "score": 25.1,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "3f298a5d3299d373",
+          "cluster_id": "aa528bcfcc42",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "DLCompare.com",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS2R4cGpnVlctRGRsZ1ROTm5wbHVjNzdneE1tUmplUjhqUFQzSXVZSFFCSzI0UTBfb2ltelJZMTc3M3kxaHQ5a1k4SDdGWXdCekdSRTlzSUhJaG8tX29NNFNpNmFJRzMtMTlkUElOOUhlLXFWbFNsV3h4LXVVUXVKNWxpS1ZCcUhIbUFEWVVIek50WGRNRW96cEVnb3NYdW1NbHpvdUtlM2FNam1ZYVpQWEYwS1AzRVRzdGc?oc=5"
+            }
+          ],
+          "summary": "Alienware's upcoming laptop could redefine its approach to portable gaming DLCompare.com…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-16T00:59:50.006Z"
+        },
+        {
+          "id": "1ec6a6e675ab98c2",
+          "title": "Netflix taps Kieran Culkin to redefine what counts as a holiday film",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQk5RSURnYnhGMlNmdTFHcTM1NmpYb1RHX3BGMkFFb0ZjT216MjBpUDdocmJvR2kxTmtHN1pSTzlMb1ZvNGFVX2xlRHZhNzZ3MkdsSjROSkluYXV3OEl5a1R2UDdOUWhSYlpwOFVUUXBSekdfOFdqRWREcUN2cWU4Y09XYUUxTTBxOXF6b2tmTWRkNnc2bGs2VXlGbUQzMURTTEVFeFVmYmU0ZHQzck5kQQ?oc=5",
+          "source": "Marketing Dive",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-15T15:19:06.000Z",
+          "snippet": "Netflix taps Kieran Culkin to redefine what counts as a holiday film Marketing Dive",
+          "score": 25,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "147f2f47fbc49d6c",
+          "cluster_id": "314a4fe5cfd9",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Marketing Dive",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQk5RSURnYnhGMlNmdTFHcTM1NmpYb1RHX3BGMkFFb0ZjT216MjBpUDdocmJvR2kxTmtHN1pSTzlMb1ZvNGFVX2xlRHZhNzZ3MkdsSjROSkluYXV3OEl5a1R2UDdOUWhSYlpwOFVUUXBSekdfOFdqRWREcUN2cWU4Y09XYUUxTTBxOXF6b2tmTWRkNnc2bGs2VXlGbUQzMURTTEVFeFVmYmU0ZHQzck5kQQ?oc=5"
+            }
+          ],
+          "summary": "Netflix taps Kieran Culkin to redefine what counts as a holiday film Marketing Dive…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-16T00:59:50.006Z"
+        },
+        {
+          "id": "bc304dc807e052e3",
+          "title": "UK Office Series: Investment And Development",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMmd1N1VacDU3RW9CYzVDa1d3cDNVbmRUb3RqRmo3UVBQSXNhckNXOHZmdXl5dkhiOXB4OW13YlpKZFRhRzRob2RhbGEyNHhVZzJFTTExWGVwY0R4RXM3SjdPZGNaZE1SV21Zd3JNdWItdk5fVnhYNmJ1TkFsaGFUMFA1TFk2RjQzTGl6LXZkMlpEQnFqTFA0bw?oc=5",
+          "source": "Bisnow",
+          "section": "realestate",
+          "subsection": "uk-leasing",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-12-16T01:03:26.000Z",
+          "snippet": "UK Office Series: Investment And Development Bisnow",
+          "score": 24.9,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "4095b0850ce3a768",
+          "cluster_id": "c8dcda8c0cb4",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bisnow",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMmd1N1VacDU3RW9CYzVDa1d3cDNVbmRUb3RqRmo3UVBQSXNhckNXOHZmdXl5dkhiOXB4OW13YlpKZFRhRzRob2RhbGEyNHhVZzJFTTExWGVwY0R4RXM3SjdPZGNaZE1SV21Zd3JNdWItdk5fVnhYNmJ1TkFsaGFUMFA1TFk2RjQzTGl6LXZkMlpEQnFqTFA0bw?oc=5"
+            }
+          ],
+          "summary": "UK Office Series: Investment And Development Bisnow…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-16T04:54:40.564Z"
+        },
+        {
+          "id": "7a0f4d80d5a6fae6",
+          "title": "Liverpool desperate to make Anfield a fortress again",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWV3ay1uUDdHQ0VaQW5Ka1dtRU50NUFMSmxjWWNXcmdoQlJiTmxtUjV6UVM5Slkxa1MxVGZ4VU1BRVNqY09TUkZjX2tpMTd3Y0J0cDZjOERmMk9jeTkxLU0wbzFQYm9HRW91UW1JbllBXzdTV3JQTjNkWmxzYzB3RGRWaDNRTnI4aTdCQnNxcVNkRVU?oc=5",
+          "source": "BeSoccer Livescore",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-15T19:00:03.000Z",
+          "snippet": "Liverpool desperate to make Anfield a fortress again BeSoccer Livescore",
+          "score": 24.9,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "positive",
+          "content_hash": "a25a812fb7528a70",
+          "cluster_id": "6f2b3ed51407",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BeSoccer Livescore",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWV3ay1uUDdHQ0VaQW5Ka1dtRU50NUFMSmxjWWNXcmdoQlJiTmxtUjV6UVM5Slkxa1MxVGZ4VU1BRVNqY09TUkZjX2tpMTd3Y0J0cDZjOERmMk9jeTkxLU0wbzFQYm9HRW91UW1JbllBXzdTV3JQTjNkWmxzYzB3RGRWaDNRTnI4aTdCQnNxcVNkRVU?oc=5"
+            }
+          ],
+          "summary": "Liverpool desperate to make Anfield a fortress again BeSoccer Livescore…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-16T00:59:50.006Z"
+        },
+        {
           "id": "7da5b544050842f2",
           "title": "Hilco Real Estate Finance completes €5.25m Dublin office acquisition loan",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSXd4djNacl9VY2taRk1ESVluWk1zX1BQVXZJenpvQS1yLWJzc01XckV1bkdXb3hGbjBHY19LMlBqWG5QOGtjNkZDZDBXSTNfdkpjMDNoc3FzMFlWQnJBUlBMNE1oU0xOamJ3dld1ek1CSU15U2ZMZXE3elBlRkNBN0lmQ0ZscWtvLU5tVWdjcW4zRjBudVFqYzd5ZXd0T2lIY3g4UW9UaUtVQjA?oc=5",
@@ -1553,7 +1479,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-15T08:55:00.000Z",
           "snippet": "Hilco Real Estate Finance completes €5.25m Dublin office acquisition loan Bridging & Commercial",
-          "score": 25.3,
+          "score": 24.8,
           "flags": [],
           "tone": "neutral",
           "content_hash": "93c1ba107b07102a",
@@ -1571,36 +1497,36 @@
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
-          "id": "d26dc459d25665c2",
-          "title": "Investor Attention Turns to Plaza Retail REIT (TSX:PLZ.UN) | S&P/TSX Composite Outlook",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM05VTDJpSExJUFV3dVBTRzVDdlFLTTljUFJvS3ZhWGZIRUlfdWt3THNwbmMySEFzMjBlR3BDTlJqeGRtUnBGVVIzcDlkdlFGWnFuOEpzbDlHMG9VcG0zU3ptX1B1UGdIcE5PNllWQ3lneVFLMkpvc2x3RVZjeTN2MGtZZGR3WVZId3VGbF9NTEVSVm5UWENNUEpaRkdlLXlLSGNBdVlWem8wdmNqUzU5VDUxQXg?oc=5",
-          "source": "kalkine.ca",
+          "id": "824fd8c78e0f9906",
+          "title": "Councils face £512m in housing cuts over leasehold reforms, RE:UK says",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzRBWnZnSzIzc2ZMQ19IemRkaXh5RUtZSElUdC1IRVBWYk1Iand4YkRUU3FpdG5YQVNTNE56Q0E0MWtOc3paYjQyZkJfMDEyZ1RKTlVfR2pGQTRtdUJfNVlIZzJjOWNaVC1majgycnB4UWdjT2tFM2dyV2hIa0YyQ1pDLUlaZW1jckxuR2Frd1RDRTdRaDdIRDloNHdaSTNSTXdSQ2xmSDVMUGJv?oc=5",
+          "source": "Property Week",
           "section": "realestate",
-          "subsection": "uk-debt",
+          "subsection": "uk-transactions",
           "geo": "uk",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T16:45:00.000Z",
-          "snippet": "Investor Attention Turns to Plaza Retail REIT (TSX:PLZ.UN) | S&P/TSX Composite Outlook kalkine.ca",
-          "score": 25.1,
+          "feedWeight": 7,
+          "published_at": "2026-12-15T14:12:06.000Z",
+          "snippet": "Councils face £512m in housing cuts over leasehold reforms, RE:UK says Property Week",
+          "score": 24.7,
           "flags": [
             {
-              "id": "reit",
-              "label": "REIT UPDATE",
+              "id": "big-deal",
+              "label": "£20m+ DEAL",
               "tone": "neutral"
             }
           ],
-          "tone": "neutral",
-          "content_hash": "0c9af587c4f3fef4",
-          "cluster_id": "221d566a0c64",
+          "tone": "negative",
+          "content_hash": "fa8ed9c370b6b167",
+          "cluster_id": "e220a5f91288",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "kalkine.ca",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM05VTDJpSExJUFV3dVBTRzVDdlFLTTljUFJvS3ZhWGZIRUlfdWt3THNwbmMySEFzMjBlR3BDTlJqeGRtUnBGVVIzcDlkdlFGWnFuOEpzbDlHMG9VcG0zU3ptX1B1UGdIcE5PNllWQ3lneVFLMkpvc2x3RVZjeTN2MGtZZGR3WVZId3VGbF9NTEVSVm5UWENNUEpaRkdlLXlLSGNBdVlWem8wdmNqUzU5VDUxQXg?oc=5"
+              "source": "Property Week",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzRBWnZnSzIzc2ZMQ19IemRkaXh5RUtZSElUdC1IRVBWYk1Iand4YkRUU3FpdG5YQVNTNE56Q0E0MWtOc3paYjQyZkJfMDEyZ1RKTlVfR2pGQTRtdUJfNVlIZzJjOWNaVC1majgycnB4UWdjT2tFM2dyV2hIa0YyQ1pDLUlaZW1jckxuR2Frd1RDRTdRaDdIRDloNHdaSTNSTXdSQ2xmSDVMUGJv?oc=5"
             }
           ],
-          "summary": "Investor Attention Turns to Plaza Retail REIT (TSX:PLZ.UN) | S&P/TSX Composite Outlook kalkine.ca…",
+          "summary": "Councils face £512m in housing cuts over leasehold reforms, RE:UK says Property Week…",
           "status": "ONGOING",
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
@@ -1615,7 +1541,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-15T12:06:44.000Z",
           "snippet": "Atelier provides £46m loan after early £38m repayment PropertyWire",
-          "score": 24.9,
+          "score": 24.3,
           "flags": [
             {
               "id": "big-deal",
@@ -1639,6 +1565,95 @@
           "first_seen": "2026-12-15T13:09:32.628Z"
         },
         {
+          "id": "d26dc459d25665c2",
+          "title": "Investor Attention Turns to Plaza Retail REIT (TSX:PLZ.UN) | S&P/TSX Composite Outlook",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM05VTDJpSExJUFV3dVBTRzVDdlFLTTljUFJvS3ZhWGZIRUlfdWt3THNwbmMySEFzMjBlR3BDTlJqeGRtUnBGVVIzcDlkdlFGWnFuOEpzbDlHMG9VcG0zU3ptX1B1UGdIcE5PNllWQ3lneVFLMkpvc2x3RVZjeTN2MGtZZGR3WVZId3VGbF9NTEVSVm5UWENNUEpaRkdlLXlLSGNBdVlWem8wdmNqUzU5VDUxQXg?oc=5",
+          "source": "kalkine.ca",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-15T16:45:00.000Z",
+          "snippet": "Investor Attention Turns to Plaza Retail REIT (TSX:PLZ.UN) | S&P/TSX Composite Outlook kalkine.ca",
+          "score": 24.3,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "0c9af587c4f3fef4",
+          "cluster_id": "221d566a0c64",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM05VTDJpSExJUFV3dVBTRzVDdlFLTTljUFJvS3ZhWGZIRUlfdWt3THNwbmMySEFzMjBlR3BDTlJqeGRtUnBGVVIzcDlkdlFGWnFuOEpzbDlHMG9VcG0zU3ptX1B1UGdIcE5PNllWQ3lneVFLMkpvc2x3RVZjeTN2MGtZZGR3WVZId3VGbF9NTEVSVm5UWENNUEpaRkdlLXlLSGNBdVlWem8wdmNqUzU5VDUxQXg?oc=5"
+            }
+          ],
+          "summary": "Investor Attention Turns to Plaza Retail REIT (TSX:PLZ.UN) | S&P/TSX Composite Outlook kalkine.ca…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-16T00:59:50.006Z"
+        },
+        {
+          "id": "a75c55a85ffdd492",
+          "title": "News | Proposed Houston office tower hits fully leased mark",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlFRd0Y2aTRqZTJiM0xWNWhnNGdLREg5cmFyM2JWdFl1UEh6dm1LS0NvcGJqMzRueHAzNnowWnYtX3ZYaHl3cDhwUFRoalZFUE9GcllRRlNKWExJSlpqYy0zUjFUWVpxQ21OS1R0RGVRNXZYZEdUUkFuREdlTGpTM2t4Q2NrOEJMV01YRGg3czJUWEhaUTFIdHBxbGh1SmRm?oc=5",
+          "source": "CoStar",
+          "section": "realestate",
+          "subsection": "uk-transactions",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-16T04:33:08.000Z",
+          "snippet": "News | Proposed Houston office tower hits fully leased mark CoStar",
+          "score": 24.3,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "c4d4c3bfd13e2ac9",
+          "cluster_id": "eb34ca408bc8",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "CoStar",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlFRd0Y2aTRqZTJiM0xWNWhnNGdLREg5cmFyM2JWdFl1UEh6dm1LS0NvcGJqMzRueHAzNnowWnYtX3ZYaHl3cDhwUFRoalZFUE9GcllRRlNKWExJSlpqYy0zUjFUWVpxQ21OS1R0RGVRNXZYZEdUUkFuREdlTGpTM2t4Q2NrOEJMV01YRGg3czJUWEhaUTFIdHBxbGh1SmRm?oc=5"
+            }
+          ],
+          "summary": "News | Proposed Houston office tower hits fully leased mark CoStar…",
+          "status": "UPDATED",
+          "first_seen": "2026-12-16T00:59:50.006Z"
+        },
+        {
+          "id": "79641f1c2e917acb",
+          "title": "Dwelly acquires NPP Residential lettings division",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1I3S1pVTHQ4ck9wdGRzaEphNzJoeElmNnVGRFFOQzJTSkR2eVlCZGFWQTREdHN5YkhTeThfQjlsSVFWZzR4Xy1sWWN1R1NvaWo5c010c2VKZEphMzlocmItbm52Y1NTN0FYNnN0SG01RkNCekNmSWdhNnkyTzB1bnNqZG9XREhqMnZuRzh2OWl6LXBzODFQMG90ME4tMm11a0wtZS13RQ?oc=5",
+          "source": "The Negotiator",
+          "section": "realestate",
+          "subsection": "uk-transactions",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-16T05:49:41.000Z",
+          "snippet": "Dwelly acquires NPP Residential lettings division The Negotiator",
+          "score": 24,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "63a6dbe45398b6bc",
+          "cluster_id": "0f5f792b11da",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Negotiator",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1I3S1pVTHQ4ck9wdGRzaEphNzJoeElmNnVGRFFOQzJTSkR2eVlCZGFWQTREdHN5YkhTeThfQjlsSVFWZzR4Xy1sWWN1R1NvaWo5c010c2VKZEphMzlocmItbm52Y1NTN0FYNnN0SG01RkNCekNmSWdhNnkyTzB1bnNqZG9XREhqMnZuRzh2OWl6LXBzODFQMG90ME4tMm11a0wtZS13RQ?oc=5"
+            }
+          ],
+          "summary": "Dwelly acquires NPP Residential lettings division The Negotiator…",
+          "status": "NEW"
+        },
+        {
           "id": "8938bba2f1a2506f",
           "title": "London office shortage threatens AI growth in the capital, report warns",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBONEFxaWdjQVRZZUlRYnVzdFhfV2w4WWthMko3ODNyMTlKelJpdWhGaWRaRm1lczRjWVJYV2o0bVYxRm8yYWZYcUpyN3VlTmYxR1NZWXFCeXJWbFVPS3hTVXdIZHI?oc=5",
@@ -1649,7 +1664,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-15T15:15:03.000Z",
           "snippet": "London office shortage threatens AI growth in the capital, report warns BE News",
-          "score": 24.7,
+          "score": 24,
           "flags": [],
           "tone": "positive",
           "content_hash": "d251fe5f8fca5cce",
@@ -1673,6 +1688,40 @@
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
+          "id": "09524ec5473a2dae",
+          "title": "Fortress No More: Why European Central Banks Are Pulling Their Gold Out of the United States",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWWkyNHVWVUFWZGRGdUdaMnhzRGdiZ3EzZmEyMXFkT0ptb3VBM3F3VVd6NWlRdmp2UGZHdU9BbFJPRVU1Z0lLcmN0UmJGVWRSM3ltankwYmhRc1duV0tMNkNCeEN4WFhOZE9DeUxnRF9FbmVtYkJHVTVfSTllRkdaS3JaU1F5MkkzRG56dDRYYncwQ3ZGLTA2WFlVUUl4eG9uT2dZLURzMWRQZUkxd2dZQlBNR2dKVzV1d0d4WDY2cFpzLTQ0c1dB?oc=5",
+          "source": "Sydney Times",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-14T13:33:51.000Z",
+          "snippet": "Fortress No More: Why European Central Banks Are Pulling Their Gold Out of the United States Sydney Times",
+          "score": 24,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "c88abd0e528a339d",
+          "cluster_id": "89929880266f",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Sydney Times",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWWkyNHVWVUFWZGRGdUdaMnhzRGdiZ3EzZmEyMXFkT0ptb3VBM3F3VVd6NWlRdmp2UGZHdU9BbFJPRVU1Z0lLcmN0UmJGVWRSM3ltankwYmhRc1duV0tMNkNCeEN4WFhOZE9DeUxnRF9FbmVtYkJHVTVfSTllRkdaS3JaU1F5MkkzRG56dDRYYncwQ3ZGLTA2WFlVUUl4eG9uT2dZLURzMWRQZUkxd2dZQlBNR2dKVzV1d0d4WDY2cFpzLTQ0c1dB?oc=5"
+            }
+          ],
+          "summary": "Fortress No More: Why European Central Banks Are Pulling Their Gold Out of the United States Sydney Times…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-14T22:14:23.754Z"
+        },
+        {
           "id": "6a68f498d5806117",
           "title": "Polar Power and T3 Defense Join Forces to Target US Department of War FORTRESS Energy Resilience Opportunity",
           "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZkJMMG5OSGE2eEtweHlJd09Fd3UweUVkWGlubkwxc21DWkJVaFR6NlY4aGJva21CNWNCbzRpX1lYQTNoamRIZFNSd3NLdUc4YjR3cjJmQk9TbkZ4R1lOdE1LaXpKemZOdHBha01WRFkwSGcwazJxSm45TnYyWUdLRW92bUFZZ2NuMEItNm51LU1iNHBzTjdFYkt1N05vNXRsX1FEVlRiYmJ1QXNxUkJzT29paEtlM0lxZFc1NkJCQk5sV3pZRlkyOFZZemIzY1BmcS1pZTdJM19VRzdzVUI4eUVNTkxDZnZNbnV4dVU3S09oWXh2OXZtWFNtMWdzdDJ4MkxVNUhWNW1YQQ?oc=5",
@@ -1683,7 +1732,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T14:53:48.000Z",
           "snippet": "Polar Power and T3 Defense Join Forces to Target US Department of War FORTRESS Energy Resilience Opportunity TradingView",
-          "score": 24.6,
+          "score": 23.9,
           "flags": [
             {
               "id": "reit",
@@ -1723,7 +1772,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T14:57:38.000Z",
           "snippet": "Polar Power and T3 Defense plan to pursue DoD FORTRESS contracts StreetInsider",
-          "score": 24.6,
+          "score": 23.9,
           "flags": [
             {
               "id": "reit",
@@ -1763,7 +1812,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T15:00:00.000Z",
           "snippet": "How the Black Caps’ key gains in Perth can help them crack Australia’s fortress Adelaide in second test The Post NZ",
-          "score": 24.6,
+          "score": 23.9,
           "flags": [
             {
               "id": "reit",
@@ -1797,7 +1846,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T09:19:37.000Z",
           "snippet": "Enterprise AI Adoption to Redefine the CIO Role in 2027 SMEStreet",
-          "score": 24.4,
+          "score": 23.9,
           "flags": [
             {
               "id": "reit",
@@ -1821,40 +1870,6 @@
           "first_seen": "2026-12-15T13:09:32.628Z"
         },
         {
-          "id": "3ca14afa63b6416f",
-          "title": "How active NFL players continue to redefine all-time sack list",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVR5cmEyOFNnbmNxVWJyV1BqUDBVMzQ1TzRuRWh0T2d0Q3Z3RXY4T0ZLSm1MR0VsSnJDWVhSSUR3N2ZfcS0zRHF5djk2WmFackQtS0gzUnBRWmJYRzVJU21ncHJrRkNFZnc2dDNHNVB6cWVISG1oZElVZGpuejRaV1R1Z1pwN2twczN5MzBZZXFoVEtJa3lpamdtbHZ4LTBwb05PSnJ3Z3lrdw?oc=5",
-          "source": "ESPN",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T09:08:23.000Z",
-          "snippet": "How active NFL players continue to redefine all-time sack list ESPN",
-          "score": 24.3,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "cdaec13f82ce7ebd",
-          "cluster_id": "0a412d7e5e53",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "ESPN",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVR5cmEyOFNnbmNxVWJyV1BqUDBVMzQ1TzRuRWh0T2d0Q3Z3RXY4T0ZLSm1MR0VsSnJDWVhSSUR3N2ZfcS0zRHF5djk2WmFackQtS0gzUnBRWmJYRzVJU21ncHJrRkNFZnc2dDNHNVB6cWVISG1oZElVZGpuejRaV1R1Z1pwN2twczN5MzBZZXFoVEtJa3lpamdtbHZ4LTBwb05PSnJ3Z3lrdw?oc=5"
-            }
-          ],
-          "summary": "How active NFL players continue to redefine all-time sack list ESPN…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-01T23:39:28.844Z"
-        },
-        {
           "id": "737fcc05fe70c2ec",
           "title": "The Wanderers is not what it used to be, and is not a Proteas fortress",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclZjci1JTDJxUEFSaGZPLWtpZl95RlVPNG9meExjdGcxTGQyMDZXczJ6UHAzR3oyTnRDaENFNHVLQzFYRUZDYmlKZEMyNEFOMFpwM3JJd2psTk9qT2p1ak9tY28zM0g1eXFfRWY3Rno4SkYyaXk2R2RUM2ZHVWJHYjRqZ2NPQXE2RU43Z3lCc19LQkRwYTJxUC1wckNOWW50VjRrejNTTlNidy1jUDNYbjNRa0huckdCVV9hbWJyZUc?oc=5",
@@ -1865,7 +1880,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T13:49:01.000Z",
           "snippet": "The Wanderers is not what it used to be, and is not a Proteas fortress TimesLIVE",
-          "score": 24.3,
+          "score": 23.7,
           "flags": [
             {
               "id": "reit",
@@ -1889,6 +1904,34 @@
           "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
+          "id": "8edcae100d27523f",
+          "title": "News | Global law firm secures lease in downtown Charleston office building",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmM3TG5rQ2VnbHQ4Qy1RQTViSUdMc3BPOGR0UTN5alJXeVZ0VnFlV29XRXlwckxCQTRRSm44eGhQb0x6Tlk5Q3JUcExGMTB6NUZkY0pERU1KYUZzamxZNVlmLW5VMC1SQ0V6U2ZTYVVadFJ0NVdnaTU5SF9ZeHd4bG5GclJpOEtsbU1peU4yVHZuaFItYTM5TFJiYXJjNzRIMzZIb2hZRWkyRUM0anc?oc=5",
+          "source": "CoStar",
+          "section": "realestate",
+          "subsection": "uk-transactions",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-16T02:57:23.000Z",
+          "snippet": "News | Global law firm secures lease in downtown Charleston office building CoStar",
+          "score": 23.6,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "898642ade314a79d",
+          "cluster_id": "a2c3370f9ad3",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "CoStar",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmM3TG5rQ2VnbHQ4Qy1RQTViSUdMc3BPOGR0UTN5alJXeVZ0VnFlV29XRXlwckxCQTRRSm44eGhQb0x6Tlk5Q3JUcExGMTB6NUZkY0pERU1KYUZzamxZNVlmLW5VMC1SQ0V6U2ZTYVVadFJ0NVdnaTU5SF9ZeHd4bG5GclJpOEtsbU1peU4yVHZuaFItYTM5TFJiYXJjNzRIMzZIb2hZRWkyRUM0anc?oc=5"
+            }
+          ],
+          "summary": "News | Global law firm secures lease in downtown Charleston office building CoStar…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-16T00:59:50.006Z"
+        },
+        {
           "id": "e4dd1e10a59a650f",
           "title": "Poptain & crew redefine Ndipe Mic sessions",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aR1ZfTmhqeWh6STN3SVQwWFZFVkt5TnhIcE5RN2JDQWVTSHBqcGlOay1xcXlJTWJ1VGJoUHFiZkJ0dVROZ25xRFdLZmFrdVRYdVRLaTdzcFhkSDc5MDhQQ2xUUUREMF9BcTBHWEdndVJvQ19Xc2wyMDhn?oc=5",
@@ -1899,7 +1942,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T07:53:36.000Z",
           "snippet": "Poptain & crew redefine Ndipe Mic sessions NewsDay Zimbabwe",
-          "score": 24.1,
+          "score": 23.6,
           "flags": [
             {
               "id": "reit",
@@ -1919,75 +1962,8 @@
             }
           ],
           "summary": "Poptain & crew redefine Ndipe Mic sessions NewsDay Zimbabwe…",
-          "status": "NEW"
-        },
-        {
-          "id": "09524ec5473a2dae",
-          "title": "Fortress No More: Why European Central Banks Are Pulling Their Gold Out of the United States",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWWkyNHVWVUFWZGRGdUdaMnhzRGdiZ3EzZmEyMXFkT0ptb3VBM3F3VVd6NWlRdmp2UGZHdU9BbFJPRVU1Z0lLcmN0UmJGVWRSM3ltankwYmhRc1duV0tMNkNCeEN4WFhOZE9DeUxnRF9FbmVtYkJHVTVfSTllRkdaS3JaU1F5MkkzRG56dDRYYncwQ3ZGLTA2WFlVUUl4eG9uT2dZLURzMWRQZUkxd2dZQlBNR2dKVzV1d0d4WDY2cFpzLTQ0c1dB?oc=5",
-          "source": "Sydney Times",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-14T13:33:51.000Z",
-          "snippet": "Fortress No More: Why European Central Banks Are Pulling Their Gold Out of the United States Sydney Times",
-          "score": 24.1,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "c88abd0e528a339d",
-          "cluster_id": "89929880266f",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Sydney Times",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWWkyNHVWVUFWZGRGdUdaMnhzRGdiZ3EzZmEyMXFkT0ptb3VBM3F3VVd6NWlRdmp2UGZHdU9BbFJPRVU1Z0lLcmN0UmJGVWRSM3ltankwYmhRc1duV0tMNkNCeEN4WFhOZE9DeUxnRF9FbmVtYkJHVTVfSTllRkdaS3JaU1F5MkkzRG56dDRYYncwQ3ZGLTA2WFlVUUl4eG9uT2dZLURzMWRQZUkxd2dZQlBNR2dKVzV1d0d4WDY2cFpzLTQ0c1dB?oc=5"
-            }
-          ],
-          "summary": "Fortress No More: Why European Central Banks Are Pulling Their Gold Out of the United States Sydney Times…",
           "status": "ONGOING",
-          "first_seen": "2026-12-14T22:14:23.754Z"
-        },
-        {
-          "id": "436f7071f9a0e882",
-          "title": "Ready for cyber attacks: Inside the Italian fortress building Europe’s digital euro",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmpxRlozQ1RXd3FCZGZIZ2s0RW1LN2JsVjFLMlZpOFJIUEtyUUoyNDJOS3VuMnowYzVUSlJteUpVMmowS0lEZU4zd3g2bnkyc0ZNMkdoYVJLR1BxMTlEOHRGZjZuX0k3UVlNa0c3aUhOdU84cXdTTUtmVWtRMHhxMlllMXA5bUEyZ2FqZVNsOXI4ZXFfU0JhUDdhYw?oc=5",
-          "source": "The Independent",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T12:38:00.000Z",
-          "snippet": "Ready for cyber attacks: Inside the Italian fortress building Europe’s digital euro The Independent",
-          "score": 24,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "964fe0f2dc5de9f1",
-          "cluster_id": "d8480b4cd3dc",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "The Independent",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmpxRlozQ1RXd3FCZGZIZ2s0RW1LN2JsVjFLMlZpOFJIUEtyUUoyNDJOS3VuMnowYzVUSlJteUpVMmowS0lEZU4zd3g2bnkyc0ZNMkdoYVJLR1BxMTlEOHRGZjZuX0k3UVlNa0c3aUhOdU84cXdTTUtmVWtRMHhxMlllMXA5bUEyZ2FqZVNsOXI4ZXFfU0JhUDdhYw?oc=5"
-            }
-          ],
-          "summary": "Ready for cyber attacks: Inside the Italian fortress building Europe’s digital euro The Independent…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
+          "first_seen": "2026-12-16T04:54:40.564Z"
         },
         {
           "id": "6031e25dfbb6ef08",
@@ -2000,7 +1976,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T07:03:38.000Z",
           "snippet": "Tech X Launches JTC Virtual Yard Platform to Redefine Container Yard Management LM - Logistics Manager",
-          "score": 24,
+          "score": 23.5,
           "flags": [
             {
               "id": "reit",
@@ -2024,40 +2000,6 @@
           "first_seen": "2026-12-15T08:10:26.144Z"
         },
         {
-          "id": "2aea8a9de7cd45bf",
-          "title": "Ruins to Fortress 1.0 is out now",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jQ0JZd3JjQWE5TEV6VGc5d0FJMy13UVZMNFFlaDRHdnJ3NnpQNEtKRHdPT1hSS3pRUldTM2dzNjZUa0dJUm5ETDVXakYyUGFfeHBDcTV4SVJHTDdvc3JvZG1tZHdWV1NnaFE?oc=5",
-          "source": "Games Press",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T11:59:59.000Z",
-          "snippet": "Ruins to Fortress 1.0 is out now Games Press",
-          "score": 23.9,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "184b72ee30c9538d",
-          "cluster_id": "1175af5ef8ba",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Games Press",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jQ0JZd3JjQWE5TEV6VGc5d0FJMy13UVZMNFFlaDRHdnJ3NnpQNEtKRHdPT1hSS3pRUldTM2dzNjZUa0dJUm5ETDVXakYyUGFfeHBDcTV4SVJHTDdvc3JvZG1tZHdWV1NnaFE?oc=5"
-            }
-          ],
-          "summary": "Ruins to Fortress 1.0 is out now Games Press…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-15T08:10:26.144Z"
-        },
-        {
           "id": "9ed2602c209e6910",
           "title": "Dubai's ARMAF teams up with Neymar Jr. to redefine fragrance excellence",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa1NNdHd2RE14VDVwZHpQNnRnQ2NhM3dtT3ZXTHJiR3NMWmlYaU9uQ2oyVFFpX1lDek84YzZsNnVhUGRjZ0dhOE1zRzhKa0NvbVo0eDEtOWo0bkRiZHNlRXNkbk9hTEJaSlMweDlsQWJIYzZ1RUpMdE4wOFRFamJwVW5QSHdkMUs5ZlNJQWpHUUNEU1pKTEtUTXFPYU1rVnFhNkNfRzZKSUpydVJjSnRxLXV2czB2X3Uzbk9SSENqZlRWUdIB1AFBVV95cUxOVy1xemNpdDgyOWppX3ZoNWw0QVZMNWtpRkxVVTkxYnNDS21oaDdxbGRhelc2WUtCdmRyeUFWb3ZndFdzSlkzb2NCZi1CTzB6MVhVR1V5UmxzTmtpNTl5SElmeHJ6OTIyT3RYaHVYREZabWpGOHZ1MEJPcFl2SkNXdC1rTlh0NTJBSWM1aVN3eXB2emRiMTRUd192V3hnVmtuX0d0ek1VcTZjUTRrWmQtNnZuVVdfMXFqSGVoTDR0WVFIeWgxcXdmRlJHRm9jM0dZRTZ3Wg?oc=5",
@@ -2068,7 +2010,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T06:51:39.000Z",
           "snippet": "Dubai's ARMAF teams up with Neymar Jr. to redefine fragrance excellence Gulf News",
-          "score": 23.9,
+          "score": 23.5,
           "flags": [
             {
               "id": "reit",
@@ -2092,17 +2034,17 @@
           "first_seen": "2026-12-15T08:10:26.144Z"
         },
         {
-          "id": "0860422bb7386aff",
-          "title": "Book Salon: Fortress Besieged",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FT1o0OVRxM3hERllfajNjSTNwUjhMbTlZZHZNclVWY2p5UmlnaUNWRnFsUjJrLWNpZHBDeGxlaFJJNkREb21HczM2cnpzai1YSXJsLVpkakttd0dPSTNZTHFFQzJ1Z0RQTkNvVHFPSWpaalhSeWZNS1NZaw?oc=5",
-          "source": "Asia Society",
+          "id": "436f7071f9a0e882",
+          "title": "Ready for cyber attacks: Inside the Italian fortress building Europe’s digital euro",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmpxRlozQ1RXd3FCZGZIZ2s0RW1LN2JsVjFLMlZpOFJIUEtyUUoyNDJOS3VuMnowYzVUSlJteUpVMmowS0lEZU4zd3g2bnkyc0ZNMkdoYVJLR1BxMTlEOHRGZjZuX0k3UVlNa0c3aUhOdU84cXdTTUtmVWtRMHhxMlllMXA5bUEyZ2FqZVNsOXI4ZXFfU0JhUDdhYw?oc=5",
+          "source": "The Independent",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-15T11:38:50.000Z",
-          "snippet": "Book Salon: Fortress Besieged Asia Society",
-          "score": 23.8,
+          "published_at": "2026-12-15T12:38:00.000Z",
+          "snippet": "Ready for cyber attacks: Inside the Italian fortress building Europe’s digital euro The Independent",
+          "score": 23.4,
           "flags": [
             {
               "id": "reit",
@@ -2111,19 +2053,19 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "e3e319619f4b0099",
-          "cluster_id": "28846f13e59b",
+          "content_hash": "964fe0f2dc5de9f1",
+          "cluster_id": "d8480b4cd3dc",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Asia Society",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FT1o0OVRxM3hERllfajNjSTNwUjhMbTlZZHZNclVWY2p5UmlnaUNWRnFsUjJrLWNpZHBDeGxlaFJJNkREb21HczM2cnpzai1YSXJsLVpkakttd0dPSTNZTHFFQzJ1Z0RQTkNvVHFPSWpaalhSeWZNS1NZaw?oc=5"
+              "source": "The Independent",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmpxRlozQ1RXd3FCZGZIZ2s0RW1LN2JsVjFLMlZpOFJIUEtyUUoyNDJOS3VuMnowYzVUSlJteUpVMmowS0lEZU4zd3g2bnkyc0ZNMkdoYVJLR1BxMTlEOHRGZjZuX0k3UVlNa0c3aUhOdU84cXdTTUtmVWtRMHhxMlllMXA5bUEyZ2FqZVNsOXI4ZXFfU0JhUDdhYw?oc=5"
             }
           ],
-          "summary": "Book Salon: Fortress Besieged Asia Society…",
+          "summary": "Ready for cyber attacks: Inside the Italian fortress building Europe’s digital euro The Independent…",
           "status": "ONGOING",
-          "first_seen": "2026-12-15T13:09:32.628Z"
+          "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
           "id": "c6d2873108092aff",
@@ -2136,7 +2078,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T05:58:00.000Z",
           "snippet": "Growthpoint Properties Australia (ASX:GOZ): Perth Airport Sale Brings Gearing Into Focus Kalkine",
-          "score": 23.8,
+          "score": 23.4,
           "flags": [
             {
               "id": "reit",
@@ -2160,17 +2102,17 @@
           "first_seen": "2026-12-15T13:09:32.628Z"
         },
         {
-          "id": "593a159b08df85bf",
-          "title": "Path Of Exile 2 1.0 Atlas And Endgame Guide: The 75-Point Atlas Tree, Fortress Maps, Waystones And Castles",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOHE5V3VPUmYxWHpJYnFRM2kxWjBrNERwNUNEcHBVMXJUeDc3SmM1cTVJMlJOdVRxNGFDMGFHcmFkbkpBOFUtYWdoZlVnelRxNmhNdzZ4VTU0cEdtdlZXVk9vTm10WHcxbFBHNGpjckw1bS1JQTFaSjZTcFhhZXA5RWhsNWhMTFVXelV5bmlqd01yRENyd0FxdXMzaDJ1MnNFdHY5VjZqWUNjSklwVUQ5TkFfaDkwNXEyaFY1eEVQcmxoNW9BQzJRbGl5eWVnREp2Qjc2bW5kZVRIcnc1QmlOUi1zT1k0dnFBcTRPQ2huNA?oc=5",
-          "source": "GameFragger.com",
+          "id": "0860422bb7386aff",
+          "title": "Book Salon: Fortress Besieged",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FT1o0OVRxM3hERllfajNjSTNwUjhMbTlZZHZNclVWY2p5UmlnaUNWRnFsUjJrLWNpZHBDeGxlaFJJNkREb21HczM2cnpzai1YSXJsLVpkakttd0dPSTNZTHFFQzJ1Z0RQTkNvVHFPSWpaalhSeWZNS1NZaw?oc=5",
+          "source": "Asia Society",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-15T11:15:00.000Z",
-          "snippet": "Path Of Exile 2 1.0 Atlas And Endgame Guide: The 75-Point Atlas Tree, Fortress Maps, Waystones And Castles GameFragger.com",
-          "score": 23.7,
+          "published_at": "2026-12-15T11:38:50.000Z",
+          "snippet": "Book Salon: Fortress Besieged Asia Society",
+          "score": 23.3,
           "flags": [
             {
               "id": "reit",
@@ -2179,19 +2121,53 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "25b5a4d0126a1022",
-          "cluster_id": "c9fc202d9b03",
+          "content_hash": "e3e319619f4b0099",
+          "cluster_id": "28846f13e59b",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "GameFragger.com",
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOHE5V3VPUmYxWHpJYnFRM2kxWjBrNERwNUNEcHBVMXJUeDc3SmM1cTVJMlJOdVRxNGFDMGFHcmFkbkpBOFUtYWdoZlVnelRxNmhNdzZ4VTU0cEdtdlZXVk9vTm10WHcxbFBHNGpjckw1bS1JQTFaSjZTcFhhZXA5RWhsNWhMTFVXelV5bmlqd01yRENyd0FxdXMzaDJ1MnNFdHY5VjZqWUNjSklwVUQ5TkFfaDkwNXEyaFY1eEVQcmxoNW9BQzJRbGl5eWVnREp2Qjc2bW5kZVRIcnc1QmlOUi1zT1k0dnFBcTRPQ2huNA?oc=5"
+              "source": "Asia Society",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FT1o0OVRxM3hERllfajNjSTNwUjhMbTlZZHZNclVWY2p5UmlnaUNWRnFsUjJrLWNpZHBDeGxlaFJJNkREb21HczM2cnpzai1YSXJsLVpkakttd0dPSTNZTHFFQzJ1Z0RQTkNvVHFPSWpaalhSeWZNS1NZaw?oc=5"
             }
           ],
-          "summary": "Path Of Exile 2 1.0 Atlas And Endgame Guide: The 75-Point Atlas Tree, Fortress Maps, Waystones And Castles GameFragger.com…",
+          "summary": "Book Salon: Fortress Besieged Asia Society…",
           "status": "ONGOING",
           "first_seen": "2026-12-15T13:09:32.628Z"
+        },
+        {
+          "id": "2aea8a9de7cd45bf",
+          "title": "Ruins to Fortress 1.0 is out now",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jQ0JZd3JjQWE5TEV6VGc5d0FJMy13UVZMNFFlaDRHdnJ3NnpQNEtKRHdPT1hSS3pRUldTM2dzNjZUa0dJUm5ETDVXakYyUGFfeHBDcTV4SVJHTDdvc3JvZG1tZHdWV1NnaFE?oc=5",
+          "source": "Games Press",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-15T11:59:59.000Z",
+          "snippet": "Ruins to Fortress 1.0 is out now Games Press",
+          "score": 23.3,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "184b72ee30c9538d",
+          "cluster_id": "1175af5ef8ba",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Games Press",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jQ0JZd3JjQWE5TEV6VGc5d0FJMy13UVZMNFFlaDRHdnJ3NnpQNEtKRHdPT1hSS3pRUldTM2dzNjZUa0dJUm5ETDVXakYyUGFfeHBDcTV4SVJHTDdvc3JvZG1tZHdWV1NnaFE?oc=5"
+            }
+          ],
+          "summary": "Ruins to Fortress 1.0 is out now Games Press…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-15T08:10:26.144Z"
         },
         {
           "id": "737d22a2d240d85f",
@@ -2204,7 +2180,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T05:01:22.000Z",
           "snippet": "Why 2027 Will Redefine AI Engineering: From Writing Code to Governing Connected Intelligence CXOToday.com",
-          "score": 23.7,
+          "score": 23.3,
           "flags": [
             {
               "id": "reit",
@@ -2238,7 +2214,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T05:31:28.000Z",
           "snippet": "OpenAI Introduces Skydive: A New Era of Voice-Driven Computing Could Redefine Human–Computer Interaction CXO Digitalpulse",
-          "score": 23.7,
+          "score": 23.3,
           "flags": [
             {
               "id": "reit",
@@ -2262,17 +2238,17 @@
           "first_seen": "2026-12-15T08:10:26.144Z"
         },
         {
-          "id": "64d7e5a5ea103928",
-          "title": "REG - JPMorgan Asset Mngt SEGRO PLC - Form 8.3-SEGRO plc",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnRtOG9zdURHbnVrTENjMlhDVGE0MF9sLXF5dmtVQVFTaVJ0V00yWkR1X1JodVVYWV9KV2o3dXpNRWFOTkNuZkdBQmd2ZUtyNGkyaUhCT0tSRERZNXM2bkJyazUyek9SWHlsdmZUWTh1SVVUcVF6UnEwZU5TZXFaVk9KRG4tdVhZQ2pxdThKeGZqVDh6M0RvTUZmRGRUT18yNWtqdXJUSHlqakxBbFc1aDV3Z2U4RmZPSUNLdG1oQkpBemtHdV9N?oc=5",
-          "source": "TradingView",
+          "id": "593a159b08df85bf",
+          "title": "Path Of Exile 2 1.0 Atlas And Endgame Guide: The 75-Point Atlas Tree, Fortress Maps, Waystones And Castles",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOHE5V3VPUmYxWHpJYnFRM2kxWjBrNERwNUNEcHBVMXJUeDc3SmM1cTVJMlJOdVRxNGFDMGFHcmFkbkpBOFUtYWdoZlVnelRxNmhNdzZ4VTU0cEdtdlZXVk9vTm10WHcxbFBHNGpjckw1bS1JQTFaSjZTcFhhZXA5RWhsNWhMTFVXelV5bmlqd01yRENyd0FxdXMzaDJ1MnNFdHY5VjZqWUNjSklwVUQ5TkFfaDkwNXEyaFY1eEVQcmxoNW9BQzJRbGl5eWVnREp2Qjc2bW5kZVRIcnc1QmlOUi1zT1k0dnFBcTRPQ2huNA?oc=5",
+          "source": "GameFragger.com",
           "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-15T14:47:03.000Z",
-          "snippet": "REG - JPMorgan Asset Mngt SEGRO PLC - Form 8.3-SEGRO plc TradingView",
-          "score": 23.6,
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-15T11:15:00.000Z",
+          "snippet": "Path Of Exile 2 1.0 Atlas And Endgame Guide: The 75-Point Atlas Tree, Fortress Maps, Waystones And Castles GameFragger.com",
+          "score": 23.2,
           "flags": [
             {
               "id": "reit",
@@ -2281,8 +2257,144 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "7dea243ed3414afd",
-          "cluster_id": "270b15620af7",
+          "content_hash": "25b5a4d0126a1022",
+          "cluster_id": "c9fc202d9b03",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "GameFragger.com",
+              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOHE5V3VPUmYxWHpJYnFRM2kxWjBrNERwNUNEcHBVMXJUeDc3SmM1cTVJMlJOdVRxNGFDMGFHcmFkbkpBOFUtYWdoZlVnelRxNmhNdzZ4VTU0cEdtdlZXVk9vTm10WHcxbFBHNGpjckw1bS1JQTFaSjZTcFhhZXA5RWhsNWhMTFVXelV5bmlqd01yRENyd0FxdXMzaDJ1MnNFdHY5VjZqWUNjSklwVUQ5TkFfaDkwNXEyaFY1eEVQcmxoNW9BQzJRbGl5eWVnREp2Qjc2bW5kZVRIcnc1QmlOUi1zT1k0dnFBcTRPQ2huNA?oc=5"
+            }
+          ],
+          "summary": "Path Of Exile 2 1.0 Atlas And Endgame Guide: The 75-Point Atlas Tree, Fortress Maps, Waystones And Castles GameFragger.com…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-15T13:09:32.628Z"
+        },
+        {
+          "id": "f19b24a96fd66802",
+          "title": "Tenders out for £200m City office makeover at Coleman Street",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVVqQ3F3UENmaFlITERCS0VKdlg4Q3U3RGRxVFBVN2RPQm9TanVLdDF5R3U0NmpTQUhxdGZuYlE1amp2aXRCV2tWNkJiT2dlNml3dnFhS1FOekYzRDE3b05adXREVVplc0hrNU42dVhzN21jdUJ2U0gyMWpBclMxWlh0Q1lpTE8zTnNqLThjbHF3QTJpS0o1RF80RlNxenhudVBBVW8wN2lKUE0?oc=5",
+          "source": "Building",
+          "section": "realestate",
+          "subsection": "uk-leasing",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-14T12:15:55.000Z",
+          "snippet": "Tenders out for £200m City office makeover at Coleman Street Building",
+          "score": 23,
+          "flags": [
+            {
+              "id": "big-deal",
+              "label": "£20m+ DEAL",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "acf6a9012a88037a",
+          "cluster_id": "d3b3e40af318",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Building",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVVqQ3F3UENmaFlITERCS0VKdlg4Q3U3RGRxVFBVN2RPQm9TanVLdDF5R3U0NmpTQUhxdGZuYlE1amp2aXRCV2tWNkJiT2dlNml3dnFhS1FOekYzRDE3b05adXREVVplc0hrNU42dVhzN21jdUJ2U0gyMWpBclMxWlh0Q1lpTE8zTnNqLThjbHF3QTJpS0o1RF80RlNxenhudVBBVW8wN2lKUE0?oc=5"
+            }
+          ],
+          "summary": "Tenders out for £200m City office makeover at Coleman Street Building…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-14T22:14:23.754Z"
+        },
+        {
+          "id": "207ae8bda76cea7b",
+          "title": "Vukile stock expands retail portfolio with Botshabelo Mall deal",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZTJHc29McjFLRGZCanJkb042OFJlZ1hIUHdsVnQ2SF83R1FzQXdZSkJnM2tBaFlqVUtVTmMyQWFIS2tWeWw2YWlBYVoxZzl3S1RPQV9mQ0lkRlE4aF8wUEFQRnNsOWh0aWNHWEZsZlhidk45WnVPRURJQVNobnBKcWlEU1JhcjJxZ2gtMEwxZGh2Tm9zTnYwREVXT1Z0SWpNVjBNYVRZR3JnMGtCeFVJejF6TFpqOFJraFh1THFyZw?oc=5",
+          "source": "ad-hoc-news.de",
+          "section": "realestate",
+          "subsection": "sa-cre",
+          "geo": "sa",
+          "feedWeight": 6,
+          "published_at": "2026-12-14T00:44:30.000Z",
+          "snippet": "Vukile stock expands retail portfolio with Botshabelo Mall deal ad-hoc-news.de",
+          "score": 23,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "59046059eb32aa7c",
+          "cluster_id": "bed5ac20bfd2",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "ad-hoc-news.de",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZTJHc29McjFLRGZCanJkb042OFJlZ1hIUHdsVnQ2SF83R1FzQXdZSkJnM2tBaFlqVUtVTmMyQWFIS2tWeWw2YWlBYVoxZzl3S1RPQV9mQ0lkRlE4aF8wUEFQRnNsOWh0aWNHWEZsZlhidk45WnVPRURJQVNobnBKcWlEU1JhcjJxZ2gtMEwxZGh2Tm9zTnYwREVXT1Z0SWpNVjBNYVRZR3JnMGtCeFVJejF6TFpqOFJraFh1THFyZw?oc=5"
+            }
+          ],
+          "summary": "Vukile stock expands retail portfolio with Botshabelo Mall deal ad-hoc-news.de…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-14T02:17:38.138Z"
+        },
+        {
+          "id": "fce83c68852a69d8",
+          "title": "Dead Donor Rule In Age Of Brain Death: Should Science Redefine Legal Death?",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnBUazZiQW9iQlh1aVhXUkw3d1hTQXpocWF6OWpvTG04M1RoSXBkOVowbTRwRWl2R0xuZzc2cGxJcXBjNnE5eTN6bGhSc2ZtZ3I4ZWdxdGhpWWkwTWJiYURfWDRBaUtSejN0UjZra3Y0MEVhU2ZSLXhOWkdmRm1GaDcyLTBQbDNtS2sxbGlocFlDV0NCeXV3bkI3eWtqX3d0MHFSTDhDWDVCdWkyX0RwTm5R0gG3AUFVX3lxTE9BeHo0bkdvM3NibU5fcFExR2RBc1pRalVjNHNHNThjTk1MUmQ4YVBIaXdtOEp1Nzl3NXdHZ0lkancxem5jWTZvdDVfdkhZS0txZnVkVWtkQ2wyYUk5cU15TUpaa3dFZHp1eGxnakRyd2s2N2JzUHhfNk9xczMtQmlzMkFLUDR4azc4T0t6VEg4amVJdEVqcXRyN3R5T01FSmVRMkhRcFAyTm9EZ1Q1dWl2TzZZcW5xZw?oc=5",
+          "source": "Live Law",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-15T03:00:07.000Z",
+          "snippet": "Dead Donor Rule In Age Of Brain Death: Should Science Redefine Legal Death? Live Law",
+          "score": 23,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "df5eb8ef0e7e5359",
+          "cluster_id": "7e32b18cc0db",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Live Law",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnBUazZiQW9iQlh1aVhXUkw3d1hTQXpocWF6OWpvTG04M1RoSXBkOVowbTRwRWl2R0xuZzc2cGxJcXBjNnE5eTN6bGhSc2ZtZ3I4ZWdxdGhpWWkwTWJiYURfWDRBaUtSejN0UjZra3Y0MEVhU2ZSLXhOWkdmRm1GaDcyLTBQbDNtS2sxbGlocFlDV0NCeXV3bkI3eWtqX3d0MHFSTDhDWDVCdWkyX0RwTm5R0gG3AUFVX3lxTE9BeHo0bkdvM3NibU5fcFExR2RBc1pRalVjNHNHNThjTk1MUmQ4YVBIaXdtOEp1Nzl3NXdHZ0lkancxem5jWTZvdDVfdkhZS0txZnVkVWtkQ2wyYUk5cU15TUpaa3dFZHp1eGxnakRyd2s2N2JzUHhfNk9xczMtQmlzMkFLUDR4azc4T0t6VEg4amVJdEVqcXRyN3R5T01FSmVRMkhRcFAyTm9EZ1Q1dWl2TzZZcW5xZw?oc=5"
+            }
+          ],
+          "summary": "Dead Donor Rule In Age Of Brain Death: Should Science Redefine Legal Death?…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-15T08:10:26.144Z"
+        },
+        {
+          "id": "e6324b6ceb4b4882",
+          "title": "REG - Barclays PLC SEGRO PLC - Form 8.3 SEGRO PLC",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjQzZTMwYTRqOXI1UjEzRWVMU3BaTS1obzRROUdiQTNiTFlXSTlGU0ZZUzRTY3lWUFNyR21SdnIyenQ3Y3p5WndYR2pPN2h1WjlzbTQxMXFUOHFjcHl4cll2YzlBcDI0N0hyTm9XR0NxQWY5dFNIMlh2bktia2tJYnFPY2JlOHBXbXJoc2twelktNm9yWWRRejVvNnJXc2FGRV81dTBRM0Y0U25hU2ZLcFJHR1VVa0dvY05lZ3R3?oc=5",
+          "source": "TradingView",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-15T14:41:00.000Z",
+          "snippet": "REG - Barclays PLC SEGRO PLC - Form 8.3 SEGRO PLC TradingView",
+          "score": 22.9,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "59744049bc41491a",
+          "cluster_id": "1b8aca87b783",
           "duplicate_count": 2,
           "also_in": [
             "TradingView"
@@ -2290,16 +2402,15 @@
           "all_links": [
             {
               "source": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnRtOG9zdURHbnVrTENjMlhDVGE0MF9sLXF5dmtVQVFTaVJ0V00yWkR1X1JodVVYWV9KV2o3dXpNRWFOTkNuZkdBQmd2ZUtyNGkyaUhCT0tSRERZNXM2bkJyazUyek9SWHlsdmZUWTh1SVVUcVF6UnEwZU5TZXFaVk9KRG4tdVhZQ2pxdThKeGZqVDh6M0RvTUZmRGRUT18yNWtqdXJUSHlqakxBbFc1aDV3Z2U4RmZPSUNLdG1oQkpBemtHdV9N?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjQzZTMwYTRqOXI1UjEzRWVMU3BaTS1obzRROUdiQTNiTFlXSTlGU0ZZUzRTY3lWUFNyR21SdnIyenQ3Y3p5WndYR2pPN2h1WjlzbTQxMXFUOHFjcHl4cll2YzlBcDI0N0hyTm9XR0NxQWY5dFNIMlh2bktia2tJYnFPY2JlOHBXbXJoc2twelktNm9yWWRRejVvNnJXc2FGRV81dTBRM0Y0U25hU2ZLcFJHR1VVa0dvY05lZ3R3?oc=5"
             },
             {
               "source": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjQzZTMwYTRqOXI1UjEzRWVMU3BaTS1obzRROUdiQTNiTFlXSTlGU0ZZUzRTY3lWUFNyR21SdnIyenQ3Y3p5WndYR2pPN2h1WjlzbTQxMXFUOHFjcHl4cll2YzlBcDI0N0hyTm9XR0NxQWY5dFNIMlh2bktia2tJYnFPY2JlOHBXbXJoc2twelktNm9yWWRRejVvNnJXc2FGRV81dTBRM0Y0U25hU2ZLcFJHR1VVa0dvY05lZ3R3?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnRtOG9zdURHbnVrTENjMlhDVGE0MF9sLXF5dmtVQVFTaVJ0V00yWkR1X1JodVVYWV9KV2o3dXpNRWFOTkNuZkdBQmd2ZUtyNGkyaUhCT0tSRERZNXM2bkJyazUyek9SWHlsdmZUWTh1SVVUcVF6UnEwZU5TZXFaVk9KRG4tdVhZQ2pxdThKeGZqVDh6M0RvTUZmRGRUT18yNWtqdXJUSHlqakxBbFc1aDV3Z2U4RmZPSUNLdG1oQkpBemtHdV9N?oc=5"
             }
           ],
-          "summary": "REG - JPMorgan Asset Mngt SEGRO PLC - Form 8.3-SEGRO plc TradingView…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
+          "summary": "REG - Barclays PLC SEGRO PLC - Form 8.3 SEGRO PLC TradingView…",
+          "status": "NEW"
         },
         {
           "id": "6bf964e5b1dc418a",
@@ -2312,7 +2423,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-15T14:47:04.000Z",
           "snippet": "Form 8.3 - The Vanguard Group, Inc.: SEGRO plc (Dec 15, 2026) www.sharewise.com",
-          "score": 23.6,
+          "score": 22.9,
           "flags": [
             {
               "id": "reit",
@@ -2346,7 +2457,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T09:30:02.000Z",
           "snippet": "Mercedes Benz S 680 Guard : S-Fortress motoringworld.in",
-          "score": 23.4,
+          "score": 22.9,
           "flags": [
             {
               "id": "reit",
@@ -2370,74 +2481,6 @@
           "first_seen": "2026-12-15T13:09:32.628Z"
         },
         {
-          "id": "fce83c68852a69d8",
-          "title": "Dead Donor Rule In Age Of Brain Death: Should Science Redefine Legal Death?",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnBUazZiQW9iQlh1aVhXUkw3d1hTQXpocWF6OWpvTG04M1RoSXBkOVowbTRwRWl2R0xuZzc2cGxJcXBjNnE5eTN6bGhSc2ZtZ3I4ZWdxdGhpWWkwTWJiYURfWDRBaUtSejN0UjZra3Y0MEVhU2ZSLXhOWkdmRm1GaDcyLTBQbDNtS2sxbGlocFlDV0NCeXV3bkI3eWtqX3d0MHFSTDhDWDVCdWkyX0RwTm5R0gG3AUFVX3lxTE9BeHo0bkdvM3NibU5fcFExR2RBc1pRalVjNHNHNThjTk1MUmQ4YVBIaXdtOEp1Nzl3NXdHZ0lkancxem5jWTZvdDVfdkhZS0txZnVkVWtkQ2wyYUk5cU15TUpaa3dFZHp1eGxnakRyd2s2N2JzUHhfNk9xczMtQmlzMkFLUDR4azc4T0t6VEg4amVJdEVqcXRyN3R5T01FSmVRMkhRcFAyTm9EZ1Q1dWl2TzZZcW5xZw?oc=5",
-          "source": "Live Law",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T03:00:07.000Z",
-          "snippet": "Dead Donor Rule In Age Of Brain Death: Should Science Redefine Legal Death? Live Law",
-          "score": 23.4,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "df5eb8ef0e7e5359",
-          "cluster_id": "7e32b18cc0db",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Live Law",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnBUazZiQW9iQlh1aVhXUkw3d1hTQXpocWF6OWpvTG04M1RoSXBkOVowbTRwRWl2R0xuZzc2cGxJcXBjNnE5eTN6bGhSc2ZtZ3I4ZWdxdGhpWWkwTWJiYURfWDRBaUtSejN0UjZra3Y0MEVhU2ZSLXhOWkdmRm1GaDcyLTBQbDNtS2sxbGlocFlDV0NCeXV3bkI3eWtqX3d0MHFSTDhDWDVCdWkyX0RwTm5R0gG3AUFVX3lxTE9BeHo0bkdvM3NibU5fcFExR2RBc1pRalVjNHNHNThjTk1MUmQ4YVBIaXdtOEp1Nzl3NXdHZ0lkancxem5jWTZvdDVfdkhZS0txZnVkVWtkQ2wyYUk5cU15TUpaa3dFZHp1eGxnakRyd2s2N2JzUHhfNk9xczMtQmlzMkFLUDR4azc4T0t6VEg4amVJdEVqcXRyN3R5T01FSmVRMkhRcFAyTm9EZ1Q1dWl2TzZZcW5xZw?oc=5"
-            }
-          ],
-          "summary": "Dead Donor Rule In Age Of Brain Death: Should Science Redefine Legal Death?…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-15T08:10:26.144Z"
-        },
-        {
-          "id": "c8cbecfb19e62023",
-          "title": "Artists excitedly share their feelings ahead of the \"Flower Fortress\" show.",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUx6WmJ2ai1ZVnB1TElxbGJacHBzY095cUt6MWFPb0hTLUVRT3dOM0hNQm5ELVpianpuelpNS2V0MXpBbTBIblYwUlNmY0lwRHJZcGVSY18zZ1RjYnM1amZybkdxakZLTndrZ1Y1dG41dEJTQjZwUHBXUVQ2YXBYTEswUVMyYzN4UEZPNTQtSlU3Q0Np?oc=5",
-          "source": "Vietnam.vn",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T08:25:52.000Z",
-          "snippet": "Artists excitedly share their feelings ahead of the \"Flower Fortress\" show. Vietnam.vn",
-          "score": 23.2,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "6d1b25277776fe07",
-          "cluster_id": "c4db0fdbc7b8",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Vietnam.vn",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUx6WmJ2ai1ZVnB1TElxbGJacHBzY095cUt6MWFPb0hTLUVRT3dOM0hNQm5ELVpianpuelpNS2V0MXpBbTBIblYwUlNmY0lwRHJZcGVSY18zZ1RjYnM1amZybkdxakZLTndrZ1Y1dG41dEJTQjZwUHBXUVQ2YXBYTEswUVMyYzN4UEZPNTQtSlU3Q0Np?oc=5"
-            }
-          ],
-          "summary": "Artists excitedly share their feelings ahead of the \"Flower Fortress\" show.",
-          "status": "ONGOING",
-          "first_seen": "2026-12-15T13:09:32.628Z"
-        },
-        {
           "id": "430280dd2d141117",
           "title": "RetailVolts and Infiniti Markets Announce Strategic Partnership to Redefine Issuer Intelligence",
           "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQODdWTzA5RzA0dGhsdWlqaTcwZThRRlNQNWpFakRUSFZILWk5dk1TTGplVXlHenZGR0VvWE1QeWRyLVFCMW9Cd0NsSW1fNnhBcFZTTVdGTDhrVTZvVXVGdWQzaTlKTjdpOFM3UXNURVgyaWlTUWxBemNIaS15dVVuRlFMT3ZMdGJKaUx2RDhjVmF5ejE1XzJ0eF8tVnVZWG5KV0M3c0xUZVZkMy1RWk9oQkVJVi1hRFlBcklmVVRxaHFCRkFrOW9pRklleU9UUXd0RmdlSXpWRWhJb1dzNkl1dy1ZOG9OcE5DREd6NDUwMVFZMjFsaTAtVDBIUTRVWDhrSmNtZTFOZ05uTkdtbXQ1dlhfeUw5cWQ1TGdfUHZ3YUlTQTlXTXowZg?oc=5",
@@ -2448,7 +2491,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-15T01:05:02.000Z",
           "snippet": "RetailVolts and Infiniti Markets Announce Strategic Partnership to Redefine Issuer Intelligence hannapub.com",
-          "score": 23.1,
+          "score": 22.8,
           "flags": [
             {
               "id": "reit",
@@ -2493,147 +2536,17 @@
           "first_seen": "2026-12-15T13:09:32.628Z"
         },
         {
-          "id": "f19b24a96fd66802",
-          "title": "Tenders out for £200m City office makeover at Coleman Street",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVVqQ3F3UENmaFlITERCS0VKdlg4Q3U3RGRxVFBVN2RPQm9TanVLdDF5R3U0NmpTQUhxdGZuYlE1amp2aXRCV2tWNkJiT2dlNml3dnFhS1FOekYzRDE3b05adXREVVplc0hrNU42dVhzN21jdUJ2U0gyMWpBclMxWlh0Q1lpTE8zTnNqLThjbHF3QTJpS0o1RF80RlNxenhudVBBVW8wN2lKUE0?oc=5",
-          "source": "Building",
-          "section": "realestate",
-          "subsection": "uk-leasing",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-14T12:15:55.000Z",
-          "snippet": "Tenders out for £200m City office makeover at Coleman Street Building",
-          "score": 23,
-          "flags": [
-            {
-              "id": "big-deal",
-              "label": "£20m+ DEAL",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "acf6a9012a88037a",
-          "cluster_id": "d3b3e40af318",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Building",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVVqQ3F3UENmaFlITERCS0VKdlg4Q3U3RGRxVFBVN2RPQm9TanVLdDF5R3U0NmpTQUhxdGZuYlE1amp2aXRCV2tWNkJiT2dlNml3dnFhS1FOekYzRDE3b05adXREVVplc0hrNU42dVhzN21jdUJ2U0gyMWpBclMxWlh0Q1lpTE8zTnNqLThjbHF3QTJpS0o1RF80RlNxenhudVBBVW8wN2lKUE0?oc=5"
-            }
-          ],
-          "summary": "Tenders out for £200m City office makeover at Coleman Street Building…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-14T22:14:23.754Z"
-        },
-        {
-          "id": "43c8302c0d07699d",
-          "title": "News | Rudin’s 41 Madison office tower reaches 99% leased in Manhattan",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcnVZaGJubWNza3UtM2dFdENtRzZtcVE1RFJtcS1Ka3BSeUNKemxjNWxfeEhTT25HQjhCNmIwZ3BKUEs4MlVnblBvc1AySlJlTDMxalJ3QXNfUk1vcVo0bGNFRTB6RmZUUk4zOG8zZ3VZNFBFQXZuMnRETnpRMHJacTZKb3VqTm1SREhUV0NmSjRDenhWaXNVZ0lwSnRLeDRCNjdaSWhR?oc=5",
-          "source": "CoStar",
-          "section": "realestate",
-          "subsection": "uk-transactions",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-15T22:23:04.000Z",
-          "snippet": "News | Rudin’s 41 Madison office tower reaches 99% leased in Manhattan CoStar",
-          "score": 23,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "204e625f93b59129",
-          "cluster_id": "b7bc3f41bc80",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "CoStar",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcnVZaGJubWNza3UtM2dFdENtRzZtcVE1RFJtcS1Ka3BSeUNKemxjNWxfeEhTT25HQjhCNmIwZ3BKUEs4MlVnblBvc1AySlJlTDMxalJ3QXNfUk1vcVo0bGNFRTB6RmZUUk4zOG8zZ3VZNFBFQXZuMnRETnpRMHJacTZKb3VqTm1SREhUV0NmSjRDenhWaXNVZ0lwSnRLeDRCNjdaSWhR?oc=5"
-            }
-          ],
-          "summary": "News | Rudin’s 41 Madison office tower reaches 99% leased in Manhattan CoStar…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
-        },
-        {
-          "id": "d64b2592c7b89ce4",
-          "title": "British Land (LSE:BLND) Trims Its Convertible Exchange Price After The Dividend",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGpPR0cxaGZ2Y1BicFVoczhFVEV1eHZ3RlZwelpoVDhGbHRJVjdibzdERWVXSHhSNEJUdzhiWUtSUHlZTjZKOGtURFJBT0pZNTQ0d3lBLURmWmJmanR3aFFSc3BBT3pBc3ltUFp5MTdxbUxuWVdDaUxJd3Z6UjF2RHlEaTFFWTZrQXBEa090VUVORFBwTDZ2TzZKbENiZlZSUHdLTzl0bnVhSlV4WHRxNHZyTEJYTGNVOWVLZQ?oc=5",
-          "source": "Kalkine Media",
-          "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-15T12:15:00.000Z",
-          "snippet": "British Land (LSE:BLND) Trims Its Convertible Exchange Price After The Dividend Kalkine Media",
-          "score": 23,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "c58e9d195e3cb593",
-          "cluster_id": "f7b11db9f3a9",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Kalkine Media",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGpPR0cxaGZ2Y1BicFVoczhFVEV1eHZ3RlZwelpoVDhGbHRJVjdibzdERWVXSHhSNEJUdzhiWUtSUHlZTjZKOGtURFJBT0pZNTQ0d3lBLURmWmJmanR3aFFSc3BBT3pBc3ltUFp5MTdxbUxuWVdDaUxJd3Z6UjF2RHlEaTFFWTZrQXBEa090VUVORFBwTDZ2TzZKbENiZlZSUHdLTzl0bnVhSlV4WHRxNHZyTEJYTGNVOWVLZQ?oc=5"
-            }
-          ],
-          "summary": "British Land (LSE:BLND) Trims Its Convertible Exchange Price After The Dividend Kalkine Media…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
-        },
-        {
-          "id": "207ae8bda76cea7b",
-          "title": "Vukile stock expands retail portfolio with Botshabelo Mall deal",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZTJHc29McjFLRGZCanJkb042OFJlZ1hIUHdsVnQ2SF83R1FzQXdZSkJnM2tBaFlqVUtVTmMyQWFIS2tWeWw2YWlBYVoxZzl3S1RPQV9mQ0lkRlE4aF8wUEFQRnNsOWh0aWNHWEZsZlhidk45WnVPRURJQVNobnBKcWlEU1JhcjJxZ2gtMEwxZGh2Tm9zTnYwREVXT1Z0SWpNVjBNYVRZR3JnMGtCeFVJejF6TFpqOFJraFh1THFyZw?oc=5",
-          "source": "ad-hoc-news.de",
-          "section": "realestate",
-          "subsection": "sa-cre",
-          "geo": "sa",
-          "feedWeight": 6,
-          "published_at": "2026-12-14T00:44:30.000Z",
-          "snippet": "Vukile stock expands retail portfolio with Botshabelo Mall deal ad-hoc-news.de",
-          "score": 23,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "59046059eb32aa7c",
-          "cluster_id": "bed5ac20bfd2",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "ad-hoc-news.de",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZTJHc29McjFLRGZCanJkb042OFJlZ1hIUHdsVnQ2SF83R1FzQXdZSkJnM2tBaFlqVUtVTmMyQWFIS2tWeWw2YWlBYVoxZzl3S1RPQV9mQ0lkRlE4aF8wUEFQRnNsOWh0aWNHWEZsZlhidk45WnVPRURJQVNobnBKcWlEU1JhcjJxZ2gtMEwxZGh2Tm9zTnYwREVXT1Z0SWpNVjBNYVRZR3JnMGtCeFVJejF6TFpqOFJraFh1THFyZw?oc=5"
-            }
-          ],
-          "summary": "Vukile stock expands retail portfolio with Botshabelo Mall deal ad-hoc-news.de…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-14T02:17:38.138Z"
-        },
-        {
-          "id": "fed30645e3a67894",
-          "title": "New Shah Alam Stadium set to restore Selangor’s home fortress",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0hsV1BnaVgzM25DZVNtOTNtdDRsNEU1NFR3TTZCQjNoMVdBVWw0eGswQTgxSUlNOFFKSW5zN2VtT2poTFRBdTIwaUlsV3JEZm15TTRKUzNDeVVOMmdnSTFzbXBDUHFLb0RIMVBORFBWaUFiY2haaWhob0JxYloybVRPbEcxMUY1anRuWmJiVTVRb3RoTGFielhXT0llUjBBX3hpVQ?oc=5",
-          "source": "Newswav",
+          "id": "c8cbecfb19e62023",
+          "title": "Artists excitedly share their feelings ahead of the \"Flower Fortress\" show.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUx6WmJ2ai1ZVnB1TElxbGJacHBzY095cUt6MWFPb0hTLUVRT3dOM0hNQm5ELVpianpuelpNS2V0MXpBbTBIblYwUlNmY0lwRHJZcGVSY18zZ1RjYnM1amZybkdxakZLTndrZ1Y1dG41dEJTQjZwUHBXUVQ2YXBYTEswUVMyYzN4UEZPNTQtSlU3Q0Np?oc=5",
+          "source": "Vietnam.vn",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-15T06:32:14.000Z",
-          "snippet": "New Shah Alam Stadium set to restore Selangor’s home fortress Newswav",
-          "score": 22.9,
+          "published_at": "2026-12-15T08:25:52.000Z",
+          "snippet": "Artists excitedly share their feelings ahead of the \"Flower Fortress\" show. Vietnam.vn",
+          "score": 22.7,
           "flags": [
             {
               "id": "reit",
@@ -2642,98 +2555,19 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "2f08bc3d6f69c4ea",
-          "cluster_id": "e24e72d4d084",
+          "content_hash": "6d1b25277776fe07",
+          "cluster_id": "c4db0fdbc7b8",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Newswav",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0hsV1BnaVgzM25DZVNtOTNtdDRsNEU1NFR3TTZCQjNoMVdBVWw0eGswQTgxSUlNOFFKSW5zN2VtT2poTFRBdTIwaUlsV3JEZm15TTRKUzNDeVVOMmdnSTFzbXBDUHFLb0RIMVBORFBWaUFiY2haaWhob0JxYloybVRPbEcxMUY1anRuWmJiVTVRb3RoTGFielhXT0llUjBBX3hpVQ?oc=5"
+              "source": "Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUx6WmJ2ai1ZVnB1TElxbGJacHBzY095cUt6MWFPb0hTLUVRT3dOM0hNQm5ELVpianpuelpNS2V0MXpBbTBIblYwUlNmY0lwRHJZcGVSY18zZ1RjYnM1amZybkdxakZLTndrZ1Y1dG41dEJTQjZwUHBXUVQ2YXBYTEswUVMyYzN4UEZPNTQtSlU3Q0Np?oc=5"
             }
           ],
-          "summary": "New Shah Alam Stadium set to restore Selangor’s home fortress Newswav…",
+          "summary": "Artists excitedly share their feelings ahead of the \"Flower Fortress\" show.",
           "status": "ONGOING",
           "first_seen": "2026-12-15T13:09:32.628Z"
-        },
-        {
-          "id": "a8a3ee90f19cde24",
-          "title": "Proposed federal rule change could redefine Cherokee National Forest wilderness",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTk5oUldHa2FxNTRrQWZ2SjB4YTZ2eWtHU0ZTdXpZSDBlSjFIeWZFM09uOWxkazNLWFpnRVNPTi14Q24xay16ZnVOaGZyd2xXZURVVEVQZzk1R2lFRE9oUjA4NWR4bkZYQkpPV0wzNHpCRWJnWlpPWHRVUkFRZWxTekU5bEFtWnZ6XzdpYjhIMmI2UkJ2Z1hCdURZYm15Wlpsb1RNTlB5ZUE0NFVMYmNWblVqd2lfTmRkM1dLMlpn0gHDAUFVX3lxTFBzdHVlX2tLNnJSYmMzQ3pmVFBsUHppandxbUo2Z0x1R3ZTWS04MTNqMlBwMFhHMGRrNFZ1WkVqbG05Tkh5WUhyaDlLRmdrbHlkb0JpM3Y4cDJweDhSNHN0MGdEdFhrcU12RXpnR0JfRjdRaWJaWl9nTU14Y1d1SXFMYWZob184bTB6MVI5bVlmYzM2UHZOMVY5S2ozbjV0QjJPbXR1TkJ6RWN2eklpQzBGM0FvekhndVUzUC03R2R3LWhjZw?oc=5",
-          "source": "WJHL",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-14T22:48:21.000Z",
-          "snippet": "Proposed federal rule change could redefine Cherokee National Forest wilderness WJHL",
-          "score": 22.9,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "fce93428d35238fa",
-          "cluster_id": "227d0943c6a7",
-          "duplicate_count": 3,
-          "also_in": [
-            "Yahoo",
-            "WJHL"
-          ],
-          "all_links": [
-            {
-              "source": "WJHL",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTk5oUldHa2FxNTRrQWZ2SjB4YTZ2eWtHU0ZTdXpZSDBlSjFIeWZFM09uOWxkazNLWFpnRVNPTi14Q24xay16ZnVOaGZyd2xXZURVVEVQZzk1R2lFRE9oUjA4NWR4bkZYQkpPV0wzNHpCRWJnWlpPWHRVUkFRZWxTekU5bEFtWnZ6XzdpYjhIMmI2UkJ2Z1hCdURZYm15Wlpsb1RNTlB5ZUE0NFVMYmNWblVqd2lfTmRkM1dLMlpn0gHDAUFVX3lxTFBzdHVlX2tLNnJSYmMzQ3pmVFBsUHppandxbUo2Z0x1R3ZTWS04MTNqMlBwMFhHMGRrNFZ1WkVqbG05Tkh5WUhyaDlLRmdrbHlkb0JpM3Y4cDJweDhSNHN0MGdEdFhrcU12RXpnR0JfRjdRaWJaWl9nTU14Y1d1SXFMYWZob184bTB6MVI5bVlmYzM2UHZOMVY5S2ozbjV0QjJPbXR1TkJ6RWN2eklpQzBGM0FvekhndVUzUC03R2R3LWhjZw?oc=5"
-            },
-            {
-              "source": "Yahoo",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTmo1NmFRU29ITWtUQVpUNUpFUmM5VVN4S1Z5S0ItM2xuUjQ0UndLTkhlX3lsZlFGMXVEbzZaQ2VYZDd4V1JEUUMxVmxKbFpoTXFnWTFTR015T3dkczFjYjNUd0ozUUdDVU1DNjQyeFFua3k1MFNLMFdHdFhZUVdjZGY4UTIwYWktOTBOREJhT2d6UQ?oc=5"
-            },
-            {
-              "source": "WJHL",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVVAycFRBd2RnWkVhQW40Y3hUUlRLbmhyTS1tdWRqc3F1TkFGV3QtOUlsOHhwVDV1SFU3RUxtTzVQamFmcW9oSWFvQlNXSjJjOVdKcXVHMDAzeGdmN2F1U0tNUG9jSXJPTkY5bEJLbThjZXpWWlNGOTBaM3d3YzZ2a2k3NEdnQjlkcHpObzBJWWRocWdEcnU2ckJQOW1kcGxCX0Rubm5oQ3h0Tks1SG11MjFzODNJMWs?oc=5"
-            }
-          ],
-          "summary": "Proposed federal rule change could redefine Cherokee National Forest wilderness WJHL…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-15T08:10:26.144Z"
-        },
-        {
-          "id": "0892ad2f3fb4698f",
-          "title": "Unite Group (LON:UTG) adds former Landsec chief Robert Noel to FTSE All-Share board",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbks5cVF5RTdhS1FNeTQzYjQ4VDN2T1Q1NDRERXBQcUVQR1c0YnRDMXkzQVNvN2E2TnIzNS1MUTJKUVEyUUtORlhjbHpBSWdVQ29sT0xCN29lU2xNMWxDbEZKZkVrZi1tZ3BiNnY0STRIRHNyZUNNLThiTzNXME9iWnFQM3FQamN2NC1HMjljYTJYUUptVmxham14ZFBNR1RaZDBMYUhGMDhrbjNHcDZMbldfMjBvZTBMcnQw?oc=5",
-          "source": "kalkine.co.uk",
-          "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-15T11:21:00.000Z",
-          "snippet": "Unite Group (LON:UTG) adds former Landsec chief Robert Noel to FTSE All-Share board kalkine.co.uk",
-          "score": 22.8,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "a2b0fbab64c1bd50",
-          "cluster_id": "e3a70775a31b",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "kalkine.co.uk",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbks5cVF5RTdhS1FNeTQzYjQ4VDN2T1Q1NDRERXBQcUVQR1c0YnRDMXkzQVNvN2E2TnIzNS1MUTJKUVEyUUtORlhjbHpBSWdVQ29sT0xCN29lU2xNMWxDbEZKZkVrZi1tZ3BiNnY0STRIRHNyZUNNLThiTzNXME9iWnFQM3FQamN2NC1HMjljYTJYUUptVmxham14ZFBNR1RaZDBMYUhGMDhrbjNHcDZMbldfMjBvZTBMcnQw?oc=5"
-            }
-          ],
-          "summary": "Unite Group (LON:UTG) adds former Landsec chief Robert Noel to FTSE All-Share board kalkine.co.uk…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
           "id": "6ae5276ecd48f39a",
@@ -2746,7 +2580,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-14T22:25:00.000Z",
           "snippet": "Opinion | A son of Moroccan immigrants could redefine Israeli identity Haaretz",
-          "score": 22.8,
+          "score": 22.6,
           "flags": [
             {
               "id": "reit",
@@ -2770,16 +2604,16 @@
           "first_seen": "2026-12-15T13:09:32.628Z"
         },
         {
-          "id": "f5462e4ec163eeaf",
-          "title": "The creative director \"reveals\" the special highlights of the program \"Flower Fortress - Living Forever with the Capital\".",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNG9FSElkSGNuNWFINnd6TFlJb2EzdXRJMDRFcndDS01ueVdpYVJkQjA5TkNOa1BDRjVoVFNUaUxnMUFDcnNrX3BneUxZaEZZQjBmczFHc19SM0tNU0R6cVBzbldHRW9nWmtTNm9pR0tVd3dzcFNKRmU1X3FqbWlnX0VXNDN1WW9wVVFsM3YwTGJEX1YwNFNibUl6TXQtWUVjNlhLRGJTelpOUDBXU19SSWRlcGQ5LUpTTjlUVg?oc=5",
-          "source": "Vietnam.vn",
+          "id": "a8a3ee90f19cde24",
+          "title": "Proposed federal rule change could redefine Cherokee National Forest wilderness",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTk5oUldHa2FxNTRrQWZ2SjB4YTZ2eWtHU0ZTdXpZSDBlSjFIeWZFM09uOWxkazNLWFpnRVNPTi14Q24xay16ZnVOaGZyd2xXZURVVEVQZzk1R2lFRE9oUjA4NWR4bkZYQkpPV0wzNHpCRWJnWlpPWHRVUkFRZWxTekU5bEFtWnZ6XzdpYjhIMmI2UkJ2Z1hCdURZYm15Wlpsb1RNTlB5ZUE0NFVMYmNWblVqd2lfTmRkM1dLMlpn0gHDAUFVX3lxTFBzdHVlX2tLNnJSYmMzQ3pmVFBsUHppandxbUo2Z0x1R3ZTWS04MTNqMlBwMFhHMGRrNFZ1WkVqbG05Tkh5WUhyaDlLRmdrbHlkb0JpM3Y4cDJweDhSNHN0MGdEdFhrcU12RXpnR0JfRjdRaWJaWl9nTU14Y1d1SXFMYWZob184bTB6MVI5bVlmYzM2UHZOMVY5S2ozbjV0QjJPbXR1TkJ6RWN2eklpQzBGM0FvekhndVUzUC03R2R3LWhjZw?oc=5",
+          "source": "WJHL",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-15T04:20:01.000Z",
-          "snippet": "The creative director \"reveals\" the special highlights of the program \"Flower Fortress - Living Forever with the Capital\". Vietnam.vn",
+          "published_at": "2026-12-14T22:48:21.000Z",
+          "snippet": "Proposed federal rule change could redefine Cherokee National Forest wilderness WJHL",
           "score": 22.6,
           "flags": [
             {
@@ -2789,19 +2623,93 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "3db50e2cab805aae",
-          "cluster_id": "ce0ed7588e1f",
+          "content_hash": "fce93428d35238fa",
+          "cluster_id": "227d0943c6a7",
+          "duplicate_count": 2,
+          "also_in": [
+            "WJHL"
+          ],
+          "all_links": [
+            {
+              "source": "WJHL",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTk5oUldHa2FxNTRrQWZ2SjB4YTZ2eWtHU0ZTdXpZSDBlSjFIeWZFM09uOWxkazNLWFpnRVNPTi14Q24xay16ZnVOaGZyd2xXZURVVEVQZzk1R2lFRE9oUjA4NWR4bkZYQkpPV0wzNHpCRWJnWlpPWHRVUkFRZWxTekU5bEFtWnZ6XzdpYjhIMmI2UkJ2Z1hCdURZYm15Wlpsb1RNTlB5ZUE0NFVMYmNWblVqd2lfTmRkM1dLMlpn0gHDAUFVX3lxTFBzdHVlX2tLNnJSYmMzQ3pmVFBsUHppandxbUo2Z0x1R3ZTWS04MTNqMlBwMFhHMGRrNFZ1WkVqbG05Tkh5WUhyaDlLRmdrbHlkb0JpM3Y4cDJweDhSNHN0MGdEdFhrcU12RXpnR0JfRjdRaWJaWl9nTU14Y1d1SXFMYWZob184bTB6MVI5bVlmYzM2UHZOMVY5S2ozbjV0QjJPbXR1TkJ6RWN2eklpQzBGM0FvekhndVUzUC03R2R3LWhjZw?oc=5"
+            },
+            {
+              "source": "WJHL",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVVAycFRBd2RnWkVhQW40Y3hUUlRLbmhyTS1tdWRqc3F1TkFGV3QtOUlsOHhwVDV1SFU3RUxtTzVQamFmcW9oSWFvQlNXSjJjOVdKcXVHMDAzeGdmN2F1U0tNUG9jSXJPTkY5bEJLbThjZXpWWlNGOTBaM3d3YzZ2a2k3NEdnQjlkcHpObzBJWWRocWdEcnU2ckJQOW1kcGxCX0Rubm5oQ3h0Tks1SG11MjFzODNJMWs?oc=5"
+            }
+          ],
+          "summary": "Proposed federal rule change could redefine Cherokee National Forest wilderness WJHL…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-15T08:10:26.144Z"
+        },
+        {
+          "id": "d64b2592c7b89ce4",
+          "title": "British Land (LSE:BLND) Trims Its Convertible Exchange Price After The Dividend",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGpPR0cxaGZ2Y1BicFVoczhFVEV1eHZ3RlZwelpoVDhGbHRJVjdibzdERWVXSHhSNEJUdzhiWUtSUHlZTjZKOGtURFJBT0pZNTQ0d3lBLURmWmJmanR3aFFSc3BBT3pBc3ltUFp5MTdxbUxuWVdDaUxJd3Z6UjF2RHlEaTFFWTZrQXBEa090VUVORFBwTDZ2TzZKbENiZlZSUHdLTzl0bnVhSlV4WHRxNHZyTEJYTGNVOWVLZQ?oc=5",
+          "source": "Kalkine Media",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-15T12:15:00.000Z",
+          "snippet": "British Land (LSE:BLND) Trims Its Convertible Exchange Price After The Dividend Kalkine Media",
+          "score": 22.4,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "c58e9d195e3cb593",
+          "cluster_id": "f7b11db9f3a9",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Vietnam.vn",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNG9FSElkSGNuNWFINnd6TFlJb2EzdXRJMDRFcndDS01ueVdpYVJkQjA5TkNOa1BDRjVoVFNUaUxnMUFDcnNrX3BneUxZaEZZQjBmczFHc19SM0tNU0R6cVBzbldHRW9nWmtTNm9pR0tVd3dzcFNKRmU1X3FqbWlnX0VXNDN1WW9wVVFsM3YwTGJEX1YwNFNibUl6TXQtWUVjNlhLRGJTelpOUDBXU19SSWRlcGQ5LUpTTjlUVg?oc=5"
+              "source": "Kalkine Media",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcGpPR0cxaGZ2Y1BicFVoczhFVEV1eHZ3RlZwelpoVDhGbHRJVjdibzdERWVXSHhSNEJUdzhiWUtSUHlZTjZKOGtURFJBT0pZNTQ0d3lBLURmWmJmanR3aFFSc3BBT3pBc3ltUFp5MTdxbUxuWVdDaUxJd3Z6UjF2RHlEaTFFWTZrQXBEa090VUVORFBwTDZ2TzZKbENiZlZSUHdLTzl0bnVhSlV4WHRxNHZyTEJYTGNVOWVLZQ?oc=5"
             }
           ],
-          "summary": "The creative director \"reveals\" the special highlights of the program \"Flower Fortress - Living Forever with the Capital\".",
+          "summary": "British Land (LSE:BLND) Trims Its Convertible Exchange Price After The Dividend Kalkine Media…",
           "status": "ONGOING",
-          "first_seen": "2026-12-15T08:10:26.144Z"
+          "first_seen": "2026-12-16T00:59:50.006Z"
+        },
+        {
+          "id": "fed30645e3a67894",
+          "title": "New Shah Alam Stadium set to restore Selangor’s home fortress",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0hsV1BnaVgzM25DZVNtOTNtdDRsNEU1NFR3TTZCQjNoMVdBVWw0eGswQTgxSUlNOFFKSW5zN2VtT2poTFRBdTIwaUlsV3JEZm15TTRKUzNDeVVOMmdnSTFzbXBDUHFLb0RIMVBORFBWaUFiY2haaWhob0JxYloybVRPbEcxMUY1anRuWmJiVTVRb3RoTGFielhXT0llUjBBX3hpVQ?oc=5",
+          "source": "Newswav",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-15T06:32:14.000Z",
+          "snippet": "New Shah Alam Stadium set to restore Selangor’s home fortress Newswav",
+          "score": 22.4,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "2f08bc3d6f69c4ea",
+          "cluster_id": "e24e72d4d084",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Newswav",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0hsV1BnaVgzM25DZVNtOTNtdDRsNEU1NFR3TTZCQjNoMVdBVWw0eGswQTgxSUlNOFFKSW5zN2VtT2poTFRBdTIwaUlsV3JEZm15TTRKUzNDeVVOMmdnSTFzbXBDUHFLb0RIMVBORFBWaUFiY2haaWhob0JxYloybVRPbEcxMUY1anRuWmJiVTVRb3RoTGFielhXT0llUjBBX3hpVQ?oc=5"
+            }
+          ],
+          "summary": "New Shah Alam Stadium set to restore Selangor’s home fortress Newswav…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-15T13:09:32.628Z"
         },
         {
           "id": "fd3fad0453e43826",
@@ -2814,7 +2722,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-14T18:37:35.000Z",
           "snippet": "Cybersecurity in 2027: How AI Will Redefine Threats, Trust and Defense VMblog",
-          "score": 22.5,
+          "score": 22.3,
           "flags": [
             {
               "id": "reit",
@@ -2848,7 +2756,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-14T19:00:02.000Z",
           "snippet": "OpenAI’s Skydive Redefines Computer Use, Again MacStories",
-          "score": 22.5,
+          "score": 22.3,
           "flags": [
             {
               "id": "reit",
@@ -2872,17 +2780,17 @@
           "first_seen": "2026-12-14T22:14:23.754Z"
         },
         {
-          "id": "c7884be592e135c9",
-          "title": "Samsung launches new refrigerators to redefine kitchen efficiency, style",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZNWh5bDhfWkROLXBHeldCRHJleF9pSVZPQ0pNbkRNcEdOMUxxbXpPckhwVmMySE1HalE3OVAzYS1ScFdyWnE1TFVTLUwyNzh3dkNqZHJPbFN5YWlpVm5hMFV4Vmg0WndzWlVVZw?oc=5",
-          "source": "New Age BD",
+          "id": "0892ad2f3fb4698f",
+          "title": "Unite Group (LON:UTG) adds former Landsec chief Robert Noel to FTSE All-Share board",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbks5cVF5RTdhS1FNeTQzYjQ4VDN2T1Q1NDRERXBQcUVQR1c0YnRDMXkzQVNvN2E2TnIzNS1MUTJKUVEyUUtORlhjbHpBSWdVQ29sT0xCN29lU2xNMWxDbEZKZkVrZi1tZ3BiNnY0STRIRHNyZUNNLThiTzNXME9iWnFQM3FQamN2NC1HMjljYTJYUUptVmxham14ZFBNR1RaZDBMYUhGMDhrbjNHcDZMbldfMjBvZTBMcnQw?oc=5",
+          "source": "kalkine.co.uk",
           "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-14T16:53:45.000Z",
-          "snippet": "Samsung launches new refrigerators to redefine kitchen efficiency, style New Age BD",
-          "score": 22.4,
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-15T11:21:00.000Z",
+          "snippet": "Unite Group (LON:UTG) adds former Landsec chief Robert Noel to FTSE All-Share board kalkine.co.uk",
+          "score": 22.2,
           "flags": [
             {
               "id": "reit",
@@ -2891,19 +2799,53 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "397b1dbac2f36f56",
-          "cluster_id": "8cc135c01e27",
+          "content_hash": "a2b0fbab64c1bd50",
+          "cluster_id": "e3a70775a31b",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "New Age BD",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZNWh5bDhfWkROLXBHeldCRHJleF9pSVZPQ0pNbkRNcEdOMUxxbXpPckhwVmMySE1HalE3OVAzYS1ScFdyWnE1TFVTLUwyNzh3dkNqZHJPbFN5YWlpVm5hMFV4Vmg0WndzWlVVZw?oc=5"
+              "source": "kalkine.co.uk",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbks5cVF5RTdhS1FNeTQzYjQ4VDN2T1Q1NDRERXBQcUVQR1c0YnRDMXkzQVNvN2E2TnIzNS1MUTJKUVEyUUtORlhjbHpBSWdVQ29sT0xCN29lU2xNMWxDbEZKZkVrZi1tZ3BiNnY0STRIRHNyZUNNLThiTzNXME9iWnFQM3FQamN2NC1HMjljYTJYUUptVmxham14ZFBNR1RaZDBMYUhGMDhrbjNHcDZMbldfMjBvZTBMcnQw?oc=5"
             }
           ],
-          "summary": "Samsung launches new refrigerators to redefine kitchen efficiency, style New Age BD…",
+          "summary": "Unite Group (LON:UTG) adds former Landsec chief Robert Noel to FTSE All-Share board kalkine.co.uk…",
           "status": "ONGOING",
-          "first_seen": "2026-12-15T13:09:32.628Z"
+          "first_seen": "2026-12-16T00:59:50.006Z"
+        },
+        {
+          "id": "f5462e4ec163eeaf",
+          "title": "The creative director \"reveals\" the special highlights of the program \"Flower Fortress - Living Forever with the Capital\".",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNG9FSElkSGNuNWFINnd6TFlJb2EzdXRJMDRFcndDS01ueVdpYVJkQjA5TkNOa1BDRjVoVFNUaUxnMUFDcnNrX3BneUxZaEZZQjBmczFHc19SM0tNU0R6cVBzbldHRW9nWmtTNm9pR0tVd3dzcFNKRmU1X3FqbWlnX0VXNDN1WW9wVVFsM3YwTGJEX1YwNFNibUl6TXQtWUVjNlhLRGJTelpOUDBXU19SSWRlcGQ5LUpTTjlUVg?oc=5",
+          "source": "Vietnam.vn",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-15T04:20:01.000Z",
+          "snippet": "The creative director \"reveals\" the special highlights of the program \"Flower Fortress - Living Forever with the Capital\". Vietnam.vn",
+          "score": 22.2,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "3db50e2cab805aae",
+          "cluster_id": "ce0ed7588e1f",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNG9FSElkSGNuNWFINnd6TFlJb2EzdXRJMDRFcndDS01ueVdpYVJkQjA5TkNOa1BDRjVoVFNUaUxnMUFDcnNrX3BneUxZaEZZQjBmczFHc19SM0tNU0R6cVBzbldHRW9nWmtTNm9pR0tVd3dzcFNKRmU1X3FqbWlnX0VXNDN1WW9wVVFsM3YwTGJEX1YwNFNibUl6TXQtWUVjNlhLRGJTelpOUDBXU19SSWRlcGQ5LUpTTjlUVg?oc=5"
+            }
+          ],
+          "summary": "The creative director \"reveals\" the special highlights of the program \"Flower Fortress - Living Forever with the Capital\".",
+          "status": "ONGOING",
+          "first_seen": "2026-12-15T08:10:26.144Z"
         },
         {
           "id": "9dc23625378c04eb",
@@ -2916,7 +2858,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-14T16:26:05.000Z",
           "snippet": "Beyond ‘Japanese First’: Sanseito’s Attempt to Redefine Itself The Diplomat – Asia-Pacific Current Affairs Magazine",
-          "score": 22.3,
+          "score": 22.1,
           "flags": [
             {
               "id": "reit",
@@ -2940,32 +2882,126 @@
           "first_seen": "2026-12-14T22:14:23.754Z"
         },
         {
-          "id": "a369d98a59c6eaca",
-          "title": "CEE investor to enter Germany with €60m Frankfurt office acquisition",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTnUyX1JYUVBYVlhqRHlqWDJ6QjRDVUxBbElBNE5hRHJBc3dMMGV2MHVIdERLaTFZTXZwaFBadlU4TldPQmdoaWdEMVU5dGJyRjgzcnF1TjZLN082MzNEWnktRU9fc1F0X2hqbzNOTW5HWEFZWFltWGVSekFUY3FNY2FfUWlpSTVscENiLVA2NnVPNXE1SFZGSUlGQzNxZ2tNTnNyLVd3?oc=5",
-          "source": "Green Street News",
+          "id": "7f0786525563af75",
+          "title": "How active NFL players continue to redefine all-time sack list",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV09FbzV2Sks3Ymh1OUp3RVVNOC1EVzVxNlRfOExLVE0yMko2SlZ1ZjlDbnNLMWJydUxEazF5cXdQQ0ktTElVaVlKUUY4VU9RblEtSGp0b3pKQlA1blREOTY4RFhRZVp0N19Gb2JfQzBJZXpyTGhNdzk3WDhvR1dzVUE3dFd5b3g5Q1ZaaTZaNVR2c2pfa1dCRS1vem1LQ3dJUWdaZzVhbw?oc=5",
+          "source": "ESPN",
           "section": "realestate",
-          "subsection": "uk-transactions",
-          "geo": "uk",
+          "subsection": "sa-listed",
+          "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-15T07:46:30.000Z",
-          "snippet": "CEE investor to enter Germany with €60m Frankfurt office acquisition Green Street News",
+          "published_at": "2026-12-14T15:58:00.000Z",
+          "snippet": "How active NFL players continue to redefine all-time sack list ESPN",
           "score": 22.1,
-          "flags": [],
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
           "tone": "neutral",
-          "content_hash": "239ceff48b3fc405",
-          "cluster_id": "1652595e0200",
+          "content_hash": "cdaec13f82ce7ebd",
+          "cluster_id": "0a412d7e5e53",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Green Street News",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTnUyX1JYUVBYVlhqRHlqWDJ6QjRDVUxBbElBNE5hRHJBc3dMMGV2MHVIdERLaTFZTXZwaFBadlU4TldPQmdoaWdEMVU5dGJyRjgzcnF1TjZLN082MzNEWnktRU9fc1F0X2hqbzNOTW5HWEFZWFltWGVSekFUY3FNY2FfUWlpSTVscENiLVA2NnVPNXE1SFZGSUlGQzNxZ2tNTnNyLVd3?oc=5"
+              "source": "ESPN",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV09FbzV2Sks3Ymh1OUp3RVVNOC1EVzVxNlRfOExLVE0yMko2SlZ1ZjlDbnNLMWJydUxEazF5cXdQQ0ktTElVaVlKUUY4VU9RblEtSGp0b3pKQlA1blREOTY4RFhRZVp0N19Gb2JfQzBJZXpyTGhNdzk3WDhvR1dzVUE3dFd5b3g5Q1ZaaTZaNVR2c2pfa1dCRS1vem1LQ3dJUWdaZzVhbw?oc=5"
             }
           ],
-          "summary": "CEE investor to enter Germany with €60m Frankfurt office acquisition Green Street News…",
+          "summary": "How active NFL players continue to redefine all-time sack list ESPN…",
           "status": "ONGOING",
-          "first_seen": "2026-12-15T08:10:26.144Z"
+          "first_seen": "2026-11-09T13:44:55.956Z"
+        },
+        {
+          "id": "c7884be592e135c9",
+          "title": "Samsung launches new refrigerators to redefine kitchen efficiency, style",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZNWh5bDhfWkROLXBHeldCRHJleF9pSVZPQ0pNbkRNcEdOMUxxbXpPckhwVmMySE1HalE3OVAzYS1ScFdyWnE1TFVTLUwyNzh3dkNqZHJPbFN5YWlpVm5hMFV4Vmg0WndzWlVVZw?oc=5",
+          "source": "New Age BD",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-14T16:53:45.000Z",
+          "snippet": "Samsung launches new refrigerators to redefine kitchen efficiency, style New Age BD",
+          "score": 22.1,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "397b1dbac2f36f56",
+          "cluster_id": "8cc135c01e27",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "New Age BD",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZNWh5bDhfWkROLXBHeldCRHJleF9pSVZPQ0pNbkRNcEdOMUxxbXpPckhwVmMySE1HalE3OVAzYS1ScFdyWnE1TFVTLUwyNzh3dkNqZHJPbFN5YWlpVm5hMFV4Vmg0WndzWlVVZw?oc=5"
+            }
+          ],
+          "summary": "Samsung launches new refrigerators to redefine kitchen efficiency, style New Age BD…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-15T13:09:32.628Z"
+        },
+        {
+          "id": "9427846565043fbb",
+          "title": "Three quarters of Londoners say socialising with colleagues is a key reason to go into the office",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2FBNXVtc3NfQVJqMmxyd00zaV9GX1Q1RzByZDZMS2JVNzM0ZnJpeXlpZklpUHNodGFvX0dETGN6LUsxenRqZW9HOC1KQk1MemRoOGkzTUtSV2haMVhWWHVPX3h0czBEZ0VvVEZrVEJwR2piVkxjcE5lcXRGTnpXN2M4bkM5aXZ0cUZPNE51SFFYU3k2dTV2YWRXcEJHek5vR21ESFh3cDVTdnFvYTNzTTgwV0E1cll3OXpHSFZKQ2k?oc=5",
+          "source": "BDC Magazine",
+          "section": "realestate",
+          "subsection": "uk-leasing",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-16T07:19:45.000Z",
+          "snippet": "Three quarters of Londoners say socialising with colleagues is a key reason to go into the office BDC Magazine",
+          "score": 22,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "2c9393ab063fa8b6",
+          "cluster_id": "9950c2d1f651",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BDC Magazine",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2FBNXVtc3NfQVJqMmxyd00zaV9GX1Q1RzByZDZMS2JVNzM0ZnJpeXlpZklpUHNodGFvX0dETGN6LUsxenRqZW9HOC1KQk1MemRoOGkzTUtSV2haMVhWWHVPX3h0czBEZ0VvVEZrVEJwR2piVkxjcE5lcXRGTnpXN2M4bkM5aXZ0cUZPNE51SFFYU3k2dTV2YWRXcEJHek5vR21ESFh3cDVTdnFvYTNzTTgwV0E1cll3OXpHSFZKQ2k?oc=5"
+            }
+          ],
+          "summary": "Three quarters of Londoners say socialising with colleagues is a key reason to go into the office BDC Magazine…",
+          "status": "NEW"
+        },
+        {
+          "id": "1a9643b63ce81d76",
+          "title": "News | JLL appoints next Cardiff office lead",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdndXWS1tZGxEalV5V1JlVUxkbVJGZi1RMWxscnMtUjNRYlpXeEtyLXZBd1hZTDR0cjdBUTRZSDhaTHRQMlZGcW1BR0ptbFpaaDd0eEtKbGpBQzRxTThGS01ONG8tT3YwLXZDZ3pONVBmTkcybzl1dVk4MDhOdl9XdnozZExNQQ?oc=5",
+          "source": "CoStar",
+          "section": "realestate",
+          "subsection": "uk-transactions",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-16T07:43:23.000Z",
+          "snippet": "News | JLL appoints next Cardiff office lead CoStar",
+          "score": 22,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "ef9bcb00e368ca3f",
+          "cluster_id": "09615e68a8e2",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "CoStar",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdndXWS1tZGxEalV5V1JlVUxkbVJGZi1RMWxscnMtUjNRYlpXeEtyLXZBd1hZTDR0cjdBUTRZSDhaTHRQMlZGcW1BR0ptbFpaaDd0eEtKbGpBQzRxTThGS01ONG8tT3YwLXZDZ3pONVBmTkcybzl1dVk4MDhOdl9XdnozZExNQQ?oc=5"
+            }
+          ],
+          "summary": "News | JLL appoints next Cardiff office lead CoStar…",
+          "status": "NEW"
         },
         {
           "id": "62c79bc497fb9d09",
@@ -3068,40 +3104,6 @@
           "summary": "Madagascar : government redefines its priorities Africa24 TV…",
           "status": "ONGOING",
           "first_seen": "2026-12-14T22:14:23.754Z"
-        },
-        {
-          "id": "1aa0ec33782c5b64",
-          "title": "18 states compete to host the new “fortress” the U.S. Armed Forces will build",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQby1oYmtnTWNFclpEU1B1VGViczlab0FMekNGQmtXSDJ3ZjRwRTJBU1Z2WVhOejZHNXhIaUdWMHZweWxsaHJLN1VtM29nTmppR0lXeVpNaWJGU1A3bXdEUXN2UXN1cVRtZ3ItLWtrS1UwUGhmRS1xT2dQN3ZiaFJzWlNkZTEyRHkydjdzOXNFSDBKdHpDY0FUZjdyQnZidmpuNVZkYjBkMU0yYnJJbEdWUndUN2VtMVBrdFE?oc=5",
-          "source": "Zona Militar",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-15T00:05:00.000Z",
-          "snippet": "18 states compete to host the new “fortress” the U.S. Armed Forces will build Zona Militar",
-          "score": 22,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "312b5a8dce3c77e6",
-          "cluster_id": "407ef90795a0",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Zona Militar",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQby1oYmtnTWNFclpEU1B1VGViczlab0FMekNGQmtXSDJ3ZjRwRTJBU1Z2WVhOejZHNXhIaUdWMHZweWxsaHJLN1VtM29nTmppR0lXeVpNaWJGU1A3bXdEUXN2UXN1cVRtZ3ItLWtrS1UwUGhmRS1xT2dQN3ZiaFJzWlNkZTEyRHkydjdzOXNFSDBKdHpDY0FUZjdyQnZidmpuNVZkYjBkMU0yYnJJbEdWUndUN2VtMVBrdFE?oc=5"
-            }
-          ],
-          "summary": "18 states compete to host the new “fortress” the U.S.",
-          "status": "ONGOING",
-          "first_seen": "2026-12-15T08:10:26.144Z"
         },
         {
           "id": "3dd5cff549b8dfb1",
@@ -3247,12 +3249,12 @@
       "label": "GBP/USD",
       "symbol": "GBPUSD=X",
       "group": "fx",
-      "price": 1.2817,
+      "price": 1.278,
       "prevClose": 1.305,
-      "change": -0.023299999999999876,
-      "pct": -1.79,
+      "change": -0.026999999999999913,
+      "pct": -2.07,
       "currency": "USD",
-      "asof": "2026-12-16T04:53:44.000Z",
+      "asof": "2026-12-16T07:50:43.000Z",
       "ok": true
     },
     {
@@ -3260,12 +3262,12 @@
       "label": "GBP/ZAR",
       "symbol": "GBPZAR=X",
       "group": "fx",
-      "price": 22.6124,
+      "price": 22.592,
       "prevClose": 22.6395,
-      "change": -0.02710000000000079,
-      "pct": -0.12,
+      "change": -0.047500000000002984,
+      "pct": -0.21,
       "currency": "ZAR",
-      "asof": "2026-12-16T04:54:37.000Z",
+      "asof": "2026-12-16T07:51:38.000Z",
       "ok": true
     },
     {
@@ -3273,12 +3275,12 @@
       "label": "USD/ZAR",
       "symbol": "USDZAR=X",
       "group": "fx",
-      "price": 17.6499,
+      "price": 17.6724,
       "prevClose": 17.3446,
-      "change": 0.305299999999999,
-      "pct": 1.76,
+      "change": 0.32779999999999987,
+      "pct": 1.89,
       "currency": "ZAR",
-      "asof": "2026-12-16T04:54:43.000Z",
+      "asof": "2026-12-16T07:51:38.000Z",
       "ok": true
     },
     {
@@ -3286,12 +3288,12 @@
       "label": "EUR/GBP",
       "symbol": "EURGBP=X",
       "group": "fx",
-      "price": 0.838,
+      "price": 0.8401,
       "prevClose": 0.8345,
-      "change": 0.0034999999999999476,
-      "pct": 0.42,
+      "change": 0.005599999999999938,
+      "pct": 0.67,
       "currency": "GBP",
-      "asof": "2026-12-16T04:54:39.000Z",
+      "asof": "2026-12-16T07:51:38.000Z",
       "ok": true
     },
     {
@@ -3299,12 +3301,12 @@
       "label": "Brent Crude",
       "symbol": "BZ=F",
       "group": "commodity",
-      "price": 82.43,
-      "prevClose": 90.18,
-      "change": -7.75,
-      "pct": -8.59,
+      "price": 82.36,
+      "prevClose": 84.77,
+      "change": -2.4099999999999966,
+      "pct": -2.84,
       "currency": "USD",
-      "asof": "2026-12-16T04:43:30.000Z",
+      "asof": "2026-12-16T07:41:15.000Z",
       "ok": true
     },
     {
@@ -3312,12 +3314,12 @@
       "label": "Gold",
       "symbol": "GC=F",
       "group": "commodity",
-      "price": 3706.4,
-      "prevClose": 3745.8,
-      "change": -39.40000000000009,
-      "pct": -1.05,
+      "price": 3701.1,
+      "prevClose": 3743.7,
+      "change": -42.59999999999991,
+      "pct": -1.14,
       "currency": "USD",
-      "asof": "2026-12-16T04:44:33.000Z",
+      "asof": "2026-12-16T07:41:36.000Z",
       "ok": true
     },
     {
@@ -3325,12 +3327,12 @@
       "label": "Bitcoin",
       "symbol": "BTC-USD",
       "group": "crypto",
-      "price": 44945.3,
+      "price": 44428.83,
       "prevClose": 47602.062,
-      "change": -2656.761999999995,
-      "pct": -5.58,
+      "change": -3173.2319999999963,
+      "pct": -6.67,
       "currency": "USD",
-      "asof": "2026-12-16T04:54:41.000Z",
+      "asof": "2026-12-16T07:51:36.000Z",
       "ok": true
     }
   ],
@@ -3361,6 +3363,25 @@
         "also_in": []
       },
       {
+        "title": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
+        "summary": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default Bloomberg…",
+        "source": "Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5",
+        "tone": "negative",
+        "flags": [
+          {
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
+          }
+        ],
+        "status": "NEW",
+        "section": "global",
+        "published_at": "2026-12-16T03:33:00.000Z",
+        "score": 38.9,
+        "also_in": []
+      },
+      {
         "title": "Canyon Partners Real Estate Provides $90.3M Senior Loan to Refinance Miami Office Campus",
         "summary": "Canyon Partners Real Estate Provides $90.3M Senior Loan to Refinance Miami Office Campus PR Newswire…",
         "source": "PR Newswire",
@@ -3376,7 +3397,7 @@
         "status": "ONGOING",
         "section": "realestate",
         "published_at": "2026-12-15T13:30:00.000Z",
-        "score": 37.2,
+        "score": 36.6,
         "also_in": []
       },
       {
@@ -3395,7 +3416,7 @@
         "status": "ONGOING",
         "section": "realestate",
         "published_at": "2026-12-15T20:28:58.000Z",
-        "score": 35.3,
+        "score": 34.3,
         "also_in": []
       },
       {
@@ -3414,26 +3435,7 @@
         "status": "ONGOING",
         "section": "realestate",
         "published_at": "2026-12-15T12:07:01.000Z",
-        "score": 34.9,
-        "also_in": []
-      },
-      {
-        "title": "Distressed Debt Funds Are Gearing Up for Once-in-Career Bonanza",
-        "summary": "Distressed Debt Funds Are Gearing Up for Once-in-Career Bonanza Bloomberg…",
-        "source": "Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjNvRHhXc2hSazN2Vnl6dlZTc0N3Y0pKS2x6cGN1WndZbEh0a092YVpxR3NHYjJybnhqekJ1NUllcUtfcFNyS0hSMl9OTEF3T211QnRWc2tmRkpBeVZHbFJuRTRKM3FwRkUzVnhySk9HSjhBYU9VLTFFcWtwT0VkX05DSTBYYzVob3Y3aThobmVBSTQ3TVRhdE0ySEVTSHd4bjJSUG9qNVlTbF9aem1ZUUhPdkI?oc=5",
-        "tone": "negative",
-        "flags": [
-          {
-            "id": "distress",
-            "label": "DISTRESS",
-            "tone": "negative"
-          }
-        ],
-        "status": "ONGOING",
-        "section": "global",
-        "published_at": "2026-12-15T12:00:01.000Z",
-        "score": 32.9,
+        "score": 34.3,
         "also_in": []
       }
     ],
@@ -3463,6 +3465,25 @@
         "also_in": []
       },
       {
+        "title": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
+        "summary": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default Bloomberg…",
+        "source": "Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5",
+        "tone": "negative",
+        "flags": [
+          {
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
+          }
+        ],
+        "status": "NEW",
+        "section": "global",
+        "published_at": "2026-12-16T03:33:00.000Z",
+        "score": 38.9,
+        "also_in": []
+      },
+      {
         "title": "Canyon Partners Real Estate Provides $90.3M Senior Loan to Refinance Miami Office Campus",
         "summary": "Canyon Partners Real Estate Provides $90.3M Senior Loan to Refinance Miami Office Campus PR Newswire…",
         "source": "PR Newswire",
@@ -3478,26 +3499,7 @@
         "status": "ONGOING",
         "section": "realestate",
         "published_at": "2026-12-15T13:30:00.000Z",
-        "score": 37.2,
-        "also_in": []
-      },
-      {
-        "title": "News | Distressed office sales could reshape Philadelphia’s leasing competition",
-        "summary": "News | Distressed office sales could reshape Philadelphia’s leasing competition CoStar…",
-        "source": "CoStar",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbnJta21USTJZbklKTjFIdFFmTl9TMVE2c1V0b0M0UjBlYmo1ZmJXRjJIeFlRcEpGd0pCcmN2U0E4SG0tQ1V4TlpfV0xqMk9sVE9abW54bWhzdl85NTQzX2ZLendsOHNkWnJWdUZ3UGpmM2poMVR3ZXA5SGRqd0t3Zkg2OGpRMWZaRENDOVV1TkJwN1lnbXpfTVAwWTdsVERuaU56VXRfZUdPaUZfN21pdk5oUQ?oc=5",
-        "tone": "negative",
-        "flags": [
-          {
-            "id": "distress",
-            "label": "DISTRESS",
-            "tone": "negative"
-          }
-        ],
-        "status": "ONGOING",
-        "section": "realestate",
-        "published_at": "2026-12-15T20:28:58.000Z",
-        "score": 35.3,
+        "score": 36.6,
         "also_in": []
       }
     ],
@@ -3506,15 +3508,27 @@
       "7 refinancing/distress item(s) flagged today — watch for read-across to debt availability and office valuations.",
       "4 sizeable transaction(s) flagged (£20m+) — pricing evidence for the investment market.",
       "FTSE 100 down 3.17% — broad risk sentiment proxy for listed property.",
-      "GBP/USD at 1.2817 affects overseas-buyer appetite for London assets."
+      "GBP/USD at 1.278 affects overseas-buyer appetite for London assets."
     ],
     "oneLiner": "Rates and refinancing remain the dominant swing factors for UK office values and debt availability."
   },
   "changes": {
     "previousId": "2026-12-15-midday",
-    "addedCount": 47,
-    "carriedCount": 43,
+    "addedCount": 49,
+    "carriedCount": 41,
     "newHeadlines": [
+      {
+        "title": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
+        "source": "Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5",
+        "flags": [
+          {
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
+          }
+        ]
+      },
       {
         "title": "Canyon Partners Real Estate Provides $90.3M Senior Loan to Refinance Miami Office Campus",
         "source": "PR Newswire",
@@ -3552,9 +3566,15 @@
         ]
       },
       {
-        "title": "IND vs SL, 2nd ODI: Gambhir's India look to save series in Virat Kohli's fortress",
-        "source": "India Today",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSFM1dkktUkFFcXBFY0swenczMTNhSHY0OFNoX3dJUFVUUXd1eEJ6cllMVldKbmE5d3FlamtNa04tOXpKNUlpWEpPdzVoUDIyUUVrOWlfYXlVN080bUZ4cG1NTzM0SGVsWjhUNHBOU1MyNTJjWmp6S1pHQlBsbXgyd1VaOFZNSnFiVllqWktPQng1ZVNJN2FTZUZOOVlUeXpoaWtjMGNNaFBISy02SElwcXJJeU0yQlZEYlJ3UXZlaVpEYzVuY2IyQVFBcS1yNzZYRTR1eUY4bXF0UkdT0gHiAUFVX3lxTFBJUnF2N1gydUJBRlphbmFLbHNTVm9qQjA0WG5kRloxVEhfX2UtOUZaVjI3S09pdUdiM1lHRkRfQWhfTTZ0b25jam50NE9fcUNNSUpRM0Vqa1lVTHRjOEd0RzhJRFNleFh6eEZZZVo2YTdiNDNfbU1SQTM0U1dZaWdhemg2VTFFMVVORDZ5OU1CZ1FjdkhPeWJzMEtvTWdhaHZZSWJMdTJhMkxyMzY0ZnpqOU5LOVRpS3NFbk04Y09tenhtcXMyalI5WUdRYVRHOHZQTjRvSElSNXhndG9qLVhxdlE?oc=5",
+        "title": "Banks are booming, fears are mounting",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/d9ca4b76-1cea-4f1c-abda-89548599f792?syn-25a6b1a6=1",
+        "flags": []
+      },
+      {
+        "title": "Fortress raids Nuveen again with Asia wealth head hire",
+        "source": "Citywire",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbW9xZG5VVkRqU0tCOGJyMS16d05tZlplaGlfZjNZLVcyYVdzOVhIRlhuVk5ONVRLWlc4VjdRcGRLWUtGbk45VGNhTmZGcTJtZUkxQlpXS1JyZFlJOW15eXpzWnlJYXowdnRhNnFwMjJsZHRxaTQtcV90OU1yQXl3S3hRVHl0ZUVHUFprOWI0MXBleEdhRUpESGpn?oc=5",
         "flags": [
           {
             "id": "reit",
@@ -3564,9 +3584,9 @@
         ]
       },
       {
-        "title": "Haengchon-dong, home to the Hanyangdoseong Fortress Wall, to be redeveloped into a 23-story residential complex",
-        "source": "재경일보",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1RU5meE9ZaXF4XzBPNGFMSVhabnYtOU03WDNIbGc2NVFrVHNJeGdoNV9hdDVOLWtsNDJadDh3TFZpQmxmaDJpRU8wS0UzRGpXSU5CcmxxamxIaFRWVnFVZnRn?oc=5",
+        "title": "Parkville Board to revisit Redefine Route 9 project design plans",
+        "source": "FOX4KC.com",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSER0VjZJTmxJOTVZYjNuaHFQb1dCWE1IZ1pIS3dyRzlObHp4dVhlWDRIRVR3azk0NUdCYTlsbDg0ZGJlYVdNTkdaTVl1RWp6cWxobEw3Y2pOMlh5eTJkOWZKalhhZUZaSW8wSklickFXdkNiYXFNMEpaWFkydkxQNl83WlNJMWw4X3FzVTNSamkxR3fSAZgBQVVfeXFMTVlIY0JIb3pybUtWcS1nU1NfYTBRaE4xQkYwVGo3TXdJZ0xRUGZ1OVpVMVZZTFhGTFBaOGpJeTRSRTQ5OV94WDlneXJaRHhSVVVPZTRmV3lWeTI1aVpkRXhDMEJWODJLS1JjNFFGaW5kLVBNa1I0bVY2ZThkLUkxd2R6bDY0NzkwRE8zMDNGZmRjNU1RY2RRcGQ?oc=5",
         "flags": [
           {
             "id": "reit",
@@ -3586,123 +3606,99 @@
             "tone": "neutral"
           }
         ]
-      },
-      {
-        "title": "Administration List Editorial",
-        "source": "Administration List",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPemRWVFg5cXhmc2dvYm9zM0J2SU9VWUM1UW9sX0RhRWJXa0JkQjRjZlhnNjdWUUF4ZEJVR2Nic1RaZnBnMnkwU1R6enc3Q1VVSkRoVWg2SUcyVzdyUV84S1FFMmV3anc2QUdjU18yYlY5Z19vSmprc1lxMllOWWxOYmJ5NA?oc=5",
-        "flags": [
-          {
-            "id": "distress",
-            "label": "DISTRESS",
-            "tone": "negative"
-          }
-        ]
-      },
-      {
-        "title": "Scottish government rejects Burnham’s draft plan to fund BBC",
-        "source": "Financial Times",
-        "url": "https://www.ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e?syn-25a6b1a6=1",
-        "flags": [
-          {
-            "id": "distress",
-            "label": "DISTRESS",
-            "tone": "negative"
-          }
-        ]
       }
     ]
   },
   "allStoryIds": [
     "2741d45549e819ad",
+    "d3b3488b489c7cf8",
     "5d71fb70c26be34c",
     "8d1a3c36bcb29ef3",
     "ffea1964ccc42c58",
     "548ce69946a277a1",
     "7c46f59317569b3c",
+    "4e5e39f552b9a6ce",
+    "1697a75a75fc8c1e",
     "5a5b3402b79b3edc",
-    "1cb1e2a521d4a6f9",
-    "724c566202c0932c",
+    "16108a873fb3f128",
+    "7dadd0719e4d19b4",
+    "f7669a3fce6d089e",
     "527910b685f266a0",
     "e4a20755c7dee1df",
     "062f7a2d9b4f765e",
-    "fbebf6d65c657905",
     "25a240d71dd2eb1b",
-    "f7669a3fce6d089e",
+    "724c566202c0932c",
     "69208941f99b3cf9",
+    "1cb1e2a521d4a6f9",
     "91bebd1d5936f21a",
+    "45402057f93249ca",
+    "4c6db2007cb8e7e4",
     "30e99f747e5e856f",
     "edfa051731268435",
-    "4c6db2007cb8e7e4",
-    "a75c55a85ffdd492",
-    "e7bd2c13038af840",
-    "644f7915f1d87422",
     "014c49e368605cf0",
-    "8508b129ff564b90",
-    "bc304dc807e052e3",
-    "2671a526bfc827e8",
-    "8edcae100d27523f",
+    "e7bd2c13038af840",
     "f4affafcc59bf9e9",
-    "038c54353c55bfd2",
-    "e564aa115fe44de5",
-    "7a0f4d80d5a6fae6",
-    "1ec6a6e675ab98c2",
-    "824fd8c78e0f9906",
+    "644f7915f1d87422",
+    "8508b129ff564b90",
+    "2671a526bfc827e8",
     "e0aa0cab3949ad84",
+    "e564aa115fe44de5",
+    "1ec6a6e675ab98c2",
+    "bc304dc807e052e3",
+    "7a0f4d80d5a6fae6",
     "7da5b544050842f2",
-    "d26dc459d25665c2",
-    "2f53549c51d02485",
+    "824fd8c78e0f9906",
     "68efe9831f5e51de",
+    "d26dc459d25665c2",
+    "a75c55a85ffdd492",
+    "79641f1c2e917acb",
     "8938bba2f1a2506f",
+    "09524ec5473a2dae",
     "6a68f498d5806117",
     "3006144c8eea01af",
     "b7949c0b655b9436",
     "c3f86c48961b090c",
-    "3ca14afa63b6416f",
     "737fcc05fe70c2ec",
+    "8edcae100d27523f",
     "e4dd1e10a59a650f",
-    "09524ec5473a2dae",
-    "436f7071f9a0e882",
     "6031e25dfbb6ef08",
-    "2aea8a9de7cd45bf",
     "9ed2602c209e6910",
-    "0860422bb7386aff",
+    "436f7071f9a0e882",
     "c6d2873108092aff",
-    "593a159b08df85bf",
+    "0860422bb7386aff",
+    "2aea8a9de7cd45bf",
     "737d22a2d240d85f",
     "793cdde18e2b52b4",
-    "64d7e5a5ea103928",
+    "593a159b08df85bf",
+    "b7cf9088770f0551",
+    "f19b24a96fd66802",
+    "207ae8bda76cea7b",
+    "fce83c68852a69d8",
+    "e6324b6ceb4b4882",
     "6bf964e5b1dc418a",
     "32a805f808c50b33",
-    "fce83c68852a69d8",
-    "c8cbecfb19e62023",
     "430280dd2d141117",
-    "58fd0b3304363fc7",
-    "23f02abb02c4b3d7",
-    "f19b24a96fd66802",
-    "43c8302c0d07699d",
-    "d64b2592c7b89ce4",
-    "207ae8bda76cea7b",
-    "fed30645e3a67894",
-    "a8a3ee90f19cde24",
-    "0892ad2f3fb4698f",
+    "c8cbecfb19e62023",
     "6ae5276ecd48f39a",
-    "f5462e4ec163eeaf",
-    "a6d95204d8b99bbf",
+    "a8a3ee90f19cde24",
+    "2f53549c51d02485",
+    "d64b2592c7b89ce4",
+    "fed30645e3a67894",
     "fd3fad0453e43826",
     "b7993077a6b757c8",
-    "992475ff3d23af63",
-    "c7884be592e135c9",
-    "9b7186be2f9c6779",
+    "0892ad2f3fb4698f",
+    "f5462e4ec163eeaf",
     "9dc23625378c04eb",
-    "a369d98a59c6eaca",
+    "7f0786525563af75",
+    "c7884be592e135c9",
     "65370b326e233c71",
     "789b6a39262070a4",
     "50c4336563f5bffc",
+    "9427846565043fbb",
+    "1a9643b63ce81d76",
     "62c79bc497fb9d09",
     "4447995f3f0e34c1",
     "b4c37f955ba2b576",
-    "1aa0ec33782c5b64",
     "3dd5cff549b8dfb1"
   ]
 }
