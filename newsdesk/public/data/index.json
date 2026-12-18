@@ -1,7 +1,14 @@
 {
-  "latest": "2026-12-17-evening",
-  "generated_at": "2026-12-17T20:57:16.183Z",
+  "latest": "2026-12-18-midday",
+  "generated_at": "2026-12-18T11:05:28.903Z",
   "editions": [
+    {
+      "id": "2026-12-18-midday",
+      "label": "Midday",
+      "created_at": "2026-12-18T11:05:23.737Z",
+      "story_count": 90,
+      "file": "editions/2026-12-18-midday.json"
+    },
     {
       "id": "2026-12-17-evening",
       "label": "Evening",
@@ -414,13 +421,6 @@
       "created_at": "2026-11-17T14:14:23.041Z",
       "story_count": 90,
       "file": "editions/2026-11-17-midday.json"
-    },
-    {
-      "id": "2026-11-16-evening",
-      "label": "Evening",
-      "created_at": "2026-11-16T20:45:51.947Z",
-      "story_count": 90,
-      "file": "editions/2026-11-16-evening.json"
     }
   ]
 }
