@@ -1,8 +1,8 @@
 {
-  "edition": "2026-12-21-midday",
-  "generated_at": "2026-12-21T12:49:51.315Z",
+  "edition": "2026-12-21-evening",
+  "generated_at": "2026-12-21T20:01:04.061Z",
   "feeds": 32,
-  "items": 1197,
+  "items": 1026,
   "stories": 90,
   "markets_ok": 14,
   "markets_total": 15,
@@ -10,8 +10,28 @@
     {
       "feed": "engineeringnews",
       "error": "Status code 403"
+    },
+    {
+      "feed": "gn-reuters-markets",
+      "error": "Status code 429"
+    },
+    {
+      "feed": "gn-times-uk",
+      "error": "Status code 429"
+    },
+    {
+      "feed": "gn-europe",
+      "error": "Status code 429"
+    },
+    {
+      "feed": "gn-costar-uk",
+      "error": "Status code 429"
+    },
+    {
+      "feed": "gn-bisnow-uk",
+      "error": "Status code 429"
     }
   ],
   "summariser": "extractive",
-  "duration_ms": 4975
+  "duration_ms": 4708
 }
