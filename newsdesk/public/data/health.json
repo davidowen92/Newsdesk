@@ -1,8 +1,8 @@
 {
-  "edition": "2026-12-23-evening",
-  "generated_at": "2026-12-23T18:07:22.495Z",
+  "edition": "2026-12-24-midday",
+  "generated_at": "2026-12-24T12:15:55.464Z",
   "feeds": 32,
-  "items": 1352,
+  "items": 1318,
   "stories": 90,
   "markets_ok": 14,
   "markets_total": 15,
@@ -10,8 +10,12 @@
     {
       "feed": "engineeringnews",
       "error": "Status code 403"
+    },
+    {
+      "feed": "gn-news24-sa",
+      "error": "Status code 429"
     }
   ],
   "summariser": "extractive",
-  "duration_ms": 5153
+  "duration_ms": 5667
 }
