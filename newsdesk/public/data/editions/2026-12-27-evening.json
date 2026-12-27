@@ -1,27 +1,41 @@
 {
   "id": "2026-12-27-evening",
   "label": "Evening",
-  "created_at": "2026-12-27T17:14:23.609Z",
+  "created_at": "2026-12-27T21:14:36.303Z",
   "ukDate": "2026-12-27",
   "story_count": 90,
   "executiveSummary": [
     {
-      "title": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool",
-      "source": "Goal.com",
-      "tone": "positive",
+      "title": "AI debt insurance cost surges to record level",
+      "source": "Financial Times",
+      "tone": "negative",
       "flags": [
         {
-          "id": "reit",
-          "label": "REIT UPDATE",
-          "tone": "neutral"
+          "id": "distress",
+          "label": "DISTRESS",
+          "tone": "negative"
         }
       ],
       "status": "NEW",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlNVUWo5cVE0cHVKcG5Kakduc0JVN1prTnFScGxGYkFDUmRIWUxSM3hfbjdlSlZYUjN3X1huUnZBaGZLUlNuWFZFOGZEWnhTbFBMWmZmSWRIS29TOUdUYU9PM3JXWTc1dkJQMU9YbHVodGlYbnlhRlcxanhyT3RsSFZRakVVX3RVTTI4Rl9pTWI1SmhmZGp1Qw?oc=5"
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1"
     },
     {
-      "title": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons",
-      "source": "games.gg",
+      "title": "US builds up military presence near Cuba as speculation of strike mounts",
+      "source": "Financial Times",
+      "tone": "negative",
+      "flags": [
+        {
+          "id": "distress",
+          "label": "DISTRESS",
+          "tone": "negative"
+        }
+      ],
+      "status": "NEW",
+      "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Antiquities Authority condemns Saudi airstrikes on historic Moaymira Fortress in Taiz",
+      "source": "وكالة سبأ",
       "tone": "neutral",
       "flags": [
         {
@@ -31,7 +45,7 @@
         }
       ],
       "status": "NEW",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmxoZXM2eU5uOEV6dUJ3cHlubjhteHFsMWtKbFpOaVpWU0ZkblBNMWpKTVMxbDRqc3g3WGJiM28yWVAxSkpNUEhwclBERUF6MDNQYWx0LXFBNlhUbjFfeU5iUVF4NkFwSURqWENiTWN3aGRJc0QtVl9lN1Jqb2tFMFJ0X1RTV09VLXk0Tm9fUFNGc0pBRXJTUXMyWEJndw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oZlVJX091dmdibWNvQTNCYklkd2xxUEdaczE5bGhRejRlRjRWcFBhWGw3UzhqdVFDb2xfenVsd0plTzRtei1JRUhKbmxTczA?oc=5"
     },
     {
       "title": "Fortress Value Acquisition Corp. V Market Cap – NASDAQ:FVAV",
@@ -48,8 +62,8 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41LXI4dzMxUl9aSVppdUdlRTRfeVhDdG9JWGdkdnJlZUVZTzZnQWZYblBNejJkaTU2ckdWOWFsT29oM0tTY2VKeDJObzhFX1l2QXozWmhjV0JNMEwtTHVoWE12U1lING1nRnRhWnkzWHZhQ1BtbXhGX0JR?oc=5"
     },
     {
-      "title": "Judiciary As Last Fortress Of Democracy: Who Guards The Guardians? (2)",
-      "source": "New Telegraph",
+      "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+      "source": "BBC",
       "tone": "neutral",
       "flags": [
         {
@@ -59,11 +73,11 @@
         }
       ],
       "status": "NEW",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT1lNbWIwNmNYWGRNNGRvMDVzNldiVDFqTmliNjlYdThITTZzUkdJQnVRX2ZKdzVSczNNalJiRTYwUHA3S191R2Y1ZE9lYWk1ZlllVG11QjJKaGdDRFJjLTZneTN6cmpfS21TdzZCWV9tUzBuR0p4VjdHeWN0Y2ttTzhrUHZSQ0ViZllPY1V3REpVTDA1eDhaTDdB?oc=5"
+      "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Hasina's Return Countdown: India-Bangladesh Border Turns Fortress, BNP-Awami Spar, Lockdown In Dhaka",
-      "source": "The Times of India",
+      "title": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons",
+      "source": "games.gg",
       "tone": "neutral",
       "flags": [
         {
@@ -72,28 +86,119 @@
           "tone": "neutral"
         }
       ],
-      "status": "NEW",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcllVVXdoNFN3ZkF1X0hjOThibnFaekwySUpZRDNJZnhxd0ZCZlBVQlk0NjkwZzZzSFJBYVNQUlZhWGZGeFZXWWVudGpvS0dQdVA5MDdNbnRIVkkzRmJPbFlrZ0lTTFJGbjlDT2tPbW5sdHJ5MEo1OGVoeTA1eVNYQjJvSGxRTnB6Vi1mUmJXSHQzTnVISkp2QVBtckJCeXpzcDYxcnI1ZjdtNm1FNmxEN0tScVNEN1dfR2lGOERNNFo0UDRfMXdLcGdxWXlQQ2pSa01sRDh2VmFETzRyTE5rU3BJUUJUM1FCQ3J3M0VlWklGQlMxN0I2Y0tWVks0OUc0NHV2dtIBigJBVV95cUxNQ1VpejhPc2VzdERuUUt0dmVQSXppR2EzaW5ycFpPRUJxZnNzeGVPbUJXXzk5TFlrQTMtWk1vQjJTa3N3YW5mUEp5RXQ3R0t0TkxIVnFzNlJNWlZBLWlmSUdodWdZM1FxS0xVeU82MlVpdVBTVThoeUdJdGRjNzBGUUJBRVJJVEk2R1lKNHRXN2tlSXNPOWFUWHhmcVlIYjdyTFRQQTN0a2pFbUJucnA2dUJKT3JOUmtsdFRfNnFqc1llRXdWQ013RVoyWWUzNm4zV1hma01hSDZYYXg1YkxtTHpDdXhoQ0U3cXBrRU9ycTZXV1daN19Cc0FVVF9rS0VvaDdhVENqWlRQZw?oc=5"
-    },
-    {
-      "title": "Berkshire at $580: Abel's First Year Built a Fortress, Not a Bargain",
-      "source": "BigGo Finance",
-      "tone": "positive",
-      "flags": [
-        {
-          "id": "reit",
-          "label": "REIT UPDATE",
-          "tone": "neutral"
-        }
-      ],
-      "status": "NEW",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VVlhyaW0yM3ZKaFE2U0xwTkJudS1DLVJROFVibTNIUkgwQXM3aXpxR2ctUmRIcnA4TnFscENQazljMkp2NC1iZmg3NmNDN1ZsYTFVNGNGTGl2RHM?oc=5"
+      "status": "ONGOING",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmxoZXM2eU5uOEV6dUJ3cHlubjhteHFsMWtKbFpOaVpWU0ZkblBNMWpKTVMxbDRqc3g3WGJiM28yWVAxSkpNUEhwclBERUF6MDNQYWx0LXFBNlhUbjFfeU5iUVF4NkFwSURqWENiTWN3aGRJc0QtVl9lN1Jqb2tFMFJ0X1RTV09VLXk0Tm9fUFNGc0pBRXJTUXMyWEJndw?oc=5"
     }
   ],
   "sections": {
     "uk": {
       "title": "United Kingdom",
       "stories": [
+        {
+          "id": "bc773dc41f84b5c4",
+          "title": "AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T17:00:00.000Z",
+          "snippet": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+          "score": 36.9,
+          "flags": [
+            {
+              "id": "distress",
+              "label": "DISTRESS",
+              "tone": "negative"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "d7c8b095583faf6e",
+          "cluster_id": "205a0cc4211b",
+          "duplicate_count": 2,
+          "also_in": [
+            "Financial Times"
+          ],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1"
+            }
+          ],
+          "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks…",
+          "status": "NEW"
+        },
+        {
+          "id": "d5b01f691aede892",
+          "title": "US builds up military presence near Cuba as speculation of strike mounts",
+          "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T20:13:52.000Z",
+          "snippet": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+          "score": 33,
+          "flags": [
+            {
+              "id": "distress",
+              "label": "DISTRESS",
+              "tone": "negative"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "d8cf0ed21c22c2e2",
+          "cluster_id": "238c930ecfc3",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1"
+            }
+          ],
+          "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises…",
+          "status": "NEW"
+        },
+        {
+          "id": "f4f3d9554476faee",
+          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "section": "uk",
+          "subsection": "politics",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-12-27T18:22:24.000Z",
+          "snippet": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+          "score": 28,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "620fecdd27c24e27",
+          "cluster_id": "c54190011300",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+          "status": "NEW"
+        },
         {
           "id": "acb23f855a4374da",
           "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
@@ -319,7 +424,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T14:00:09.000Z",
           "snippet": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
-          "score": 21.2,
+          "score": 20.8,
           "flags": [],
           "tone": "positive",
           "content_hash": "4e0ae50eb8e82589",
@@ -335,40 +440,6 @@
           "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies…",
           "status": "ONGOING",
           "first_seen": "2026-12-26T16:44:46.399Z"
-        },
-        {
-          "id": "169b765b766b9500",
-          "title": "Gazans repay loans for destroyed homes",
-          "url": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
-          "source": "Financial Times",
-          "section": "uk",
-          "subsection": "business",
-          "geo": "uk",
-          "feedWeight": 8,
-          "published_at": "2026-12-27T05:00:11.000Z",
-          "snippet": "Palestinian banks are deducting payments for assets that often no longer exist",
-          "score": 20.1,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "676b7da1fbe8c67b",
-          "cluster_id": "5fac0a89142d",
-          "duplicate_count": 2,
-          "also_in": [
-            "Financial Times"
-          ],
-          "all_links": [
-            {
-              "source": "Financial Times",
-              "url": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1"
-            },
-            {
-              "source": "Financial Times",
-              "url": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1"
-            }
-          ],
-          "summary": "Palestinian banks are deducting payments for assets that often no longer exist…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-27T11:40:38.739Z"
         },
         {
           "id": "3707615aee6a0281",
@@ -427,6 +498,68 @@
           "first_seen": "2026-07-05T12:10:51.398Z"
         },
         {
+          "id": "42f8f8bd74be2723",
+          "title": "Historic Paris BHV department store closes after 170 years",
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "section": "uk",
+          "subsection": "economy",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-12-27T16:09:39.000Z",
+          "snippet": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+          "score": 19.5,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "11c0f1ccaea8bb8b",
+          "cluster_id": "926ed74dad66",
+          "duplicate_count": 2,
+          "also_in": [
+            "BBC"
+          ],
+          "all_links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
+        },
+        {
+          "id": "169b765b766b9500",
+          "title": "Gazans repay loans for destroyed homes",
+          "url": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T05:00:11.000Z",
+          "snippet": "Palestinian banks are deducting payments for assets that often no longer exist",
+          "score": 19.1,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "676b7da1fbe8c67b",
+          "cluster_id": "5fac0a89142d",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1"
+            }
+          ],
+          "summary": "Palestinian banks are deducting payments for assets that often no longer exist…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T11:40:38.739Z"
+        },
+        {
           "id": "5a1f54b5109e083c",
           "title": "Trump calls for interest rate cut as energy prices climb",
           "url": "https://www.telegraph.co.uk/business/2026/03/12/oil-price-iran-us-strait-of-hormuz-trump-ftse-100-markets/",
@@ -455,6 +588,39 @@
           "first_seen": "2026-07-07T08:30:04.633Z"
         },
         {
+          "id": "95a2cb33ed5dea45",
+          "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+          "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T19:00:00.000Z",
+          "snippet": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+          "score": 18,
+          "flags": [],
+          "tone": "positive",
+          "content_hash": "88cc45dbdfc4557c",
+          "cluster_id": "a8093830a04e",
+          "duplicate_count": 2,
+          "also_in": [
+            "Financial Times"
+          ],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1"
+            }
+          ],
+          "summary": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand…",
+          "status": "NEW"
+        },
+        {
           "id": "d982538a21e3a6b2",
           "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
           "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
@@ -465,7 +631,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-27T05:00:20.000Z",
           "snippet": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff",
-          "score": 18.1,
+          "score": 17.1,
           "flags": [],
           "tone": "neutral",
           "content_hash": "f26c8dff1a49e791",
@@ -479,88 +645,8 @@
             }
           ],
           "summary": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff…",
-          "status": "NEW"
-        },
-        {
-          "id": "51a85a6b62792e14",
-          "title": "Inside Ukraine’s $12bn scam call centre industry",
-          "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
-          "source": "Financial Times",
-          "section": "uk",
-          "subsection": "business",
-          "geo": "uk",
-          "feedWeight": 8,
-          "published_at": "2026-12-27T05:00:11.000Z",
-          "snippet": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
-          "score": 18.1,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "d2eaa26bc4774c53",
-          "cluster_id": "789a128901ea",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Financial Times",
-              "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1"
-            }
-          ],
-          "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job.",
-          "status": "NEW"
-        },
-        {
-          "id": "cc8b0e2217c8e619",
-          "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-          "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-          "source": "Financial Times",
-          "section": "uk",
-          "subsection": "business",
-          "geo": "uk",
-          "feedWeight": 8,
-          "published_at": "2026-12-27T15:37:27.000Z",
-          "snippet": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
-          "score": 18,
-          "flags": [],
-          "tone": "positive",
-          "content_hash": "c946dd2c627c7788",
-          "cluster_id": "808aa34fa07d",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Financial Times",
-              "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
-            }
-          ],
-          "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv…",
-          "status": "NEW"
-        },
-        {
-          "id": "5c3155b6896e7287",
-          "title": "Kremlin’s war against Ukraine spills across Nato borders",
-          "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
-          "source": "Financial Times",
-          "section": "uk",
-          "subsection": "business",
-          "geo": "uk",
-          "feedWeight": 8,
-          "published_at": "2026-12-27T15:08:39.000Z",
-          "snippet": "Poland says suspected Russian drone crashed on its territory after Finland shoots down cruise missile",
-          "score": 18,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "c4043c3407d2e745",
-          "cluster_id": "62a650fadfff",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Financial Times",
-              "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1"
-            }
-          ],
-          "summary": "Poland says suspected Russian drone crashed on its territory after Finland shoots down cruise missile…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
         }
       ]
     },
@@ -602,40 +688,6 @@
           "first_seen": "2026-12-21T12:49:46.343Z"
         },
         {
-          "id": "854e103ab6fe2faa",
-          "title": "OBITUARY: Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-23-clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/",
-          "source": "Daily Maverick",
-          "section": "sa",
-          "subsection": "politics",
-          "geo": "sa",
-          "feedWeight": 6,
-          "published_at": "2026-12-23T09:05:51.000Z",
-          "snippet": "The iconic actor and Oscar-winning director, who redefined Westerns and crime dramas with his signature tough-guy persona in an acclaimed filmmaking career spanning seven decades, transitioned seamlessly from antihero star to revered Hollywood filmmaker, earning four Academy Awards and leaving a monumental legacy in modern cinema.",
-          "score": 20,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "60678a0af71c736d",
-          "cluster_id": "76cf70b610ac",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Daily Maverick",
-              "url": "https://www.dailymaverick.co.za/article/2026-12-23-clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96/"
-            }
-          ],
-          "summary": "The iconic actor and Oscar-winning director, who redefined Westerns and crime dramas with his signature tough-guy persona in an acclaimed filmmaking career spanning seven decades, transitioned seamlessly from antihero st…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-23T18:07:17.345Z"
-        },
-        {
           "id": "e76319255eeb6548",
           "title": "Inflation, AI and political pressure will test central bankers’ mettle in 2027",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV1hVX3lKWEJHNFJ6TVFDZmsyVk56eU1HVHh2SWxrSHdOSERyb2M5WmlBak9EY1dBdXVJX0I5eGcxbzFLcGplNG9LNjRpQnkxZER4SWxnVDh3cVQ4cG04bVM4UjJsSXAwNFlMX28xMXlOUUdDNklGVmdTM3lvRklqejNnMEhRa0h0ajRsMlYyZ1RXQk9SSzBMNmRaZ1JTMkNFdDN4SHZ4eE9JZEVBR1FBd3BzNmY2VVNwOTJSOERRNG5GSk1h?oc=5",
@@ -646,7 +698,7 @@
           "feedWeight": 5,
           "published_at": "2026-12-27T12:42:37.000Z",
           "snippet": "Inflation, AI and political pressure will test central bankers’ mettle in 2027 News24",
-          "score": 19.8,
+          "score": 18.2,
           "flags": [],
           "tone": "neutral",
           "content_hash": "df57c32c80273774",
@@ -660,13 +712,68 @@
             }
           ],
           "summary": "Inflation, AI and political pressure will test central bankers’ mettle in 2027 News24…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
         }
       ]
     },
     "global": {
       "title": "Global News",
       "stories": [
+        {
+          "id": "f52598c0398c801d",
+          "title": "ECB warns eurozone debt costs hit highest levels since 2012",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblc5R1RSRk9jRndtU2dEVm1qRmxKQmxwQ3BZWHhzZ2c3YjBHWUFaTEp3VmJ0bTN6M3g4OG9nQ243OUxIRGxESEppa09mYTR1eEd5Uzl5Q015VlNBckNST2wzbzh3enpjX1NvbFdtOFRFRzFsS0RKOWJBWkoybnM0T1NTQVUxRDk1R2FHNEpyeGotSUVwYTNfdlJVUVQ?oc=5",
+          "source": "Daily Beirut",
+          "section": "global",
+          "subsection": "europe",
+          "geo": "europe",
+          "feedWeight": 5,
+          "published_at": "2026-12-27T19:45:09.000Z",
+          "snippet": "ECB warns eurozone debt costs hit highest levels since 2012 Daily Beirut",
+          "score": 24,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "ab38b5ff480d5ec1",
+          "cluster_id": "df06ba72f5a5",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Daily Beirut",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblc5R1RSRk9jRndtU2dEVm1qRmxKQmxwQ3BZWHhzZ2c3YjBHWUFaTEp3VmJ0bTN6M3g4OG9nQ243OUxIRGxESEppa09mYTR1eEd5Uzl5Q015VlNBckNST2wzbzh3enpjX1NvbFdtOFRFRzFsS0RKOWJBWkoybnM0T1NTQVUxRDk1R2FHNEpyeGotSUVwYTNfdlJVUVQ?oc=5"
+            }
+          ],
+          "summary": "ECB warns eurozone debt costs hit highest levels since 2012 Daily Beirut…",
+          "status": "NEW"
+        },
+        {
+          "id": "914aae2a3db9cf4a",
+          "title": "2027 Stock Market Outlook: Debt, Rates and Inflation",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81QURwTVhLRWNLZHRzS2sxajZNVDM2RFJCYm9FdjQ1SWs2TlpyQlN4QUxMNlFHWTR3M1ZxQ3Bzb1NxVnh1R1dqcEZGZHFZOGcwcmJYRHhfN3pGX1NuU1dGcHB2blV4MzY1aGNYZlFzVHctaTU5QW9TelZBY1I?oc=5",
+          "source": "STL.News",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2026-12-27T17:35:46.000Z",
+          "snippet": "2027 Stock Market Outlook: Debt, Rates and Inflation STL.News",
+          "score": 22.2,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "ebceebbb5d0740e7",
+          "cluster_id": "678414cf3a6b",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "STL.News",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81QURwTVhLRWNLZHRzS2sxajZNVDM2RFJCYm9FdjQ1SWs2TlpyQlN4QUxMNlFHWTR3M1ZxQ3Bzb1NxVnh1R1dqcEZGZHFZOGcwcmJYRHhfN3pGX1NuU1dGcHB2blV4MzY1aGNYZlFzVHctaTU5QW9TelZBY1I?oc=5"
+            }
+          ],
+          "summary": "2027 Stock Market Outlook: Debt, Rates and Inflation STL.News…",
+          "status": "NEW"
+        },
         {
           "id": "e45f59780d2097bf",
           "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
@@ -678,7 +785,7 @@
           "feedWeight": 5,
           "published_at": "2026-12-27T05:01:47.000Z",
           "snippet": "New ECB president faces ‘baptism of fire’ over public debt and inflation Financial Times",
-          "score": 23.1,
+          "score": 22.1,
           "flags": [],
           "tone": "neutral",
           "content_hash": "0e09bbc06845764f",
@@ -692,62 +799,91 @@
             }
           ],
           "summary": "New ECB president faces ‘baptism of fire’ over public debt and inflation Financial Times…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
         },
         {
-          "id": "084249d09d7aec64",
-          "title": "How much power will Hernández de Cos have to raise or lower the ECB's interest rates",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV0dzaDFQMGtveDh0QXFDMXZLeHBnVTNPWlhTcV93WjM0aW95VjNwR0g5eW9uZ3RCeVBzODRkdHpFV3NlVGswRHdLSC1WbnIyaTM3ZUZrc1JQdGEta1p5REJleG1ENWMzRDBWREtWc0QzWjZFMnJHMFZlUUE1dnJjOUFtRmYwOGc0WlNibzZzZmpBV2dMRnhfVDFsZGRlaDZyRmJiWlg3NExWcnpJN2Fia3hMeGxZMkxfbUc2cC130gHDAUFVX3lxTE5MT0g5SzBHMG1mOXFWNERKSFl0SWxXM2JGdTRmOUZlM1llSjNnUTlKX1M3aFpLX2VNU1Q2Zmc5aEh2QU5NTUVzWDRSUFNLbVVGcVItLWRGNk00X0p0elBtbGFNaGNHcUhJLWlUNGdvbV8tQXdKV2M3NWppWHpoQjdaT2lrR2NjZ09WT2ExLTItVTFpVm5mYU5GYWZaS2lTWWwtMjJsY25TOVlkNnJCbHd4OGxNN1pSaU1EYzhWbFNXRFBmbw?oc=5",
-          "source": "Demócrata",
+          "id": "b92644e5689f345a",
+          "title": "Redwoods Acquisition Corp II",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90TTcxR0NvaTFYTkE4bDhrcWZMcE40NVZQVng4M1JScmxPS255QWdxR0tuM2N6blRCdGN4S293SlFYeTBZVXk2MzFjeC1oX1hheU9YTU9BbER5Q3hiajFqYkxGbw?oc=5",
+          "source": "Bloomberg.com",
           "section": "global",
-          "subsection": "europe",
-          "geo": "europe",
-          "feedWeight": 5,
-          "published_at": "2026-12-27T09:22:18.000Z",
-          "snippet": "How much power will Hernández de Cos have to raise or lower the ECB's interest rates Demócrata",
-          "score": 21.5,
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2026-12-27T16:14:46.000Z",
+          "snippet": "Redwoods Acquisition Corp II Bloomberg.com",
+          "score": 20.6,
           "flags": [],
           "tone": "neutral",
-          "content_hash": "69a841535d3251ba",
-          "cluster_id": "dd3b0d9e2a44",
+          "content_hash": "b586d25789c6afc4",
+          "cluster_id": "a4124e884175",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Demócrata",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV0dzaDFQMGtveDh0QXFDMXZLeHBnVTNPWlhTcV93WjM0aW95VjNwR0g5eW9uZ3RCeVBzODRkdHpFV3NlVGswRHdLSC1WbnIyaTM3ZUZrc1JQdGEta1p5REJleG1ENWMzRDBWREtWc0QzWjZFMnJHMFZlUUE1dnJjOUFtRmYwOGc0WlNibzZzZmpBV2dMRnhfVDFsZGRlaDZyRmJiWlg3NExWcnpJN2Fia3hMeGxZMkxfbUc2cC130gHDAUFVX3lxTE5MT0g5SzBHMG1mOXFWNERKSFl0SWxXM2JGdTRmOUZlM1llSjNnUTlKX1M3aFpLX2VNU1Q2Zmc5aEh2QU5NTUVzWDRSUFNLbVVGcVItLWRGNk00X0p0elBtbGFNaGNHcUhJLWlUNGdvbV8tQXdKV2M3NWppWHpoQjdaT2lrR2NjZ09WT2ExLTItVTFpVm5mYU5GYWZaS2lTWWwtMjJsY25TOVlkNnJCbHd4OGxNN1pSaU1EYzhWbFNXRFBmbw?oc=5"
+              "source": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90TTcxR0NvaTFYTkE4bDhrcWZMcE40NVZQVng4M1JScmxPS255QWdxR0tuM2N6blRCdGN4S293SlFYeTBZVXk2MzFjeC1oX1hheU9YTU9BbER5Q3hiajFqYkxGbw?oc=5"
             }
           ],
-          "summary": "How much power will Hernández de Cos have to raise or lower the ECB's interest rates Demócrata…",
+          "summary": "Redwoods Acquisition Corp II Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "469cbbb3eb5d7022",
+          "title": "The US dollar is on track for its strongest annual gain since 2022 on expectations of a Fed interest rate hike.",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFh1R0gtS3BtMUpPeFhwZEt5eFJ6TldfdnZ6cnozbWJGTzRPMUk5cW1TcW1NdGI2ckstZDFkeFZyUzRtNDAyVUF4RDZ5N010WjhmUWVVWlE4a3FkbGlsODEyS0hhdlpvcGR6WkdVMGpCekxZS01RUy1tUWttc3NCTHMyaTNVaG5raUdONkpmRjdDQUplZUEwSTFDZlVLSmRWb3FOaDhqUQ?oc=5",
+          "source": "Vietnam.vn",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2026-12-27T02:35:27.000Z",
+          "snippet": "The US dollar is on track for its strongest annual gain since 2022 on expectations of a Fed interest rate hike. Vietnam.vn",
+          "score": 20.5,
+          "flags": [],
+          "tone": "positive",
+          "content_hash": "c1d7679eaf895754",
+          "cluster_id": "6a54ff29d7ea",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFh1R0gtS3BtMUpPeFhwZEt5eFJ6TldfdnZ6cnozbWJGTzRPMUk5cW1TcW1NdGI2ckstZDFkeFZyUzRtNDAyVUF4RDZ5N010WjhmUWVVWlE4a3FkbGlsODEyS0hhdlpvcGR6WkdVMGpCekxZS01RUy1tUWttc3NCTHMyaTNVaG5raUdONkpmRjdDQUplZUEwSTFDZlVLSmRWb3FOaDhqUQ?oc=5"
+            }
+          ],
+          "summary": "The US dollar is on track for its strongest annual gain since 2022 on expectations of a Fed interest rate hike.",
           "status": "ONGOING",
           "first_seen": "2026-12-27T11:40:38.739Z"
         },
         {
-          "id": "42f8f8bd74be2723",
-          "title": "Historic Paris BHV department store closes after 170 years",
-          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
+          "id": "b44a67958b826bad",
+          "title": "Israel central bank chief to step down nearly two years early",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+          "source": "Reuters",
           "section": "global",
-          "subsection": "geopolitics",
+          "subsection": "markets",
           "geo": "global",
-          "feedWeight": 5,
-          "published_at": "2026-12-27T16:09:39.000Z",
-          "snippet": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-          "score": 21,
+          "feedWeight": 7,
+          "published_at": "2026-12-27T19:31:52.000Z",
+          "snippet": "Israel central bank chief to step down nearly two years early Reuters",
+          "score": 20,
           "flags": [],
           "tone": "neutral",
-          "content_hash": "11c0f1ccaea8bb8b",
-          "cluster_id": "926ed74dad66",
+          "content_hash": "24680ac02ef38d38",
+          "cluster_id": "f48df503fa0d",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "BBC",
-              "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5"
             }
           ],
-          "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-          "status": "NEW"
+          "summary": "Israel central bank chief to step down nearly two years early Reuters…",
+          "status": "UPDATED",
+          "first_seen": "2026-12-27T17:14:23.609Z"
         },
         {
           "id": "ee28af50d06e686c",
@@ -760,7 +896,7 @@
           "feedWeight": 5,
           "published_at": "2026-12-27T01:14:24.000Z",
           "snippet": "KOSPI January Rebound Needs U.S. Tech Debt Relief, Fed Rate Hike Concerns to Ease 조선일보",
-          "score": 20.1,
+          "score": 19.3,
           "flags": [],
           "tone": "positive",
           "content_hash": "e2d34f5f0a37b58f",
@@ -778,57 +914,30 @@
           "first_seen": "2026-12-27T11:40:38.739Z"
         },
         {
-          "id": "b44a67958b826bad",
-          "title": "Israel's central bank governor to step down early in March after eight years",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-          "source": "Reuters",
+          "id": "9d63358c7b2754d2",
+          "title": "U.S.-China Trade Truce Extended to July 2027 as Inflation Stays Elevated",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmtmTWFmWlJDWnl6WlhSamF0dUFpMjg1WjJVVHlib3RoMGt3VFJYcVdhSE85bU4yajhLTGRNaFFNc2dkQzdiQlBzSndPWHgwaXJUQXJWQm9qNkRpMXJEX3NfMUs2d2NzanVlajJ3SFAyNjROQm0yV2E3eFl2ZVY1RzJQZU1PR1F0RGlleVpJUFdfYm9POE9uOHNhZw?oc=5",
+          "source": "The Ritz Herald",
           "section": "global",
-          "subsection": "markets",
-          "geo": "global",
-          "feedWeight": 7,
-          "published_at": "2026-12-27T16:45:43.000Z",
-          "snippet": "Israel's central bank governor to step down early in March after eight years Reuters",
-          "score": 20,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "9f6227db9a3db5d9",
-          "cluster_id": "303044ddb768",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5"
-            }
-          ],
-          "summary": "Israel's central bank governor to step down early in March after eight years Reuters…",
-          "status": "NEW"
-        },
-        {
-          "id": "d3ba2cafdc6dd222",
-          "title": "EU merger rules relaxed to create 'global champions'",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSzNUWURpbGE5bVpSOXgwMU55X1hVdnNsdm1uQWZ6al9wY2wydGRVaFFKRDItQlpxQUMtTHF4ZThuc1dPaGt5d1c0UTQzb2hDTENWeTFrbDRiWUxfNGRrbGNqVnNnNFRWTkVMazdiY1Itc2JCS1A2emswLWwtWlFHU0VXM01jcmpPcnJRYi04QWVoUWJQa1pBMTU5Rjl3V1RR?oc=5",
-          "source": "The Brussels Times",
-          "section": "global",
-          "subsection": "europe",
-          "geo": "europe",
+          "subsection": "us",
+          "geo": "us",
           "feedWeight": 5,
-          "published_at": "2026-12-27T14:33:40.000Z",
-          "snippet": "EU merger rules relaxed to create 'global champions' The Brussels Times",
-          "score": 20,
+          "published_at": "2026-12-27T19:00:25.000Z",
+          "snippet": "U.S.-China Trade Truce Extended to July 2027 as Inflation Stays Elevated The Ritz Herald",
+          "score": 19,
           "flags": [],
           "tone": "neutral",
-          "content_hash": "0b338c32e697cbed",
-          "cluster_id": "949bb84321aa",
+          "content_hash": "c174ee5bf0273f8c",
+          "cluster_id": "ed159722505f",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "The Brussels Times",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSzNUWURpbGE5bVpSOXgwMU55X1hVdnNsdm1uQWZ6al9wY2wydGRVaFFKRDItQlpxQUMtTHF4ZThuc1dPaGt5d1c0UTQzb2hDTENWeTFrbDRiWUxfNGRrbGNqVnNnNFRWTkVMazdiY1Itc2JCS1A2emswLWwtWlFHU0VXM01jcmpPcnJRYi04QWVoUWJQa1pBMTU5Rjl3V1RR?oc=5"
+              "source": "The Ritz Herald",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmtmTWFmWlJDWnl6WlhSamF0dUFpMjg1WjJVVHlib3RoMGt3VFJYcVdhSE85bU4yajhLTGRNaFFNc2dkQzdiQlBzSndPWHgwaXJUQXJWQm9qNkRpMXJEX3NfMUs2d2NzanVlajJ3SFAyNjROQm0yV2E3eFl2ZVY1RzJQZU1PR1F0RGlleVpJUFdfYm9POE9uOHNhZw?oc=5"
             }
           ],
-          "summary": "EU merger rules relaxed to create 'global champions' The Brussels Times…",
+          "summary": "U.S.-China Trade Truce Extended to July 2027 as Inflation Stays Elevated The Ritz Herald…",
           "status": "NEW"
         },
         {
@@ -842,7 +951,7 @@
           "feedWeight": 5,
           "published_at": "2026-12-27T07:39:53.000Z",
           "snippet": "Federal Reserve takes its fight against inflation into 2027 Hürriyet Daily News",
-          "score": 19.9,
+          "score": 18.7,
           "flags": [],
           "tone": "positive",
           "content_hash": "d5d9141b7066c48f",
@@ -856,60 +965,115 @@
             }
           ],
           "summary": "Federal Reserve takes its fight against inflation into 2027 Hürriyet Daily News…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
         },
         {
-          "id": "3a3f101857ab23bb",
-          "title": "Egyptian, Saudi foreign ministers discuss efforts to resume US-Iran talks, developments in Yemen",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYlpSQ1dHTGNDMnBITno2cmJYT1FKTnc3cFQyTHlSd2JGaHh2eE9sTk1YZ2xyMU11MmNVa28yNXAzUFU4R3dvV0NRV0RIQ3ZWY2xndmRWTzBVd2daVGN1ZEc0QzJTRjZIZU1xd0NxcXJfcERGSXp0dXBsalA5c0Rnc1g0MHlRcXVwWXFCTGdQNDBFUHN1LUR3OFNmbUJQNjNXYzJ1dkxKNDNBMHRPN3hGUHhYZmRkdXZpTnhsNF93STNTazVPcU43dHE4ZXRmYkFsUGlJWtIB2gFBVV95cUxNb0c4Z1VNSmthSE9TZHFRU2xDVVlZaHdhM1lXOWdEMk9CTHJhSU5XNUkzMGZMRjNSeHZqUV84VHd4akVxNlAwdVNZR3VrLTBGS1BqUFRVT3Q2NDFWeVVUcDFvOTNReEFwUDU2QWhsTEFQaV9Ka2hsbHRWNk02VzlQZnl2LU15V1dnODg4SENySVB2T0pfTWZLejQ3Z1BtNW9Ndk5PaGVTb0ZXLU1va2pqWnBxN3cxVGtOc2NFeXJkYkhMdVJxdnhxdzNsNHJ4eWdaMTZtWU1QMGZFQQ?oc=5",
-          "source": "Middle East Monitor",
+          "id": "2bbee1bc783de7ef",
+          "title": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5",
+          "source": "Livemint",
           "section": "global",
-          "subsection": "middleeast",
-          "geo": "middleeast",
+          "subsection": "us",
+          "geo": "us",
           "feedWeight": 5,
-          "published_at": "2026-12-27T17:00:01.000Z",
-          "snippet": "Egyptian, Saudi foreign ministers discuss efforts to resume US-Iran talks, developments in Yemen Middle East Monitor",
-          "score": 19,
+          "published_at": "2026-12-27T15:26:17.000Z",
+          "snippet": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect? Livemint",
+          "score": 18.2,
           "flags": [],
           "tone": "neutral",
-          "content_hash": "8c4e96697bbb0b9e",
-          "cluster_id": "58e029a65fad",
+          "content_hash": "f4d79a021448d59f",
+          "cluster_id": "86d9beee5cd0",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Middle East Monitor",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYlpSQ1dHTGNDMnBITno2cmJYT1FKTnc3cFQyTHlSd2JGaHh2eE9sTk1YZ2xyMU11MmNVa28yNXAzUFU4R3dvV0NRV0RIQ3ZWY2xndmRWTzBVd2daVGN1ZEc0QzJTRjZIZU1xd0NxcXJfcERGSXp0dXBsalA5c0Rnc1g0MHlRcXVwWXFCTGdQNDBFUHN1LUR3OFNmbUJQNjNXYzJ1dkxKNDNBMHRPN3hGUHhYZmRkdXZpTnhsNF93STNTazVPcU43dHE4ZXRmYkFsUGlJWtIB2gFBVV95cUxNb0c4Z1VNSmthSE9TZHFRU2xDVVlZaHdhM1lXOWdEMk9CTHJhSU5XNUkzMGZMRjNSeHZqUV84VHd4akVxNlAwdVNZR3VrLTBGS1BqUFRVT3Q2NDFWeVVUcDFvOTNReEFwUDU2QWhsTEFQaV9Ka2hsbHRWNk02VzlQZnl2LU15V1dnODg4SENySVB2T0pfTWZLejQ3Z1BtNW9Ndk5PaGVTb0ZXLU1va2pqWnBxN3cxVGtOc2NFeXJkYkhMdVJxdnhxdzNsNHJ4eWdaMTZtWU1QMGZFQQ?oc=5"
+              "source": "Livemint",
+              "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5"
             }
           ],
-          "summary": "Egyptian, Saudi foreign ministers discuss efforts to resume US-Iran talks, developments in Yemen Middle East Monitor…",
+          "summary": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?…",
           "status": "NEW"
         },
         {
-          "id": "eedffabf677cbd02",
-          "title": "Brendan Kelly, SmartLink Development Network Inc: Profile and Biography",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51ejFxdU5IejJ1MGN5ZU9PYUxwVUJhazJ4eDNQT1Q0cDRTU3ZMVm5TT0ROeV9qdnRFalkwMGoxNE9td2V4Z0NaRFFCNFpsUHZwR3ZKRS1EWDFkSGxaSUE?oc=5",
+          "id": "a31c7e62ed3f7320",
+          "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSExiMGV5dVRzUk54UG05ZnUtOG9GOFFBVktxekdkUGd4Q3dTZUU2Z05oSUdfS3dWQUI0VmNjNXMtWWJFZ2lCSFlXS3VIOVdnTXVkTXdvTEZWZVdIalltMkJkN1pnSDhlUnUyZmpZUHZFekt2Zk4ybzNyM1VXZHlVeHlyUldnbGNNRHBWQkxnYnJMYjg5VVFKbEhGSVpYOEVXQk5WdHBmYm5DbzJYTVM1dmd2SQ?oc=5",
           "source": "Bloomberg.com",
           "section": "global",
-          "subsection": "markets",
-          "geo": "global",
-          "feedWeight": 7,
-          "published_at": "2026-12-27T12:48:52.000Z",
-          "snippet": "Brendan Kelly, SmartLink Development Network Inc: Profile and Biography Bloomberg.com",
-          "score": 18.8,
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2026-12-27T20:00:00.000Z",
+          "snippet": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year Bloomberg.com",
+          "score": 18,
           "flags": [],
           "tone": "neutral",
-          "content_hash": "a1bbbd8d2eb73d85",
-          "cluster_id": "0e85b22a25ff",
+          "content_hash": "aa08bb0df43df17d",
+          "cluster_id": "97116e979169",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
               "source": "Bloomberg.com",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51ejFxdU5IejJ1MGN5ZU9PYUxwVUJhazJ4eDNQT1Q0cDRTU3ZMVm5TT0ROeV9qdnRFalkwMGoxNE9td2V4Z0NaRFFCNFpsUHZwR3ZKRS1EWDFkSGxaSUE?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSExiMGV5dVRzUk54UG05ZnUtOG9GOFFBVktxekdkUGd4Q3dTZUU2Z05oSUdfS3dWQUI0VmNjNXMtWWJFZ2lCSFlXS3VIOVdnTXVkTXdvTEZWZVdIalltMkJkN1pnSDhlUnUyZmpZUHZFekt2Zk4ybzNyM1VXZHlVeHlyUldnbGNNRHBWQkxnYnJMYjg5VVFKbEhGSVpYOEVXQk5WdHBmYm5DbzJYTVM1dmd2SQ?oc=5"
             }
           ],
-          "summary": "Brendan Kelly, SmartLink Development Network Inc: Profile and Biography Bloomberg.com…",
+          "summary": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "9f1b443983e9ccec",
+          "title": "Dompé: “Young people and tech” mandatory investments. “Europe has potential”",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUnh3VWhwRWtDTzF3Z2M0cldRZm8ycnJhQ1RkX0k1RGFaMk9hbWM0Mnl6NzdXTjQzbE5LeERDOTRwSjYyRF9xUGswWm1FbXdGYTBMYmF6WklzUEt4aG93eUhoSTRXTkcyanh4SVduZ29Jd3dYdDFZYy1NQzBiYms2UnNUYTdIVEQwRkpLSUotc3FrT0czYnJvQmc2QWh0XzExWmg3dzJiZkVtWnV4TnNXdnhPb2REUC1uOU1CaGs4cmdnM25PazFlZGlkVnFwV0U?oc=5",
+          "source": "la Repubblica",
+          "section": "global",
+          "subsection": "europe",
+          "geo": "europe",
+          "feedWeight": 5,
+          "published_at": "2026-12-27T19:52:59.000Z",
+          "snippet": "Dompé: “Young people and tech” mandatory investments. “Europe has potential” la Repubblica",
+          "score": 18,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "6fba5b04aed7c4e4",
+          "cluster_id": "930e280e0170",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "la Repubblica",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUnh3VWhwRWtDTzF3Z2M0cldRZm8ycnJhQ1RkX0k1RGFaMk9hbWM0Mnl6NzdXTjQzbE5LeERDOTRwSjYyRF9xUGswWm1FbXdGYTBMYmF6WklzUEt4aG93eUhoSTRXTkcyanh4SVduZ29Jd3dYdDFZYy1NQzBiYms2UnNUYTdIVEQwRkpLSUotc3FrT0czYnJvQmc2QWh0XzExWmg3dzJiZkVtWnV4TnNXdnhPb2REUC1uOU1CaGs4cmdnM25PazFlZGlkVnFwV0U?oc=5"
+            }
+          ],
+          "summary": "Dompé: “Young people and tech” mandatory investments.",
+          "status": "NEW"
+        },
+        {
+          "id": "84fe8fd0919e1f54",
+          "title": "EU merger rules relaxed to create 'global champions'",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWW1tU1hEUWNLeUUyZGY5NjBMeXVTckV0aFY2alh4N293Yk5nTk81UFdOZHQ3WFVXSTd1RXpKLWJObDFOSzY5SVNrYVJwOEMyRkRjNld6UlZ6ZHFVanFid2NDLXpnUVhVNV9Fb3duaC1rUjQ3REdMQlhEQmo1cF9XYVhHNEtibGxLWnJqYnBtQkV2LUoyeXVUMDlxaVlmTXp2?oc=5",
+          "source": "The Brussels Times",
+          "section": "global",
+          "subsection": "europe",
+          "geo": "europe",
+          "feedWeight": 5,
+          "published_at": "2026-12-27T16:04:42.000Z",
+          "snippet": "EU merger rules relaxed to create 'global champions' The Brussels Times",
+          "score": 17.5,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "0b338c32e697cbed",
+          "cluster_id": "949bb84321aa",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Brussels Times",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWW1tU1hEUWNLeUUyZGY5NjBMeXVTckV0aFY2alh4N293Yk5nTk81UFdOZHQ3WFVXSTd1RXpKLWJObDFOSzY5SVNrYVJwOEMyRkRjNld6UlZ6ZHFVanFid2NDLXpnUVhVNV9Fb3duaC1rUjQ3REdMQlhEQmo1cF9XYVhHNEtibGxLWnJqYnBtQkV2LUoyeXVUMDlxaVlmTXp2?oc=5"
+            }
+          ],
+          "summary": "EU merger rules relaxed to create 'global champions' The Brussels Times…",
           "status": "NEW"
         },
         {
@@ -923,7 +1087,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-27T12:30:10.000Z",
           "snippet": "Joseph L Piernock, Corporate Development Services Inc: Profile and Biography Bloomberg.com",
-          "score": 18.7,
+          "score": 17.2,
           "flags": [],
           "tone": "neutral",
           "content_hash": "b425dbb5ecf98c4c",
@@ -937,142 +1101,8 @@
             }
           ],
           "summary": "Joseph L Piernock, Corporate Development Services Inc: Profile and Biography Bloomberg.com…",
-          "status": "NEW"
-        },
-        {
-          "id": "a44a1c7cfeedf91e",
-          "title": "Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXItcEpFbExnVHVweFZPVFA1bGIwSWEyQjZLUnhuWUJ1eHNfMTFmTEd1d1JTS0RMNXZoUTl5UjJranphbWxMRWRkNWRpMFBLd3Zsa1BKS0VrdndxUFM3akxLTW1wMW9NOUVzSENsSFVaOHRJVDRQLXl2UEx5bndBSHFrSzhfWjRkVDYxaFh6X092enFVMHFCNlJ2cjBDRFAzR29CUQ?oc=5",
-          "source": "rancakmedia.com",
-          "section": "global",
-          "subsection": "us",
-          "geo": "us",
-          "feedWeight": 5,
-          "published_at": "2026-12-26T21:04:31.000Z",
-          "snippet": "Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus rancakmedia.com",
-          "score": 18.3,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "f90a980b3eac45b0",
-          "cluster_id": "9697238bfb55",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "rancakmedia.com",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXItcEpFbExnVHVweFZPVFA1bGIwSWEyQjZLUnhuWUJ1eHNfMTFmTEd1d1JTS0RMNXZoUTl5UjJranphbWxMRWRkNWRpMFBLd3Zsa1BKS0VrdndxUFM3akxLTW1wMW9NOUVzSENsSFVaOHRJVDRQLXl2UEx5bndBSHFrSzhfWjRkVDYxaFh6X092enFVMHFCNlJ2cjBDRFAzR29CUQ?oc=5"
-            }
-          ],
-          "summary": "Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus rancakmedia.com…",
-          "status": "NEW"
-        },
-        {
-          "id": "78b8c6b605691e1c",
-          "title": "‘Avengers: Doomsday’ Leads One Of Best Christmas Days At Box Office Ever",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1hMdXBTZjlwRmhlRW5GZ1N4Z3Q0cUoyTWlSZ19leENXSXpNU0hVanp2TWZnMGhpSHJ4TXFLeXlielNkLUY0bXEtOXNKNEowQVZxRUpLc0VaSUJsMXJCTTQ1SVJWYWlZZUozTzFIUk9xNHh5bDFqQWo1V2YyQ0UtRnNVMzZndUtmUmtwX2RwWWl0RWhtcG00VFRUbXJEUk11c2FBN1JNWU5oUHVkZXJnTE82WDlqaTdZN0UxcWRWVnRLUTQ?oc=5",
-          "source": "Forbes Middle East",
-          "section": "global",
-          "subsection": "middleeast",
-          "geo": "middleeast",
-          "feedWeight": 5,
-          "published_at": "2026-12-27T13:30:00.000Z",
-          "snippet": "‘Avengers: Doomsday’ Leads One Of Best Christmas Days At Box Office Ever Forbes Middle East",
-          "score": 18.1,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "eee7701561601e99",
-          "cluster_id": "3e5261ecc945",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Forbes Middle East",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1hMdXBTZjlwRmhlRW5GZ1N4Z3Q0cUoyTWlSZ19leENXSXpNU0hVanp2TWZnMGhpSHJ4TXFLeXlielNkLUY0bXEtOXNKNEowQVZxRUpLc0VaSUJsMXJCTTQ1SVJWYWlZZUozTzFIUk9xNHh5bDFqQWo1V2YyQ0UtRnNVMzZndUtmUmtwX2RwWWl0RWhtcG00VFRUbXJEUk11c2FBN1JNWU5oUHVkZXJnTE82WDlqaTdZN0UxcWRWVnRLUTQ?oc=5"
-            }
-          ],
-          "summary": "‘Avengers: Doomsday’ Leads One Of Best Christmas Days At Box Office Ever Forbes Middle East…",
-          "status": "NEW"
-        },
-        {
-          "id": "5265e0002e36f871",
-          "title": "Economists Surveyed by the FT Fear a New Debt Crisis in the Eurozone",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XdFRGUVNkV1F5amZybUo2emxZdzl1UGs2ZzdtcktMSjN6cnF6eDhUNWNwQzBSQjhoVkZVanBaM3JTbUtxd0UxNF9hbXpjblZSQTBVa2duTjk3cUo5dGtMZ283ajlHU3VOTmhQN1VYOWU1UQ?oc=5",
-          "source": "SFG Media",
-          "section": "global",
-          "subsection": "europe",
-          "geo": "europe",
-          "feedWeight": 5,
-          "published_at": "2026-12-27T13:18:19.000Z",
-          "snippet": "Economists Surveyed by the FT Fear a New Debt Crisis in the Eurozone SFG Media",
-          "score": 18,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "2a415e2d5d49bb5e",
-          "cluster_id": "c5650e04fcc4",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "SFG Media",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XdFRGUVNkV1F5amZybUo2emxZdzl1UGs2ZzdtcktMSjN6cnF6eDhUNWNwQzBSQjhoVkZVanBaM3JTbUtxd0UxNF9hbXpjblZSQTBVa2duTjk3cUo5dGtMZ283ajlHU3VOTmhQN1VYOWU1UQ?oc=5"
-            }
-          ],
-          "summary": "Economists Surveyed by the FT Fear a New Debt Crisis in the Eurozone SFG Media…",
-          "status": "NEW"
-        },
-        {
-          "id": "21ff73ee5d7322de",
-          "title": "Middle East conflict: latest news. Israel: Central Bank Governor Yaron resigns",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUU1LWHJ6X2xMMXI1RnJwc29HNW5wQzBNclZVQVlwNFljTzJtRDJNSFlURk9wemcyaWN2aXI1OVRrNDQyVVNkeWsyRFBKaGpkVmtzZXR3bXhlN3ZxSzVVVDRqS1hqNFNRUTlFNlhYY0Zzal9oVlRyQ3BIeU9DY1QwZmpxWDVaQ2NXU1k0Qi1DQl94a2lmX0tDS1JxbnZ6YklxTHFvSXJzUU45OUVyRURMYnFxcWhLbVFlSEl0TGN4TWVDOE1JTHFlaWQ4WlV6OXM?oc=5",
-          "source": "Il Sole 24 ORE",
-          "section": "global",
-          "subsection": "middleeast",
-          "geo": "middleeast",
-          "feedWeight": 5,
-          "published_at": "2026-12-27T17:12:48.000Z",
-          "snippet": "Middle East conflict: latest news. Israel: Central Bank Governor Yaron resigns Il Sole 24 ORE",
-          "score": 18,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "9a47545a1cdad11b",
-          "cluster_id": "04aa6db3522a",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Il Sole 24 ORE",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUU1LWHJ6X2xMMXI1RnJwc29HNW5wQzBNclZVQVlwNFljTzJtRDJNSFlURk9wemcyaWN2aXI1OVRrNDQyVVNkeWsyRFBKaGpkVmtzZXR3bXhlN3ZxSzVVVDRqS1hqNFNRUTlFNlhYY0Zzal9oVlRyQ3BIeU9DY1QwZmpxWDVaQ2NXU1k0Qi1DQl94a2lmX0tDS1JxbnZ6YklxTHFvSXJzUU45OUVyRURMYnFxcWhLbVFlSEl0TGN4TWVDOE1JTHFlaWQ4WlV6OXM?oc=5"
-            }
-          ],
-          "summary": "Middle East conflict: latest news. Israel: Central Bank Governor Yaron resigns Il Sole 24 ORE…",
-          "status": "NEW"
-        },
-        {
-          "id": "a447a5b3785a253a",
-          "title": "Credit Card Debt Hits Record as State Balances Diverge",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWHEwVFBPb1VZS3lqTXFXb2k4S3NUUm04d2NKYzk3YklyRUJkZl9KeENmcVNqeElXQ19zNlVNQjBoNEZCbmJ5UlJVWDA3Z2pMVVF1WGI4dzFLUWJoNnRMTjdoZE0wYXV6Z28tUmo3OHFwU0JCVlJXMFhtWVN1RFZqWUc2d2hkeHhnRG1XaGpPNA?oc=5",
-          "source": "BeritaJejaring.co.id",
-          "section": "global",
-          "subsection": "us",
-          "geo": "us",
-          "feedWeight": 5,
-          "published_at": "2026-12-27T11:37:23.000Z",
-          "snippet": "Credit Card Debt Hits Record as State Balances Diverge BeritaJejaring.co.id",
-          "score": 17.3,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "0752b764fdc39d03",
-          "cluster_id": "c2d338a7903d",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "BeritaJejaring.co.id",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWHEwVFBPb1VZS3lqTXFXb2k4S3NUUm04d2NKYzk3YklyRUJkZl9KeENmcVNqeElXQ19zNlVNQjBoNEZCbmJ5UlJVWDA3Z2pMVVF1WGI4dzFLUWJoNnRMTjdoZE0wYXV6Z28tUmo3OHFwU0JCVlJXMFhtWVN1RFZqWUc2d2hkeHhnRG1XaGpPNA?oc=5"
-            }
-          ],
-          "summary": "Credit Card Debt Hits Record as State Balances Diverge BeritaJejaring.co.id…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
         }
       ]
     },
@@ -1080,49 +1110,16 @@
       "title": "Real Estate Intelligence",
       "stories": [
         {
-          "id": "767f29f4504a6277",
-          "title": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlNVUWo5cVE0cHVKcG5Kakduc0JVN1prTnFScGxGYkFDUmRIWUxSM3hfbjdlSlZYUjN3X1huUnZBaGZLUlNuWFZFOGZEWnhTbFBMWmZmSWRIS29TOUdUYU9PM3JXWTc1dkJQMU9YbHVodGlYbnlhRlcxanhyT3RsSFZRakVVX3RVTTI4Rl9pTWI1SmhmZGp1Qw?oc=5",
-          "source": "Goal.com",
+          "id": "b4af6e2ae6373ecf",
+          "title": "Antiquities Authority condemns Saudi airstrikes on historic Moaymira Fortress in Taiz",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oZlVJX091dmdibWNvQTNCYklkd2xxUEdaczE5bGhRejRlRjRWcFBhWGw3UzhqdVFDb2xfenVsd0plTzRtei1JRUhKbmxTczA?oc=5",
+          "source": "وكالة سبأ",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-27T14:42:03.000Z",
-          "snippet": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool Goal.com",
-          "score": 30,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "positive",
-          "content_hash": "1ed2ed80507dec0f",
-          "cluster_id": "7e15ba3d3c92",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Goal.com",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlNVUWo5cVE0cHVKcG5Kakduc0JVN1prTnFScGxGYkFDUmRIWUxSM3hfbjdlSlZYUjN3X1huUnZBaGZLUlNuWFZFOGZEWnhTbFBMWmZmSWRIS29TOUdUYU9PM3JXWTc1dkJQMU9YbHVodGlYbnlhRlcxanhyT3RsSFZRakVVX3RVTTI4Rl9pTWI1SmhmZGp1Qw?oc=5"
-            }
-          ],
-          "summary": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool Goal.com…",
-          "status": "NEW"
-        },
-        {
-          "id": "e7e9dc3e5123e255",
-          "title": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmxoZXM2eU5uOEV6dUJ3cHlubjhteHFsMWtKbFpOaVpWU0ZkblBNMWpKTVMxbDRqc3g3WGJiM28yWVAxSkpNUEhwclBERUF6MDNQYWx0LXFBNlhUbjFfeU5iUVF4NkFwSURqWENiTWN3aGRJc0QtVl9lN1Jqb2tFMFJ0X1RTV09VLXk0Tm9fUFNGc0pBRXJTUXMyWEJndw?oc=5",
-          "source": "games.gg",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-27T15:58:08.000Z",
-          "snippet": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons games.gg",
+          "published_at": "2026-12-27T20:42:43.000Z",
+          "snippet": "Antiquities Authority condemns Saudi airstrikes on historic Moaymira Fortress in Taiz وكالة سبأ",
           "score": 30,
           "flags": [
             {
@@ -1132,17 +1129,17 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "d60780c327f90f3e",
-          "cluster_id": "342997d6fcab",
+          "content_hash": "247c8956a719849d",
+          "cluster_id": "b0a11371a5e7",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "games.gg",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmxoZXM2eU5uOEV6dUJ3cHlubjhteHFsMWtKbFpOaVpWU0ZkblBNMWpKTVMxbDRqc3g3WGJiM28yWVAxSkpNUEhwclBERUF6MDNQYWx0LXFBNlhUbjFfeU5iUVF4NkFwSURqWENiTWN3aGRJc0QtVl9lN1Jqb2tFMFJ0X1RTV09VLXk0Tm9fUFNGc0pBRXJTUXMyWEJndw?oc=5"
+              "source": "وكالة سبأ",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oZlVJX091dmdibWNvQTNCYklkd2xxUEdaczE5bGhRejRlRjRWcFBhWGw3UzhqdVFDb2xfenVsd0plTzRtei1JRUhKbmxTczA?oc=5"
             }
           ],
-          "summary": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons games.gg…",
+          "summary": "Antiquities Authority condemns Saudi airstrikes on historic Moaymira Fortress in Taiz وكالة سبأ…",
           "status": "NEW"
         },
         {
@@ -1156,7 +1153,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T19:51:29.000Z",
           "snippet": "Fortress Value Acquisition Corp. V Market Cap – NASDAQ:FVAV TradingView",
-          "score": 29,
+          "score": 28.4,
           "flags": [
             {
               "id": "reit",
@@ -1180,6 +1177,73 @@
           "first_seen": "2026-12-27T11:40:38.739Z"
         },
         {
+          "id": "e7e9dc3e5123e255",
+          "title": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmxoZXM2eU5uOEV6dUJ3cHlubjhteHFsMWtKbFpOaVpWU0ZkblBNMWpKTVMxbDRqc3g3WGJiM28yWVAxSkpNUEhwclBERUF6MDNQYWx0LXFBNlhUbjFfeU5iUVF4NkFwSURqWENiTWN3aGRJc0QtVl9lN1Jqb2tFMFJ0X1RTV09VLXk0Tm9fUFNGc0pBRXJTUXMyWEJndw?oc=5",
+          "source": "games.gg",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T15:58:08.000Z",
+          "snippet": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons games.gg",
+          "score": 27.5,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "d60780c327f90f3e",
+          "cluster_id": "342997d6fcab",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "games.gg",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmxoZXM2eU5uOEV6dUJ3cHlubjhteHFsMWtKbFpOaVpWU0ZkblBNMWpKTVMxbDRqc3g3WGJiM28yWVAxSkpNUEhwclBERUF6MDNQYWx0LXFBNlhUbjFfeU5iUVF4NkFwSURqWENiTWN3aGRJc0QtVl9lN1Jqb2tFMFJ0X1RTV09VLXk0Tm9fUFNGc0pBRXJTUXMyWEJndw?oc=5"
+            }
+          ],
+          "summary": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons games.gg…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
+        },
+        {
+          "id": "a17ef38d39178e26",
+          "title": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2paTHhvdGktdHJjV1FaT0gxRXVWOWp3SS13N2t6ZVBMcE5mb2JLak4xQ1dHelg4MDVteUtyc2ozbWVtb28zSTBuTW13N2RXUHZGckRIakM3b3dmNXFpbzNTdXBCcjFSTlBIZ0pJZ0xkOS1NTXhYNThOcVc3RFpPZGJ0UDdxdXNoSGVNVkhISS1LTElu?oc=5",
+          "source": "Goal.com",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T14:42:03.000Z",
+          "snippet": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool Goal.com",
+          "score": 27,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "positive",
+          "content_hash": "1ed2ed80507dec0f",
+          "cluster_id": "7e15ba3d3c92",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Goal.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2paTHhvdGktdHJjV1FaT0gxRXVWOWp3SS13N2t6ZVBMcE5mb2JLak4xQ1dHelg4MDVteUtyc2ozbWVtb28zSTBuTW13N2RXUHZGckRIakM3b3dmNXFpbzNTdXBCcjFSTlBIZ0pJZ0xkOS1NTXhYNThOcVc3RFpPZGJ0UDdxdXNoSGVNVkhISS1LTElu?oc=5"
+            }
+          ],
+          "summary": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool Goal.com…",
+          "status": "NEW"
+        },
+        {
           "id": "a715831b2d2b0b67",
           "title": "Judiciary As Last Fortress Of Democracy: Who Guards The Guardians? (2)",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT1lNbWIwNmNYWGRNNGRvMDVzNldiVDFqTmliNjlYdThITTZzUkdJQnVRX2ZKdzVSczNNalJiRTYwUHA3S191R2Y1ZE9lYWk1ZlllVG11QjJKaGdDRFJjLTZneTN6cmpfS21TdzZCWV9tUzBuR0p4VjdHeWN0Y2ttTzhrUHZSQ0ViZllPY1V3REpVTDA1eDhaTDdB?oc=5",
@@ -1190,7 +1254,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-27T13:05:15.000Z",
           "snippet": "Judiciary As Last Fortress Of Democracy: Who Guards The Guardians? (2) New Telegraph",
-          "score": 27.9,
+          "score": 26.4,
           "flags": [
             {
               "id": "reit",
@@ -1210,7 +1274,8 @@
             }
           ],
           "summary": "Judiciary As Last Fortress Of Democracy: Who Guards The Guardians?…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
         },
         {
           "id": "5f868d43d6e13f99",
@@ -1223,7 +1288,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-27T12:53:00.000Z",
           "snippet": "Hasina's Return Countdown: India-Bangladesh Border Turns Fortress, BNP-Awami Spar, Lockdown In Dhaka The Times of India",
-          "score": 27.8,
+          "score": 26.3,
           "flags": [
             {
               "id": "reit",
@@ -1243,7 +1308,8 @@
             }
           ],
           "summary": "Hasina's Return Countdown: India-Bangladesh Border Turns Fortress, BNP-Awami Spar, Lockdown In Dhaka The Times of India…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
         },
         {
           "id": "97dbbf1a32d6eb91",
@@ -1256,7 +1322,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-27T11:08:00.000Z",
           "snippet": "Berkshire at $580: Abel's First Year Built a Fortress, Not a Bargain BigGo Finance",
-          "score": 27.1,
+          "score": 25.7,
           "flags": [
             {
               "id": "reit",
@@ -1276,20 +1342,21 @@
             }
           ],
           "summary": "Berkshire at $580: Abel's First Year Built a Fortress, Not a Bargain BigGo Finance…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
         },
         {
-          "id": "9f13655f74cd3304",
-          "title": "Black Fortress vs Batumi Prediction, Superleague Dec 27",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWZ1dE02M0hDQ2FScWFNYm1aVjVIZWRvSm9XNkVUNDVYdVhvS1FUMklaSUc5V0dOSmNROWlONDZsY0dMQ3V2cU15VW1pZFp4d0xxMmdPVEQ5S252bEdsdlEzXzRnaTlGeXF2akRPWUxSWld2ZlZWOU5WamI5YVFJX1JSS09JWDBmTUF5LQ?oc=5",
-          "source": "Footboom",
+          "id": "ca7de028143f07fc",
+          "title": "Fortress Developments showcases projects from 5 locations at REHAB Fair",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnduNjNfUV9ObXZKRDN2aUstRGE3RjBfRlJ2SmZXQlppYlU4SFdRNTA1MUNWckV3VTNnLWo0bnFKSmJhbXF5ZHdFb01VU2dEb3NGSUJ2dDFIaFk5c3UzU2o0UVVFaV92WkI3VF9BbVlwakdIbnNsQkhOUFFUR3VUWjBSTmhRNnBLVTBUM2NDdmJlSVlTSEp0MmRpR184enJOZkZCZ3BldXVfRGJJelpKLXlrczA?oc=5",
+          "source": "The Business Standard",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-27T10:32:16.000Z",
-          "snippet": "Black Fortress vs Batumi Prediction, Superleague Dec 27 Footboom",
-          "score": 26.9,
+          "published_at": "2026-12-26T10:44:22.000Z",
+          "snippet": "Fortress Developments showcases projects from 5 locations at REHAB Fair The Business Standard",
+          "score": 25.5,
           "flags": [
             {
               "id": "reit",
@@ -1298,19 +1365,19 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "6531296227d51538",
-          "cluster_id": "2a15687ae501",
+          "content_hash": "d34dc055cf989cfd",
+          "cluster_id": "b21a2564c135",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Footboom",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWZ1dE02M0hDQ2FScWFNYm1aVjVIZWRvSm9XNkVUNDVYdVhvS1FUMklaSUc5V0dOSmNROWlONDZsY0dMQ3V2cU15VW1pZFp4d0xxMmdPVEQ5S252bEdsdlEzXzRnaTlGeXF2akRPWUxSWld2ZlZWOU5WamI5YVFJX1JSS09JWDBmTUF5LQ?oc=5"
+              "source": "The Business Standard",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnduNjNfUV9ObXZKRDN2aUstRGE3RjBfRlJ2SmZXQlppYlU4SFdRNTA1MUNWckV3VTNnLWo0bnFKSmJhbXF5ZHdFb01VU2dEb3NGSUJ2dDFIaFk5c3UzU2o0UVVFaV92WkI3VF9BbVlwakdIbnNsQkhOUFFUR3VUWjBSTmhRNnBLVTBUM2NDdmJlSVlTSEp0MmRpR184enJOZkZCZ3BldXVfRGJJelpKLXlrczA?oc=5"
             }
           ],
-          "summary": "Black Fortress vs Batumi Prediction, Superleague Dec 27 Footboom…",
+          "summary": "Fortress Developments showcases projects from 5 locations at REHAB Fair The Business Standard…",
           "status": "ONGOING",
-          "first_seen": "2026-12-27T11:40:38.739Z"
+          "first_seen": "2026-12-26T11:32:47.097Z"
         },
         {
           "id": "4c4e99ebcb12601f",
@@ -1323,7 +1390,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-27T06:46:02.000Z",
           "snippet": "Year Ender 2026 | Beyond Urban Planning: A New Policy Call To Redefine Shimla's Future Outlook India",
-          "score": 26.6,
+          "score": 25.5,
           "flags": [
             {
               "id": "reit",
@@ -1347,6 +1414,40 @@
           "first_seen": "2026-12-27T11:40:38.739Z"
         },
         {
+          "id": "9f13655f74cd3304",
+          "title": "Black Fortress vs Batumi Prediction, Superleague Dec 27",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWZ1dE02M0hDQ2FScWFNYm1aVjVIZWRvSm9XNkVUNDVYdVhvS1FUMklaSUc5V0dOSmNROWlONDZsY0dMQ3V2cU15VW1pZFp4d0xxMmdPVEQ5S252bEdsdlEzXzRnaTlGeXF2akRPWUxSWld2ZlZWOU5WamI5YVFJX1JSS09JWDBmTUF5LQ?oc=5",
+          "source": "Footboom",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T10:32:16.000Z",
+          "snippet": "Black Fortress vs Batumi Prediction, Superleague Dec 27 Footboom",
+          "score": 25.5,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "6531296227d51538",
+          "cluster_id": "2a15687ae501",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Footboom",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSWZ1dE02M0hDQ2FScWFNYm1aVjVIZWRvSm9XNkVUNDVYdVhvS1FUMklaSUc5V0dOSmNROWlONDZsY0dMQ3V2cU15VW1pZFp4d0xxMmdPVEQ5S252bEdsdlEzXzRnaTlGeXF2akRPWUxSWld2ZlZWOU5WamI5YVFJX1JSS09JWDBmTUF5LQ?oc=5"
+            }
+          ],
+          "summary": "Black Fortress vs Batumi Prediction, Superleague Dec 27 Footboom…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T11:40:38.739Z"
+        },
+        {
           "id": "0587d0cf240f7bfe",
           "title": "India’s consumer economy in 2027: Five shifts set to redefine the sector",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV3F4czB1UGtEX0ptYUhRMWhYZWtNazZHb2RzdENkX0ROSXdobjNWWnFUNFJRUGZVbzhBT0RoakRUQk1GTm1LQmYwaEhsaWpaV0xUam1DQ2RleXdYUDFDQW44cUoxd1FiN3FjSjVJT2w4dm1rWkdhdkRFNFp0RnNNTmN2QjhCRGdaNGtrOW5VbDMwVWlNQTY0aVgyUDY4VWhFWE1VZnBvREd3RTg5TEVBa2tMYVNMMGJGMm9SeExiUlNwcnF3LWFWc0tiQVo3clVPVWk3LVlUQi1NdUN1QldMQ3B4Y0JWclXSAewBQVVfeXFMT1g4VEFUOW1PZXQtbHNqeXdOUE1uOC1aVlZWb3M0YlowbGpUSFFrMXgxMWg2TXliQU9WQmtQZjhsQ1BRMlQ4QXNvTGxTY25xdnNjTUhlaGhMRFdKV085MTdUS0FkbFNGV2hBTDFPZzJsMmZLZkllbHVNNVFlOUlJY29MOHhvVjBqcTJ5OHBvZmlDYzU5bjNjWVdhM3N2dG83SmRoSldsNkRZUFRJaXZGenFZdjJIMVBqQk9raDkwYTBxd1ZkZGx5ZXpGUzc3VWd6b25HRnhoU0ZNUGZjeXZPRXR0RjU2LXhHbl96STE?oc=5",
@@ -1357,7 +1458,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-27T06:03:16.000Z",
           "snippet": "India’s consumer economy in 2027: Five shifts set to redefine the sector The Economic Times",
-          "score": 26.4,
+          "score": 25.3,
           "flags": [
             {
               "id": "reit",
@@ -1391,7 +1492,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-27T05:28:00.000Z",
           "snippet": "Command Process Serving Launches to Redefine Legal Document Service Across New South Wales EIN Presswire",
-          "score": 26.2,
+          "score": 25.2,
           "flags": [
             {
               "id": "reit",
@@ -1415,151 +1516,16 @@
           "first_seen": "2026-12-27T11:40:38.739Z"
         },
         {
-          "id": "95f74814eefa2e21",
-          "title": "JSW Combat wants to redefine SUVs in India. It has the looks and the technology",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnc1ZkNsSjVjQU9tNS1rM29KdDh6alo2aDlhWFdRM3ZDR3oyTVVUOXdvaHl6VjF1QzBsdWJUbWM2Y1V3eHFUZWduT0F1MjB0dXRLSHM3anE1N2FlYS1Wb24wQTFodnZielVNZkV6Q1NhcGpUTWYweERCYzRmdFdQcUlQRzJNeS1kS0tQdUotWm1wd2dV0gGaAUFVX3lxTFBaZ0dTdEhJMlR4Y0o1RmJwUGR5cHhLT2lhOWNjeTNLY281eGJReEhqclBCb2tGT3NSVng3bDJYWnZQdkdmYmotLU95cU90UjdRd3RpR3ZIQi01czEyMG9ZOVNvRTZTWjRacG9MWmVxX05RVXpUdEZsUE5HRHNGN1otc3dXdGV6U2wzUUdKMENZakkyYmlrVXFZcFE?oc=5",
-          "source": "ThePrint",
+          "id": "f57b2aa9bf0433d6",
+          "title": "Half Year 2026 Growthpoint Properties Australia Ltd Earnings Call Transcript",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90cXRzUVhnT1FXYWdrY1FIWU5adENzcnNFYTRPY3laZTQ0Q18xLVF1bzJfLXRFamhkR3hkMTk4cHJKWXo4T2xqdlZwbVFqdVNOWXBRMlB6R25mbmhqS2pCS2xfaFQwUEwtdEIw?oc=5",
+          "source": "GuruFocus",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-27T04:54:22.000Z",
-          "snippet": "JSW Combat wants to redefine SUVs in India. It has the looks and the technology ThePrint",
-          "score": 26,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "eecad9b6518a9e32",
-          "cluster_id": "4478a78307f3",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "ThePrint",
-              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnc1ZkNsSjVjQU9tNS1rM29KdDh6alo2aDlhWFdRM3ZDR3oyTVVUOXdvaHl6VjF1QzBsdWJUbWM2Y1V3eHFUZWduT0F1MjB0dXRLSHM3anE1N2FlYS1Wb24wQTFodnZielVNZkV6Q1NhcGpUTWYweERCYzRmdFdQcUlQRzJNeS1kS0tQdUotWm1wd2dV0gGaAUFVX3lxTFBaZ0dTdEhJMlR4Y0o1RmJwUGR5cHhLT2lhOWNjeTNLY281eGJReEhqclBCb2tGT3NSVng3bDJYWnZQdkdmYmotLU95cU90UjdRd3RpR3ZIQi01czEyMG9ZOVNvRTZTWjRacG9MWmVxX05RVXpUdEZsUE5HRHNGN1otc3dXdGV6U2wzUUdKMENZakkyYmlrVXFZcFE?oc=5"
-            }
-          ],
-          "summary": "JSW Combat wants to redefine SUVs in India.",
-          "status": "NEW"
-        },
-        {
-          "id": "ca7de028143f07fc",
-          "title": "Fortress Developments showcases projects from 5 locations at REHAB Fair",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnduNjNfUV9ObXZKRDN2aUstRGE3RjBfRlJ2SmZXQlppYlU4SFdRNTA1MUNWckV3VTNnLWo0bnFKSmJhbXF5ZHdFb01VU2dEb3NGSUJ2dDFIaFk5c3UzU2o0UVVFaV92WkI3VF9BbVlwakdIbnNsQkhOUFFUR3VUWjBSTmhRNnBLVTBUM2NDdmJlSVlTSEp0MmRpR184enJOZkZCZ3BldXVfRGJJelpKLXlrczA?oc=5",
-          "source": "The Business Standard",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-26T10:44:22.000Z",
-          "snippet": "Fortress Developments showcases projects from 5 locations at REHAB Fair The Business Standard",
-          "score": 25.8,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "d34dc055cf989cfd",
-          "cluster_id": "b21a2564c135",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "The Business Standard",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnduNjNfUV9ObXZKRDN2aUstRGE3RjBfRlJ2SmZXQlppYlU4SFdRNTA1MUNWckV3VTNnLWo0bnFKSmJhbXF5ZHdFb01VU2dEb3NGSUJ2dDFIaFk5c3UzU2o0UVVFaV92WkI3VF9BbVlwakdIbnNsQkhOUFFUR3VUWjBSTmhRNnBLVTBUM2NDdmJlSVlTSEp0MmRpR184enJOZkZCZ3BldXVfRGJJelpKLXlrczA?oc=5"
-            }
-          ],
-          "summary": "Fortress Developments showcases projects from 5 locations at REHAB Fair The Business Standard…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-26T11:32:47.097Z"
-        },
-        {
-          "id": "fac06ea251821678",
-          "title": "New trade agreements with the US, Canada and EU redefine India’s economic future | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRm1EMjJZaTVEQWhOcjY2cVJiTUtLR1FjUVk4VmZuT1VDYkVybEVCVklYOGFERDBwZ2tSVzdTUWhpbllJQlVBaGwyZUFRR2IyVVFRSDd0T1pCenV2enIwWjc0ang3ckZHMGhWZjVYa21LRlFGcjFqbmtWa2hjWDNVRmpPVkhoSlVwRjlvc0dRb01NNk9BalE1Smozd2hTdU5FOHJCX1ZJNGhFM2t3ZF85YVhlZlE4eWNFT0F2YW1lS0VCZkhhQ3NsYm5ZLVBmLUxEOUoyV3FfdE9EOVdIMjlsM1dHX0dGTWZ5RVdYMmFjaDh6M0tnc28w0gH8AUFVX3lxTE15dHVJMVlrM1d5ZmNDMU5RSVBTTnRveUFTLUtVZVI0QzNYbEJLSjVPbXozX2t1TGxSVnhkajVRQlh6anhhSFRnZXc1N1VmUFR6RmhLUUEzOWhmd0V5dVZyWko2WWZmQzFvRVltMEdUWHVlc3dYbUdsQWx6T2twT3JYTldKWUgzcVV0VHRHTGYtd1VGdkp6dWtEenJDZ0cxS2hublB2ekpfWDVXeGp3TVR3MnU5aGI1RUFXUEhNNFMwWUdQUlozVTlsVVFTamFpSGN4a0pKYm5DakdQb2ZTTnBzYy1odVl4QTBmUEdseGQzUXdwTHNrMHdjMWFhMg?oc=5",
-          "source": "Hindustan Times",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-27T03:22:04.000Z",
-          "snippet": "New trade agreements with the US, Canada and EU redefine India’s economic future | Hindustan Times Hindustan Times",
-          "score": 25.6,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "ed0129e1f5b8b95f",
-          "cluster_id": "3a8317d93b5d",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Hindustan Times",
-              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRm1EMjJZaTVEQWhOcjY2cVJiTUtLR1FjUVk4VmZuT1VDYkVybEVCVklYOGFERDBwZ2tSVzdTUWhpbllJQlVBaGwyZUFRR2IyVVFRSDd0T1pCenV2enIwWjc0ang3ckZHMGhWZjVYa21LRlFGcjFqbmtWa2hjWDNVRmpPVkhoSlVwRjlvc0dRb01NNk9BalE1Smozd2hTdU5FOHJCX1ZJNGhFM2t3ZF85YVhlZlE4eWNFT0F2YW1lS0VCZkhhQ3NsYm5ZLVBmLUxEOUoyV3FfdE9EOVdIMjlsM1dHX0dGTWZ5RVdYMmFjaDh6M0tnc28w0gH8AUFVX3lxTE15dHVJMVlrM1d5ZmNDMU5RSVBTTnRveUFTLUtVZVI0QzNYbEJLSjVPbXozX2t1TGxSVnhkajVRQlh6anhhSFRnZXc1N1VmUFR6RmhLUUEzOWhmd0V5dVZyWko2WWZmQzFvRVltMEdUWHVlc3dYbUdsQWx6T2twT3JYTldKWUgzcVV0VHRHTGYtd1VGdkp6dWtEenJDZ0cxS2hublB2ekpfWDVXeGp3TVR3MnU5aGI1RUFXUEhNNFMwWUdQUlozVTlsVVFTamFpSGN4a0pKYm5DakdQb2ZTTnBzYy1odVl4QTBmUEdseGQzUXdwTHNrMHdjMWFhMg?oc=5"
-            }
-          ],
-          "summary": "New trade agreements with the US, Canada and EU redefine India’s economic future | Hindustan Times Hindustan Times…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-27T11:40:38.739Z"
-        },
-        {
-          "id": "1697a75a75fc8c1e",
-          "title": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iT1FuTkFac3paaUJ5bGVsLUtmdVlWMXJNcG85RTliMzl1Q2FOSzM3UGlMd0tuQ1licl9ITGNQMEVmajc2QTNPS3lodnJ4ekNjQ2FMVEhDLUFZdlluQVBPX0l1aGt2c0FG?oc=5",
-          "source": "Motor1.com",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-27T02:28:15.000Z",
-          "snippet": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars Motor1.com",
-          "score": 25.4,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "negative",
-          "content_hash": "29190cb7cb9c9d2a",
-          "cluster_id": "7a5b8ef3676a",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Motor1.com",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iT1FuTkFac3paaUJ5bGVsLUtmdVlWMXJNcG85RTliMzl1Q2FOSzM3UGlMd0tuQ1licl9ITGNQMEVmajc2QTNPS3lodnJ4ekNjQ2FMVEhDLUFZdlluQVBPX0l1aGt2c0FG?oc=5"
-            }
-          ],
-          "summary": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars Motor1.com…",
-          "status": "ONGOING",
-          "first_seen": "2026-06-03T07:50:52.500Z"
-        },
-        {
-          "id": "d4b45f5665488737",
-          "title": "WSJ Admits: Trump’s Migration Policies Cut Rents for Younger Americans",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFRxMWdNVENLeDJtUTUzUVBTalBVcHVUZE1FNHlsdTVtN0RnT24xR1p6Sno4SHRVREhwdW9VbkVGZmF4RzN2RHUtay1mLVZXYlFsS25oWEJUODVBQm9iSURpbGd1MTBnay1fa1hJZDZPN21zUjVicm51OXNKS1hwLUY0NU0weF91T3FjMkdNdHdHZTRJelRxZkNCYm56cXVWSEk1SnlLd18ybjdzdVBV?oc=5",
-          "source": "Breitbart",
-          "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
-          "feedWeight": 8,
-          "published_at": "2026-12-27T05:13:02.000Z",
-          "snippet": "WSJ Admits: Trump’s Migration Policies Cut Rents for Younger Americans Breitbart",
+          "published_at": "2026-12-27T04:58:33.000Z",
+          "snippet": "Half Year 2026 Growthpoint Properties Australia Ltd Earnings Call Transcript GuruFocus",
           "score": 25.1,
           "flags": [
             {
@@ -1568,18 +1534,18 @@
               "tone": "neutral"
             }
           ],
-          "tone": "negative",
-          "content_hash": "bd354b06f640461d",
-          "cluster_id": "4adb6bd4147f",
+          "tone": "positive",
+          "content_hash": "7724d85640f3952b",
+          "cluster_id": "00dd1fb30a8d",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Breitbart",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFRxMWdNVENLeDJtUTUzUVBTalBVcHVUZE1FNHlsdTVtN0RnT24xR1p6Sno4SHRVREhwdW9VbkVGZmF4RzN2RHUtay1mLVZXYlFsS25oWEJUODVBQm9iSURpbGd1MTBnay1fa1hJZDZPN21zUjVicm51OXNKS1hwLUY0NU0weF91T3FjMkdNdHdHZTRJelRxZkNCYm56cXVWSEk1SnlLd18ybjdzdVBV?oc=5"
+              "source": "GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90cXRzUVhnT1FXYWdrY1FIWU5adENzcnNFYTRPY3laZTQ0Q18xLVF1bzJfLXRFamhkR3hkMTk4cHJKWXo4T2xqdlZwbVFqdVNOWXBRMlB6R25mbmhqS2pCS2xfaFQwUEwtdEIw?oc=5"
             }
           ],
-          "summary": "WSJ Admits: Trump’s Migration Policies Cut Rents for Younger Americans Breitbart…",
+          "summary": "Half Year 2026 Growthpoint Properties Australia Ltd Earnings Call Transcript GuruFocus…",
           "status": "NEW"
         },
         {
@@ -1651,6 +1617,142 @@
           "first_seen": "2026-12-25T12:01:11.427Z"
         },
         {
+          "id": "95f74814eefa2e21",
+          "title": "JSW Combat wants to redefine SUVs in India. It has the looks and the technology",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnc1ZkNsSjVjQU9tNS1rM29KdDh6alo2aDlhWFdRM3ZDR3oyTVVUOXdvaHl6VjF1QzBsdWJUbWM2Y1V3eHFUZWduT0F1MjB0dXRLSHM3anE1N2FlYS1Wb24wQTFodnZielVNZkV6Q1NhcGpUTWYweERCYzRmdFdQcUlQRzJNeS1kS0tQdUotWm1wd2dV0gGaAUFVX3lxTFBaZ0dTdEhJMlR4Y0o1RmJwUGR5cHhLT2lhOWNjeTNLY281eGJReEhqclBCb2tGT3NSVng3bDJYWnZQdkdmYmotLU95cU90UjdRd3RpR3ZIQi01czEyMG9ZOVNvRTZTWjRacG9MWmVxX05RVXpUdEZsUE5HRHNGN1otc3dXdGV6U2wzUUdKMENZakkyYmlrVXFZcFE?oc=5",
+          "source": "ThePrint",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T04:54:22.000Z",
+          "snippet": "JSW Combat wants to redefine SUVs in India. It has the looks and the technology ThePrint",
+          "score": 25,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "eecad9b6518a9e32",
+          "cluster_id": "4478a78307f3",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "ThePrint",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnc1ZkNsSjVjQU9tNS1rM29KdDh6alo2aDlhWFdRM3ZDR3oyTVVUOXdvaHl6VjF1QzBsdWJUbWM2Y1V3eHFUZWduT0F1MjB0dXRLSHM3anE1N2FlYS1Wb24wQTFodnZielVNZkV6Q1NhcGpUTWYweERCYzRmdFdQcUlQRzJNeS1kS0tQdUotWm1wd2dV0gGaAUFVX3lxTFBaZ0dTdEhJMlR4Y0o1RmJwUGR5cHhLT2lhOWNjeTNLY281eGJReEhqclBCb2tGT3NSVng3bDJYWnZQdkdmYmotLU95cU90UjdRd3RpR3ZIQi01czEyMG9ZOVNvRTZTWjRacG9MWmVxX05RVXpUdEZsUE5HRHNGN1otc3dXdGV6U2wzUUdKMENZakkyYmlrVXFZcFE?oc=5"
+            }
+          ],
+          "summary": "JSW Combat wants to redefine SUVs in India.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
+        },
+        {
+          "id": "fac06ea251821678",
+          "title": "New trade agreements with the US, Canada and EU redefine India’s economic future | Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRm1EMjJZaTVEQWhOcjY2cVJiTUtLR1FjUVk4VmZuT1VDYkVybEVCVklYOGFERDBwZ2tSVzdTUWhpbllJQlVBaGwyZUFRR2IyVVFRSDd0T1pCenV2enIwWjc0ang3ckZHMGhWZjVYa21LRlFGcjFqbmtWa2hjWDNVRmpPVkhoSlVwRjlvc0dRb01NNk9BalE1Smozd2hTdU5FOHJCX1ZJNGhFM2t3ZF85YVhlZlE4eWNFT0F2YW1lS0VCZkhhQ3NsYm5ZLVBmLUxEOUoyV3FfdE9EOVdIMjlsM1dHX0dGTWZ5RVdYMmFjaDh6M0tnc28w0gH8AUFVX3lxTE15dHVJMVlrM1d5ZmNDMU5RSVBTTnRveUFTLUtVZVI0QzNYbEJLSjVPbXozX2t1TGxSVnhkajVRQlh6anhhSFRnZXc1N1VmUFR6RmhLUUEzOWhmd0V5dVZyWko2WWZmQzFvRVltMEdUWHVlc3dYbUdsQWx6T2twT3JYTldKWUgzcVV0VHRHTGYtd1VGdkp6dWtEenJDZ0cxS2hublB2ekpfWDVXeGp3TVR3MnU5aGI1RUFXUEhNNFMwWUdQUlozVTlsVVFTamFpSGN4a0pKYm5DakdQb2ZTTnBzYy1odVl4QTBmUEdseGQzUXdwTHNrMHdjMWFhMg?oc=5",
+          "source": "Hindustan Times",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T03:22:04.000Z",
+          "snippet": "New trade agreements with the US, Canada and EU redefine India’s economic future | Hindustan Times Hindustan Times",
+          "score": 24.7,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "ed0129e1f5b8b95f",
+          "cluster_id": "3a8317d93b5d",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Hindustan Times",
+              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRm1EMjJZaTVEQWhOcjY2cVJiTUtLR1FjUVk4VmZuT1VDYkVybEVCVklYOGFERDBwZ2tSVzdTUWhpbllJQlVBaGwyZUFRR2IyVVFRSDd0T1pCenV2enIwWjc0ang3ckZHMGhWZjVYa21LRlFGcjFqbmtWa2hjWDNVRmpPVkhoSlVwRjlvc0dRb01NNk9BalE1Smozd2hTdU5FOHJCX1ZJNGhFM2t3ZF85YVhlZlE4eWNFT0F2YW1lS0VCZkhhQ3NsYm5ZLVBmLUxEOUoyV3FfdE9EOVdIMjlsM1dHX0dGTWZ5RVdYMmFjaDh6M0tnc28w0gH8AUFVX3lxTE15dHVJMVlrM1d5ZmNDMU5RSVBTTnRveUFTLUtVZVI0QzNYbEJLSjVPbXozX2t1TGxSVnhkajVRQlh6anhhSFRnZXc1N1VmUFR6RmhLUUEzOWhmd0V5dVZyWko2WWZmQzFvRVltMEdUWHVlc3dYbUdsQWx6T2twT3JYTldKWUgzcVV0VHRHTGYtd1VGdkp6dWtEenJDZ0cxS2hublB2ekpfWDVXeGp3TVR3MnU5aGI1RUFXUEhNNFMwWUdQUlozVTlsVVFTamFpSGN4a0pKYm5DakdQb2ZTTnBzYy1odVl4QTBmUEdseGQzUXdwTHNrMHdjMWFhMg?oc=5"
+            }
+          ],
+          "summary": "New trade agreements with the US, Canada and EU redefine India’s economic future | Hindustan Times Hindustan Times…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T11:40:38.739Z"
+        },
+        {
+          "id": "1697a75a75fc8c1e",
+          "title": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iT1FuTkFac3paaUJ5bGVsLUtmdVlWMXJNcG85RTliMzl1Q2FOSzM3UGlMd0tuQ1licl9ITGNQMEVmajc2QTNPS3lodnJ4ekNjQ2FMVEhDLUFZdlluQVBPX0l1aGt2c0FG?oc=5",
+          "source": "Motor1.com",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T02:28:15.000Z",
+          "snippet": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars Motor1.com",
+          "score": 24.5,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "29190cb7cb9c9d2a",
+          "cluster_id": "7a5b8ef3676a",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Motor1.com",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iT1FuTkFac3paaUJ5bGVsLUtmdVlWMXJNcG85RTliMzl1Q2FOSzM3UGlMd0tuQ1licl9ITGNQMEVmajc2QTNPS3lodnJ4ekNjQ2FMVEhDLUFZdlluQVBPX0l1aGt2c0FG?oc=5"
+            }
+          ],
+          "summary": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars Motor1.com…",
+          "status": "ONGOING",
+          "first_seen": "2026-06-03T07:50:52.500Z"
+        },
+        {
+          "id": "d4b45f5665488737",
+          "title": "WSJ Admits: Trump’s Migration Policies Cut Rents for Younger Americans",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFRxMWdNVENLeDJtUTUzUVBTalBVcHVUZE1FNHlsdTVtN0RnT24xR1p6Sno4SHRVREhwdW9VbkVGZmF4RzN2RHUtay1mLVZXYlFsS25oWEJUODVBQm9iSURpbGd1MTBnay1fa1hJZDZPN21zUjVicm51OXNKS1hwLUY0NU0weF91T3FjMkdNdHdHZTRJelRxZkNCYm56cXVWSEk1SnlLd18ybjdzdVBV?oc=5",
+          "source": "Breitbart",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T05:13:02.000Z",
+          "snippet": "WSJ Admits: Trump’s Migration Policies Cut Rents for Younger Americans Breitbart",
+          "score": 24.1,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "bd354b06f640461d",
+          "cluster_id": "4adb6bd4147f",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Breitbart",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFRxMWdNVENLeDJtUTUzUVBTalBVcHVUZE1FNHlsdTVtN0RnT24xR1p6Sno4SHRVREhwdW9VbkVGZmF4RzN2RHUtay1mLVZXYlFsS25oWEJUODVBQm9iSURpbGd1MTBnay1fa1hJZDZPN21zUjVicm51OXNKS1hwLUY0NU0weF91T3FjMkdNdHdHZTRJelRxZkNCYm56cXVWSEk1SnlLd18ybjdzdVBV?oc=5"
+            }
+          ],
+          "summary": "WSJ Admits: Trump’s Migration Policies Cut Rents for Younger Americans Breitbart…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
+        },
+        {
           "id": "c4fd8b6e672ee7e3",
           "title": "‘This Machine Kills Fascists’: Woody Guthrie and the four words that helped redefine the political power of music",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUlodEJQdURrYmZhc083ZWh5dHktMjFsM2FaZkNnSTdBc05faHQ2NFBWcTJrYWs4cnN3eTZ0WWhpX3RWSjdGTUVUbVVNY0VicTRxMFhWSFFHRXJTaTR6QmlSLWQzMUZJTTZaWFIwc1h1WGV2NUVrZUh0UGF2SG0tOW5BQjVvXzBUdS1PWmRhdnNqQ21uUFNfTzlEejB0WVN2OVZycmtPMllRamoyWUpvZTVB?oc=5",
@@ -1661,7 +1763,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T18:00:00.000Z",
           "snippet": "‘This Machine Kills Fascists’: Woody Guthrie and the four words that helped redefine the political power of music Far Out Magazine",
-          "score": 23.7,
+          "score": 23.2,
           "flags": [
             {
               "id": "reit",
@@ -1695,7 +1797,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T22:40:08.000Z",
           "snippet": "The Cult in Šibenik 2027: Two Concerts by British Rock Legends at St. Michael's Fortress KarloBag.eu",
-          "score": 23.6,
+          "score": 22.9,
           "flags": [
             {
               "id": "reit",
@@ -1729,7 +1831,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T12:04:47.000Z",
           "snippet": "Keke | Huawei nova FullView Straight Panel: Unlock Immersive Wide-Screen Experience, Redefine Smartphone Usage Across 4 Core Scenarios 36Kr",
-          "score": 23,
+          "score": 22.6,
           "flags": [
             {
               "id": "reit",
@@ -1753,17 +1855,17 @@
           "first_seen": "2026-12-26T16:44:46.399Z"
         },
         {
-          "id": "9be90429680927ed",
-          "title": "Archaeologists Uncover a 4,500-Year-Old Fortress Wall and an Unexpected House Outside It in Spain",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM2lvZUxTTTMtYWFxVVZkS1hIUlpLbmd5VFNFSi00b3hFV2lCSjh5NlBwT3pZT0hLTXZBMUN2TWczZ2ZnNWI5cjRQcjlFU0xSNlR2Q1RSY2JZelZBZ0pOa2ZsLXljSVJIOHk1MDBqbWlGS3dVZjE5OTkxdHVlSVFQVFRsUERHWXRvZFl4STlOaUxSaXdYVzR0dVphM1NYdm9aWmlGVmprZk9xQk5tcXF3MXBHR0F6Z01PWmtwZlVKRDhIajc1ZEc3R3dnaXRQNU1UcDFrd1Vn?oc=5",
+          "id": "cbb2afee3b2d9403",
+          "title": "Bănița Fortress: ancient site, map and history",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWNlVMU1FReEpkNksxOURiUWxZdl9LMWxrbURwY056UVVFNmtiWjhtVkhpRmZ2VlB0WC1GRjZQQ2tDZldqeW5CQlFiMktIbnZSS0djeF95WG1oSUlDNTZiMDNNakRHZEt2QlFReGRn?oc=5",
           "source": "Ancient Origins",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-26T17:04:24.000Z",
-          "snippet": "Archaeologists Uncover a 4,500-Year-Old Fortress Wall and an Unexpected House Outside It in Spain Ancient Origins",
-          "score": 22.6,
+          "published_at": "2026-12-26T20:02:34.000Z",
+          "snippet": "Bănița Fortress: ancient site, map and history Ancient Origins",
+          "score": 22.5,
           "flags": [
             {
               "id": "reit",
@@ -1772,17 +1874,56 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "acc0829cec8c6590",
-          "cluster_id": "9696623eef3d",
+          "content_hash": "020787304191e4ba",
+          "cluster_id": "da42574f8b4d",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
               "source": "Ancient Origins",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM2lvZUxTTTMtYWFxVVZkS1hIUlpLbmd5VFNFSi00b3hFV2lCSjh5NlBwT3pZT0hLTXZBMUN2TWczZ2ZnNWI5cjRQcjlFU0xSNlR2Q1RSY2JZelZBZ0pOa2ZsLXljSVJIOHk1MDBqbWlGS3dVZjE5OTkxdHVlSVFQVFRsUERHWXRvZFl4STlOaUxSaXdYVzR0dVphM1NYdm9aWmlGVmprZk9xQk5tcXF3MXBHR0F6Z01PWmtwZlVKRDhIajc1ZEc3R3dnaXRQNU1UcDFrd1Vn?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWNlVMU1FReEpkNksxOURiUWxZdl9LMWxrbURwY056UVVFNmtiWjhtVkhpRmZ2VlB0WC1GRjZQQ2tDZldqeW5CQlFiMktIbnZSS0djeF95WG1oSUlDNTZiMDNNakRHZEt2QlFReGRn?oc=5"
             }
           ],
-          "summary": "Archaeologists Uncover a 4,500-Year-Old Fortress Wall and an Unexpected House Outside It in Spain Ancient Origins…",
+          "summary": "Bănița Fortress: ancient site, map and history Ancient Origins…",
+          "status": "NEW"
+        },
+        {
+          "id": "c34e032ba93447df",
+          "title": "Kotor: House arrest for suspects in fraud in collecting entrance tickets to the fortress",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVkhuYVZmc2ZqcFRjdXY1MTc4TW9NMzZCcUdSd1VMb0s1bzdXVGZnQ21Ydlg5Rno3bzdyQS12RExxV0dvSUhMWnFHZmNrYzNTVVlNM1VHdVlfLVowUDUyNW9QRm5VZERtZWZJX3Q0ZUowYWZ5QXVxNU04RXhBNnBaOXRYbVN1d01MNkU3YXZkSU9hOHN2d0ZTMDBneDhkWkE1blBJZDZaVXJFTGEzbUNwQXFudFBsaTljSlRLUGNyRFlNLUtrRUdqMlJhWHVzU0XSAbwBQVVfeXFMT0NmQndYejM4cFMzaUE5c2RXSVBXUFdLYU1ST25GU1hMS1lxRVdNQU1JeVdYUFJlSF9NelQxR0FrdkdnbzZ5Q1R1TTRiMHpFTmFwS2hmcWs2QXpGXzVWMDNMWk81UTVZVFUxZjFHQzIwb3FfWGIwazlGQnpNOE9rQ3pWalN2MmpJam9na2k0VTNNd2FxWWZrWUp5cVl4bUM0YnFXOE9RLU5EcFYwdmZ0d1VwQTVXZjdvSWdZQlE?oc=5",
+          "source": "vijesti.me",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-26T19:06:02.000Z",
+          "snippet": "Kotor: House arrest for suspects in fraud in collecting entrance tickets to the fortress vijesti.me",
+          "score": 22.3,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "315cc5bf6f8c8161",
+          "cluster_id": "4ab87580e44d",
+          "duplicate_count": 2,
+          "also_in": [
+            "vijesti.me"
+          ],
+          "all_links": [
+            {
+              "source": "vijesti.me",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVkhuYVZmc2ZqcFRjdXY1MTc4TW9NMzZCcUdSd1VMb0s1bzdXVGZnQ21Ydlg5Rno3bzdyQS12RExxV0dvSUhMWnFHZmNrYzNTVVlNM1VHdVlfLVowUDUyNW9QRm5VZERtZWZJX3Q0ZUowYWZ5QXVxNU04RXhBNnBaOXRYbVN1d01MNkU3YXZkSU9hOHN2d0ZTMDBneDhkWkE1blBJZDZaVXJFTGEzbUNwQXFudFBsaTljSlRLUGNyRFlNLUtrRUdqMlJhWHVzU0XSAbwBQVVfeXFMT0NmQndYejM4cFMzaUE5c2RXSVBXUFdLYU1ST25GU1hMS1lxRVdNQU1JeVdYUFJlSF9NelQxR0FrdkdnbzZ5Q1R1TTRiMHpFTmFwS2hmcWs2QXpGXzVWMDNMWk81UTVZVFUxZjFHQzIwb3FfWGIwazlGQnpNOE9rQ3pWalN2MmpJam9na2k0VTNNd2FxWWZrWUp5cVl4bUM0YnFXOE9RLU5EcFYwdmZ0d1VwQTVXZjdvSWdZQlE?oc=5"
+            },
+            {
+              "source": "vijesti.me",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZTJyWUlLQ1BCZEJORUpxQWpvbjZuc0FJM2daeXJwT1ZpR1lncFE5MXFtMGlaN21aVTZQWWctRzh6REczYjFqcDA4b1Y4R2FPdlpCd0ZBVzZ3aHBTajQydXJfemFKQ0xka29qemhwWHk5MUNBSmd2Tk1ZTVNCYl9oYngzcDFLU2dqMUVNN3I4MWN0akVGdTY0Vl91MElUV2lEZDdZcVltT1FiNG5EcGlmU1BFNHZsS19ub19YMzViTG5tMWZFbExJZXBZZ29KSXhYSFd1R1AyQXXSAb8BQVVfeXFMTzZ6T3U5eVFTSFNtM25UUGNKUkRvUHg2eVhxREpELTRzTDVPeU1Gc0JWUWNpUkZremhibTJDbk5pTGpiZzJ2YUdrV2ZENi1MZWhOcTctRnVUWEY3bThrRzFzdGhhTEZiT1RpVzc5X2k2Z21zOEoxUlRWYzFMQlBZWTBZbmJ4T1RSR1BiYm5pd0NpdU9wN0ROaGR4ckY5WWtqNXRQVW1XMDA4aHA2OGhQVElfUm5qNEJFUHhnc0EyNDQ?oc=5"
+            }
+          ],
+          "summary": "Kotor: House arrest for suspects in fraud in collecting entrance tickets to the fortress vijesti.me…",
           "status": "ONGOING",
           "first_seen": "2026-12-27T11:40:38.739Z"
         },
@@ -1797,7 +1938,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T07:47:36.000Z",
           "snippet": "How Small Modular Reactors Could Redefine the Canadian North EnergyNow",
-          "score": 22.6,
+          "score": 22.2,
           "flags": [
             {
               "id": "reit",
@@ -1821,6 +1962,40 @@
           "first_seen": "2026-07-20T13:01:24.571Z"
         },
         {
+          "id": "9be90429680927ed",
+          "title": "Archaeologists Uncover a 4,500-Year-Old Fortress Wall and an Unexpected House Outside It in Spain",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM2lvZUxTTTMtYWFxVVZkS1hIUlpLbmd5VFNFSi00b3hFV2lCSjh5NlBwT3pZT0hLTXZBMUN2TWczZ2ZnNWI5cjRQcjlFU0xSNlR2Q1RSY2JZelZBZ0pOa2ZsLXljSVJIOHk1MDBqbWlGS3dVZjE5OTkxdHVlSVFQVFRsUERHWXRvZFl4STlOaUxSaXdYVzR0dVphM1NYdm9aWmlGVmprZk9xQk5tcXF3MXBHR0F6Z01PWmtwZlVKRDhIajc1ZEc3R3dnaXRQNU1UcDFrd1Vn?oc=5",
+          "source": "Ancient Origins",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-26T17:04:24.000Z",
+          "snippet": "Archaeologists Uncover a 4,500-Year-Old Fortress Wall and an Unexpected House Outside It in Spain Ancient Origins",
+          "score": 22.1,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "acc0829cec8c6590",
+          "cluster_id": "9696623eef3d",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Ancient Origins",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM2lvZUxTTTMtYWFxVVZkS1hIUlpLbmd5VFNFSi00b3hFV2lCSjh5NlBwT3pZT0hLTXZBMUN2TWczZ2ZnNWI5cjRQcjlFU0xSNlR2Q1RSY2JZelZBZ0pOa2ZsLXljSVJIOHk1MDBqbWlGS3dVZjE5OTkxdHVlSVFQVFRsUERHWXRvZFl4STlOaUxSaXdYVzR0dVphM1NYdm9aWmlGVmprZk9xQk5tcXF3MXBHR0F6Z01PWmtwZlVKRDhIajc1ZEc3R3dnaXRQNU1UcDFrd1Vn?oc=5"
+            }
+          ],
+          "summary": "Archaeologists Uncover a 4,500-Year-Old Fortress Wall and an Unexpected House Outside It in Spain Ancient Origins…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T11:40:38.739Z"
+        },
+        {
           "id": "3cbf3a44b87449d5",
           "title": "Team Fortress 2 Player Count: December 2026 Stats",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPamNTX2ZTal9FV1FYMDdmZDJZNTk5MUVQb01id2QwcHhWdnJTcjNOZGxwTS1LVG5DQXdnRGY5MUx2cXIzRTFQWmNiNkRtV3drOXEwd0QyWEs4QTRxbUtFUFh3bGVvTjN5Y3dPNlVmRTkzQ1JkUGxqOVlSZTI4Zzd1dlp2bmpKV1Q0NU04?oc=5",
@@ -1831,7 +2006,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T17:12:09.000Z",
           "snippet": "Team Fortress 2 Player Count: December 2026 Stats games.gg",
-          "score": 22.6,
+          "score": 22.1,
           "flags": [
             {
               "id": "reit",
@@ -1865,7 +2040,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T16:46:12.000Z",
           "snippet": "Team Fortress 2 Tournament Medals: How to Get One games.gg",
-          "score": 22.6,
+          "score": 22.1,
           "flags": [
             {
               "id": "reit",
@@ -1887,176 +2062,6 @@
           "summary": "Team Fortress 2 Tournament Medals: How to Get One games.gg…",
           "status": "ONGOING",
           "first_seen": "2026-12-27T11:40:38.739Z"
-        },
-        {
-          "id": "10d90f13236b2ed6",
-          "title": "Fortress Resorts PLC Market Cap – CSELK:RHTL.N0000",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM1Y0WUhEVDRvZXFDUlhZTmF4S0JsRVd2alh1bjhyM1k4RGo2YWg3d0NXNGVIME1WM1Q5RGx5M0h4b3dFX1lWbzMtamxhbXp0UTJzY3dqZW9oY1pMYV9uQTRvSENTcC1aV0o1U1RTREllZ1FERUpFQ3c1S0F2QlBMRA?oc=5",
-          "source": "TradingView",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-26T15:21:59.000Z",
-          "snippet": "Fortress Resorts PLC Market Cap – CSELK:RHTL.N0000 TradingView",
-          "score": 22.4,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "4fdb9bca0f454b1a",
-          "cluster_id": "c4372f45f6cf",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM1Y0WUhEVDRvZXFDUlhZTmF4S0JsRVd2alh1bjhyM1k4RGo2YWg3d0NXNGVIME1WM1Q5RGx5M0h4b3dFX1lWbzMtamxhbXp0UTJzY3dqZW9oY1pMYV9uQTRvSENTcC1aV0o1U1RTREllZ1FERUpFQ3c1S0F2QlBMRA?oc=5"
-            }
-          ],
-          "summary": "Fortress Resorts PLC Market Cap – CSELK:RHTL.N0000 TradingView…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-27T11:40:38.739Z"
-        },
-        {
-          "id": "6dba81c84bf4ce03",
-          "title": "A cross and a wooden chair were removed from the Zvečan fortress, the citizens found them damaged and are redecorating the place of prayer",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JS0lManBmeEZldURFQlI5cHlGcEhLMDFmU3pDZkhPbnlGcTQyeml4UmVjOWs4YWJmcDhXNkhNZDRpaDVWX3N1M21wUUhhYXFFcjgyNXpFSVNsanRLRmVEWEJsczBUQ2tGN3lfOGNwNk4wTTA?oc=5",
-          "source": "KoSSev",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-26T14:51:13.000Z",
-          "snippet": "A cross and a wooden chair were removed from the Zvečan fortress, the citizens found them damaged and are redecorating the place of prayer KoSSev",
-          "score": 22.3,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "5155c3ffedd4b270",
-          "cluster_id": "10f3c2ba7c26",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "KoSSev",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JS0lManBmeEZldURFQlI5cHlGcEhLMDFmU3pDZkhPbnlGcTQyeml4UmVjOWs4YWJmcDhXNkhNZDRpaDVWX3N1M21wUUhhYXFFcjgyNXpFSVNsanRLRmVEWEJsczBUQ2tGN3lfOGNwNk4wTTA?oc=5"
-            }
-          ],
-          "summary": "A cross and a wooden chair were removed from the Zvečan fortress, the citizens found them damaged and are redecorating the place of prayer KoSSev…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-27T11:40:38.739Z"
-        },
-        {
-          "id": "7d325a767df1f470",
-          "title": "2027 Marketing Predictions: Six shifts that will redefine the role of marketing",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSk1vU2FpM2taQVNBZU5yVlB2VzZtWk02M05oSDBtSTVsc3ZWNFJnTXZSdlNBcHkxb3J6Z0xpY2RfSGVSLXdDUHRGTU1LQXIwcVBPS0RENEI4RGhtdUZQZjNLSFIzRXcwem80UHdJODI2ajF2azVvSWtlUVZtcVQxcGQxMlFXQWwwVDlieXRVOXJLbm9IbS16cFl6ekg5dk9iRzFLZUswOU1rVHhQd3pPbG5DeldOM1dTcG0tYWU5ZkpGMHhaV3BfR3c3YlowekV5X0E?oc=5",
-          "source": "Exchange4Media",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-26T02:52:20.000Z",
-          "snippet": "2027 Marketing Predictions: Six shifts that will redefine the role of marketing Exchange4Media",
-          "score": 22.2,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "1191b94acf9e5766",
-          "cluster_id": "f087a29ef85c",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Exchange4Media",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSk1vU2FpM2taQVNBZU5yVlB2VzZtWk02M05oSDBtSTVsc3ZWNFJnTXZSdlNBcHkxb3J6Z0xpY2RfSGVSLXdDUHRGTU1LQXIwcVBPS0RENEI4RGhtdUZQZjNLSFIzRXcwem80UHdJODI2ajF2azVvSWtlUVZtcVQxcGQxMlFXQWwwVDlieXRVOXJLbm9IbS16cFl6ekg5dk9iRzFLZUswOU1rVHhQd3pPbG5DeldOM1dTcG0tYWU5ZkpGMHhaV3BfR3c3YlowekV5X0E?oc=5"
-            }
-          ],
-          "summary": "2027 Marketing Predictions: Six shifts that will redefine the role of marketing Exchange4Media…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-26T11:32:47.097Z"
-        },
-        {
-          "id": "0be70ac0fac73b48",
-          "title": "Archaeologists Uncover 2,600-Year-Old Phoenician Fortress Beneath Spanish Sand Dune",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGxpb0V4dDlTcEYyZEhTczgtMjVqeDVnZlNIMnJKTHViOG9UZHVWN2lhT3FSSl95TWVMOEhxYU1YRTJPQWE1VkJyYXdOY1ZVX0dlNTZveVdxNWNwdVhCS3FBdmFrbmxpaGhHU0ZKN01VOUNlU1lSNGV0RXMxTC1ha0huRFBQdmdERE1ZbFBLRXAtaE40dENSdXZEdXctLWlIWm5GM19tOWtiZ1hF?oc=5",
-          "source": "SciTechDaily",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-26T12:57:36.000Z",
-          "snippet": "Archaeologists Uncover 2,600-Year-Old Phoenician Fortress Beneath Spanish Sand Dune SciTechDaily",
-          "score": 22.1,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "ce064a10716ca621",
-          "cluster_id": "8e7e357ba761",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "SciTechDaily",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGxpb0V4dDlTcEYyZEhTczgtMjVqeDVnZlNIMnJKTHViOG9UZHVWN2lhT3FSSl95TWVMOEhxYU1YRTJPQWE1VkJyYXdOY1ZVX0dlNTZveVdxNWNwdVhCS3FBdmFrbmxpaGhHU0ZKN01VOUNlU1lSNGV0RXMxTC1ha0huRFBQdmdERE1ZbFBLRXAtaE40dENSdXZEdXctLWlIWm5GM19tOWtiZ1hF?oc=5"
-            }
-          ],
-          "summary": "Archaeologists Uncover 2,600-Year-Old Phoenician Fortress Beneath Spanish Sand Dune SciTechDaily…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-26T16:44:46.399Z"
-        },
-        {
-          "id": "538f00c060f88ba5",
-          "title": "824 Seats, Fallen Fortresses & New Power Players: 2026 In Numbers As India's Political Map Was Redrawn",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRllFVVZ2cnU5STRhNGJxUEZxR2ZkbmkzclZYMjlGZXpGX3J0S2EzZlVaZWpCZE1DaTNmeEoxXzd5bmpUZG9jd184czBqYldRN0pqTm50cG5kN2N0ZlN5d1ZGRFRWZUhmQWlLekJZYWFRR1NUaElLSXBpTFJZMUZKaFFJZGpueTRJclZVTUY4SkZONXNtM2xKUmYxMmdyUlBQQm9qOVgza2pYaEp6STJELUNZYW5QZ2dkWWRacmxBVXFmdzBtVHMzYWg5bU5SakhVeTNzUDBrNGNFTlRyazlLcE4xX2Foa2vSAewBQVVfeXFMUEM2dW12eTBKY0ZtWGhCd0pOQ1l3SmhxQXd3LXdfVy1nSmhzN25iRFY0OGU5SGJPenkxTmV1bUI3MEVuVmEtYWNhUmRpNFliMDNUYkh2aDJfNDdJbFZSVTVxVURGd2s2dFNfT25NZHNIV2pjTDNKbUFNZ3d6X1l1V1A3T2VTd3Rqd0JpZmNyTDZiMnhTM05nT0VLbU1GaTUzcXJ1WFJEYTFfbGZyZ1dHMVNtcDJZak1WWnNYN1BBMENKeVdfdGh3aHdhcGNSWnFjZFM2ZGplZEtacURnVWhpOExTUjg5Mkp2STRXZ2s?oc=5",
-          "source": "News18",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-26T13:01:00.000Z",
-          "snippet": "824 Seats, Fallen Fortresses & New Power Players: 2026 In Numbers As India's Political Map Was Redrawn News18",
-          "score": 22.1,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "negative",
-          "content_hash": "3120f533dae3d76a",
-          "cluster_id": "252a13ef5091",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "News18",
-              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRllFVVZ2cnU5STRhNGJxUEZxR2ZkbmkzclZYMjlGZXpGX3J0S2EzZlVaZWpCZE1DaTNmeEoxXzd5bmpUZG9jd184czBqYldRN0pqTm50cG5kN2N0ZlN5d1ZGRFRWZUhmQWlLekJZYWFRR1NUaElLSXBpTFJZMUZKaFFJZGpueTRJclZVTUY4SkZONXNtM2xKUmYxMmdyUlBQQm9qOVgza2pYaEp6STJELUNZYW5QZ2dkWWRacmxBVXFmdzBtVHMzYWg5bU5SakhVeTNzUDBrNGNFTlRyazlLcE4xX2Foa2vSAewBQVVfeXFMUEM2dW12eTBKY0ZtWGhCd0pOQ1l3SmhxQXd3LXdfVy1nSmhzN25iRFY0OGU5SGJPenkxTmV1bUI3MEVuVmEtYWNhUmRpNFliMDNUYkh2aDJfNDdJbFZSVTVxVURGd2s2dFNfT25NZHNIV2pjTDNKbUFNZ3d6X1l1V1A3T2VTd3Rqd0JpZmNyTDZiMnhTM05nT0VLbU1GaTUzcXJ1WFJEYTFfbGZyZ1dHMVNtcDJZak1WWnNYN1BBMENKeVdfdGh3aHdhcGNSWnFjZFM2ZGplZEtacURnVWhpOExTUjg5Mkp2STRXZ2s?oc=5"
-            }
-          ],
-          "summary": "824 Seats, Fallen Fortresses & New Power Players: 2026 In Numbers As India's Political Map Was Redrawn News18…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-26T16:44:46.399Z"
         },
         {
           "id": "2c08b949f2a3b029",
@@ -2127,6 +2132,40 @@
           "first_seen": "2026-12-25T23:28:39.357Z"
         },
         {
+          "id": "7d325a767df1f470",
+          "title": "2027 Marketing Predictions: Six shifts that will redefine the role of marketing",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSk1vU2FpM2taQVNBZU5yVlB2VzZtWk02M05oSDBtSTVsc3ZWNFJnTXZSdlNBcHkxb3J6Z0xpY2RfSGVSLXdDUHRGTU1LQXIwcVBPS0RENEI4RGhtdUZQZjNLSFIzRXcwem80UHdJODI2ajF2azVvSWtlUVZtcVQxcGQxMlFXQWwwVDlieXRVOXJLbm9IbS16cFl6ekg5dk9iRzFLZUswOU1rVHhQd3pPbG5DeldOM1dTcG0tYWU5ZkpGMHhaV3BfR3c3YlowekV5X0E?oc=5",
+          "source": "Exchange4Media",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-26T02:52:20.000Z",
+          "snippet": "2027 Marketing Predictions: Six shifts that will redefine the role of marketing Exchange4Media",
+          "score": 22,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "1191b94acf9e5766",
+          "cluster_id": "f087a29ef85c",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Exchange4Media",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSk1vU2FpM2taQVNBZU5yVlB2VzZtWk02M05oSDBtSTVsc3ZWNFJnTXZSdlNBcHkxb3J6Z0xpY2RfSGVSLXdDUHRGTU1LQXIwcVBPS0RENEI4RGhtdUZQZjNLSFIzRXcwem80UHdJODI2ajF2azVvSWtlUVZtcVQxcGQxMlFXQWwwVDlieXRVOXJLbm9IbS16cFl6ekg5dk9iRzFLZUswOU1rVHhQd3pPbG5DeldOM1dTcG0tYWU5ZkpGMHhaV3BfR3c3YlowekV5X0E?oc=5"
+            }
+          ],
+          "summary": "2027 Marketing Predictions: Six shifts that will redefine the role of marketing Exchange4Media…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-26T11:32:47.097Z"
+        },
+        {
           "id": "f973eef3d491a1e2",
           "title": "Eldercare outlook 2027: Eight shifts that will redefine India’s senior care industry",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM1BMRFh6YWQ0ZEo5Sjg1ei01SXBRQkVCeU1hYTE4UjBTQW5RdFRQVnByMjJHc2RIQ0FXaWFSRi1pdDdXWUE4MU5CdFlJUG1fLTN3S3V1Z2d3RFQybmNNTmhWRTI0YW16YjdqbXJDMkhGRDdWV1g5Q3VQWEpIN25SVVhfRGNCWHBSNlM3ckFjbWUxS2x2anRWN3BYdC1zdkZjQlpjbE9rOUx1Z3ZkOGIwNWl1TjhPb1Rnd3ItQ3NzRF84N0xObUh3?oc=5",
@@ -2159,108 +2198,6 @@
           "summary": "Eldercare outlook 2027: Eight shifts that will redefine India’s senior care industry Express Healthcare…",
           "status": "ONGOING",
           "first_seen": "2026-12-25T12:01:11.427Z"
-        },
-        {
-          "id": "5ebc78898cf8ad70",
-          "title": "Excite Emerges From Stealth With a Bold Vision to Redefine AI and Quantum Technology",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNR2RsbmJlVDltTnI0bVVkU0Z0enBOa3c3QmVqS3lqSWJYRXVURDJtc0h0Mm5CVzlwaXB0SFQtVjg4N1Q0dW1MS1o3TlZCMVVwbkFJUllkTGIwR09kMDdkbnV3UWluNXpNcDZPQzV6cUFXTThkQ1p6Rk0yYXpKbnJUZGZ1OWgtWFpGY1VzbHdfNzg2LTJMRlJoXzNRbXhLbWdtTHdMQWxkc0F1UkpsMkFTbGMzYzRZUFBDY0dtMDBzNUhqN05DMDZtb196SFRDS2RhVXI0ZDNPLWhTYkQ5YUFtQWNTRVM4dEk4a05UVQ?oc=5",
-          "source": "GlobeNewswire",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-24T19:36:36.000Z",
-          "snippet": "Excite Emerges From Stealth With a Bold Vision to Redefine AI and Quantum Technology GlobeNewswire",
-          "score": 22,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "05a6060ef7b7643b",
-          "cluster_id": "3f278d49339b",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "GlobeNewswire",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNR2RsbmJlVDltTnI0bVVkU0Z0enBOa3c3QmVqS3lqSWJYRXVURDJtc0h0Mm5CVzlwaXB0SFQtVjg4N1Q0dW1MS1o3TlZCMVVwbkFJUllkTGIwR09kMDdkbnV3UWluNXpNcDZPQzV6cUFXTThkQ1p6Rk0yYXpKbnJUZGZ1OWgtWFpGY1VzbHdfNzg2LTJMRlJoXzNRbXhLbWdtTHdMQWxkc0F1UkpsMkFTbGMzYzRZUFBDY0dtMDBzNUhqN05DMDZtb196SFRDS2RhVXI0ZDNPLWhTYkQ5YUFtQWNTRVM4dEk4a05UVQ?oc=5"
-            }
-          ],
-          "summary": "Excite Emerges From Stealth With a Bold Vision to Redefine AI and Quantum Technology GlobeNewswire…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-24T23:30:35.149Z"
-        },
-        {
-          "id": "ce0301cbcef7d148",
-          "title": "Growthpoint Properties Australia announces 1H27 distribution of 9.2 cents per security",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY3V5RzA0M3ZlTGUtaUNUR3ZPekp3alRCbk1fNkNhdUdfR2d3RDZJY2FOMWNZcGlqTUIySjFjSjNscUx1azhzQ1pPMXdocWs1OENodVBYd2JxVkQwc0hHVWFHUzByUzd2QVQ0LUpmOEdOY3BjWkFLOXBSWjUyYmVrZm41a3NpR2wxUm84TTBkMmk3MXU5THhKZzQ3MzdiTjR3RUIwREVxUkVzVUFWa2ItYV9pcXNob3J5TzZTeE1PenNvX3NGb2hnVm1MMDh4a0tlTkFLSA?oc=5",
-          "source": "PropNewsTime",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-24T18:30:00.000Z",
-          "snippet": "Growthpoint Properties Australia announces 1H27 distribution of 9.2 cents per security PropNewsTime",
-          "score": 22,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "positive",
-          "content_hash": "6f852476e5fe96df",
-          "cluster_id": "b7f722144d34",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "PropNewsTime",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNY3V5RzA0M3ZlTGUtaUNUR3ZPekp3alRCbk1fNkNhdUdfR2d3RDZJY2FOMWNZcGlqTUIySjFjSjNscUx1azhzQ1pPMXdocWs1OENodVBYd2JxVkQwc0hHVWFHUzByUzd2QVQ0LUpmOEdOY3BjWkFLOXBSWjUyYmVrZm41a3NpR2wxUm84TTBkMmk3MXU5THhKZzQ3MzdiTjR3RUIwREVxUkVzVUFWa2ItYV9pcXNob3J5TzZTeE1PenNvX3NGb2hnVm1MMDh4a0tlTkFLSA?oc=5"
-            }
-          ],
-          "summary": "Growthpoint Properties Australia announces 1H27 distribution of 9.2 cents per security PropNewsTime…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-25T23:28:39.357Z"
-        },
-        {
-          "id": "7377f28e7779d48b",
-          "title": "Fire In Faridpur, Fortress At Benapole: Bangladesh’s Southwest Braces For Hasina’s Return | Exclusive",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSW1tT3RiRzdKdHBwQTY5Si1WcTZraGJlTk5NbFhPUDVEbUZCbjZXSHUwZ0lZZmctZUtFUWhnblhyVGhvSmV4RFhYUmhveFpLUm9xRndWNWNRb2tFNUEtTHM4TlM2RXEzbGZBQWYyeDFTYzRlb0h4emltc2hZak56XzBSTUVjaGZXM2l4ZG8yZGx2azBUUUl2a0w0QjdVOXlHd091SW1UX3luSUFRV3VOMUlOMmgxV2NlRS1iLWpabWotSml4QXViaFAyaENpYjFSNy11RDVsb0RFelhhR1HSAeMBQVVfeXFMTUZKSmluOUcta3ZpcmQ3bXhaV2xFQ2wydU5fUllSMVNXVkhOT0R6aXpETU8weVYyVkF6TFNNNEluU0N1ZjdQclpBMmE0MDZqY3h2X1dpZ3Fmd0R3VkR6eVBMVFVQMHhzUVRLeXFXSng0WUNyb2RkdVpLNFJWVTl2M2lacThRcEJjMVFlTDEtXzVjY29GVVRidVNhZWczeUdZRTFsMkxVd09PcHFfZEFfbzJpTy1EcThFNkNTSHk3M1NCVjZUZFYtUlZRNjg0RUN3OHQwS2J4NDNqbkIzRjhFQVI3MkE?oc=5",
-          "source": "News18",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-26T12:33:37.000Z",
-          "snippet": "Fire In Faridpur, Fortress At Benapole: Bangladesh’s Southwest Braces For Hasina’s Return | Exclusive News18",
-          "score": 22,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "ccc4f91cda554fca",
-          "cluster_id": "14aeee758551",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "News18",
-              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSW1tT3RiRzdKdHBwQTY5Si1WcTZraGJlTk5NbFhPUDVEbUZCbjZXSHUwZ0lZZmctZUtFUWhnblhyVGhvSmV4RFhYUmhveFpLUm9xRndWNWNRb2tFNUEtTHM4TlM2RXEzbGZBQWYyeDFTYzRlb0h4emltc2hZak56XzBSTUVjaGZXM2l4ZG8yZGx2azBUUUl2a0w0QjdVOXlHd091SW1UX3luSUFRV3VOMUlOMmgxV2NlRS1iLWpabWotSml4QXViaFAyaENpYjFSNy11RDVsb0RFelhhR1HSAeMBQVVfeXFMTUZKSmluOUcta3ZpcmQ3bXhaV2xFQ2wydU5fUllSMVNXVkhOT0R6aXpETU8weVYyVkF6TFNNNEluU0N1ZjdQclpBMmE0MDZqY3h2X1dpZ3Fmd0R3VkR6eVBMVFVQMHhzUVRLeXFXSng0WUNyb2RkdVpLNFJWVTl2M2lacThRcEJjMVFlTDEtXzVjY29GVVRidVNhZWczeUdZRTFsMkxVd09PcHFfZEFfbzJpTy1EcThFNkNTSHk3M1NCVjZUZFYtUlZRNjg0RUN3OHQwS2J4NDNqbkIzRjhFQVI3MkE?oc=5"
-            }
-          ],
-          "summary": "Fire In Faridpur, Fortress At Benapole: Bangladesh’s Southwest Braces For Hasina’s Return | Exclusive News18…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-26T16:44:46.399Z"
         },
         {
           "id": "443a30a47eb31d39",
@@ -2297,6 +2234,176 @@
           "first_seen": "2026-12-25T12:01:11.427Z"
         },
         {
+          "id": "10d90f13236b2ed6",
+          "title": "Fortress Resorts PLC Market Cap – CSELK:RHTL.N0000",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM1Y0WUhEVDRvZXFDUlhZTmF4S0JsRVd2alh1bjhyM1k4RGo2YWg3d0NXNGVIME1WM1Q5RGx5M0h4b3dFX1lWbzMtamxhbXp0UTJzY3dqZW9oY1pMYV9uQTRvSENTcC1aV0o1U1RTREllZ1FERUpFQ3c1S0F2QlBMRA?oc=5",
+          "source": "TradingView",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-26T15:21:59.000Z",
+          "snippet": "Fortress Resorts PLC Market Cap – CSELK:RHTL.N0000 TradingView",
+          "score": 21.9,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "4fdb9bca0f454b1a",
+          "cluster_id": "c4372f45f6cf",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM1Y0WUhEVDRvZXFDUlhZTmF4S0JsRVd2alh1bjhyM1k4RGo2YWg3d0NXNGVIME1WM1Q5RGx5M0h4b3dFX1lWbzMtamxhbXp0UTJzY3dqZW9oY1pMYV9uQTRvSENTcC1aV0o1U1RTREllZ1FERUpFQ3c1S0F2QlBMRA?oc=5"
+            }
+          ],
+          "summary": "Fortress Resorts PLC Market Cap – CSELK:RHTL.N0000 TradingView…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T11:40:38.739Z"
+        },
+        {
+          "id": "6dba81c84bf4ce03",
+          "title": "A cross and a wooden chair were removed from the Zvečan fortress, the citizens found them damaged and are redecorating the place of prayer",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JS0lManBmeEZldURFQlI5cHlGcEhLMDFmU3pDZkhPbnlGcTQyeml4UmVjOWs4YWJmcDhXNkhNZDRpaDVWX3N1M21wUUhhYXFFcjgyNXpFSVNsanRLRmVEWEJsczBUQ2tGN3lfOGNwNk4wTTA?oc=5",
+          "source": "KoSSev",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-26T14:51:13.000Z",
+          "snippet": "A cross and a wooden chair were removed from the Zvečan fortress, the citizens found them damaged and are redecorating the place of prayer KoSSev",
+          "score": 21.8,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "5155c3ffedd4b270",
+          "cluster_id": "10f3c2ba7c26",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "KoSSev",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JS0lManBmeEZldURFQlI5cHlGcEhLMDFmU3pDZkhPbnlGcTQyeml4UmVjOWs4YWJmcDhXNkhNZDRpaDVWX3N1M21wUUhhYXFFcjgyNXpFSVNsanRLRmVEWEJsczBUQ2tGN3lfOGNwNk4wTTA?oc=5"
+            }
+          ],
+          "summary": "A cross and a wooden chair were removed from the Zvečan fortress, the citizens found them damaged and are redecorating the place of prayer KoSSev…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T11:40:38.739Z"
+        },
+        {
+          "id": "0be70ac0fac73b48",
+          "title": "Archaeologists Uncover 2,600-Year-Old Phoenician Fortress Beneath Spanish Sand Dune",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGxpb0V4dDlTcEYyZEhTczgtMjVqeDVnZlNIMnJKTHViOG9UZHVWN2lhT3FSSl95TWVMOEhxYU1YRTJPQWE1VkJyYXdOY1ZVX0dlNTZveVdxNWNwdVhCS3FBdmFrbmxpaGhHU0ZKN01VOUNlU1lSNGV0RXMxTC1ha0huRFBQdmdERE1ZbFBLRXAtaE40dENSdXZEdXctLWlIWm5GM19tOWtiZ1hF?oc=5",
+          "source": "SciTechDaily",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-26T12:57:36.000Z",
+          "snippet": "Archaeologists Uncover 2,600-Year-Old Phoenician Fortress Beneath Spanish Sand Dune SciTechDaily",
+          "score": 21.7,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "ce064a10716ca621",
+          "cluster_id": "8e7e357ba761",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "SciTechDaily",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcGxpb0V4dDlTcEYyZEhTczgtMjVqeDVnZlNIMnJKTHViOG9UZHVWN2lhT3FSSl95TWVMOEhxYU1YRTJPQWE1VkJyYXdOY1ZVX0dlNTZveVdxNWNwdVhCS3FBdmFrbmxpaGhHU0ZKN01VOUNlU1lSNGV0RXMxTC1ha0huRFBQdmdERE1ZbFBLRXAtaE40dENSdXZEdXctLWlIWm5GM19tOWtiZ1hF?oc=5"
+            }
+          ],
+          "summary": "Archaeologists Uncover 2,600-Year-Old Phoenician Fortress Beneath Spanish Sand Dune SciTechDaily…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-26T16:44:46.399Z"
+        },
+        {
+          "id": "538f00c060f88ba5",
+          "title": "824 Seats, Fallen Fortresses & New Power Players: 2026 In Numbers As India's Political Map Was Redrawn",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRllFVVZ2cnU5STRhNGJxUEZxR2ZkbmkzclZYMjlGZXpGX3J0S2EzZlVaZWpCZE1DaTNmeEoxXzd5bmpUZG9jd184czBqYldRN0pqTm50cG5kN2N0ZlN5d1ZGRFRWZUhmQWlLekJZYWFRR1NUaElLSXBpTFJZMUZKaFFJZGpueTRJclZVTUY4SkZONXNtM2xKUmYxMmdyUlBQQm9qOVgza2pYaEp6STJELUNZYW5QZ2dkWWRacmxBVXFmdzBtVHMzYWg5bU5SakhVeTNzUDBrNGNFTlRyazlLcE4xX2Foa2vSAewBQVVfeXFMUEM2dW12eTBKY0ZtWGhCd0pOQ1l3SmhxQXd3LXdfVy1nSmhzN25iRFY0OGU5SGJPenkxTmV1bUI3MEVuVmEtYWNhUmRpNFliMDNUYkh2aDJfNDdJbFZSVTVxVURGd2s2dFNfT25NZHNIV2pjTDNKbUFNZ3d6X1l1V1A3T2VTd3Rqd0JpZmNyTDZiMnhTM05nT0VLbU1GaTUzcXJ1WFJEYTFfbGZyZ1dHMVNtcDJZak1WWnNYN1BBMENKeVdfdGh3aHdhcGNSWnFjZFM2ZGplZEtacURnVWhpOExTUjg5Mkp2STRXZ2s?oc=5",
+          "source": "News18",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-26T13:01:00.000Z",
+          "snippet": "824 Seats, Fallen Fortresses & New Power Players: 2026 In Numbers As India's Political Map Was Redrawn News18",
+          "score": 21.7,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "3120f533dae3d76a",
+          "cluster_id": "252a13ef5091",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "News18",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRllFVVZ2cnU5STRhNGJxUEZxR2ZkbmkzclZYMjlGZXpGX3J0S2EzZlVaZWpCZE1DaTNmeEoxXzd5bmpUZG9jd184czBqYldRN0pqTm50cG5kN2N0ZlN5d1ZGRFRWZUhmQWlLekJZYWFRR1NUaElLSXBpTFJZMUZKaFFJZGpueTRJclZVTUY4SkZONXNtM2xKUmYxMmdyUlBQQm9qOVgza2pYaEp6STJELUNZYW5QZ2dkWWRacmxBVXFmdzBtVHMzYWg5bU5SakhVeTNzUDBrNGNFTlRyazlLcE4xX2Foa2vSAewBQVVfeXFMUEM2dW12eTBKY0ZtWGhCd0pOQ1l3SmhxQXd3LXdfVy1nSmhzN25iRFY0OGU5SGJPenkxTmV1bUI3MEVuVmEtYWNhUmRpNFliMDNUYkh2aDJfNDdJbFZSVTVxVURGd2s2dFNfT25NZHNIV2pjTDNKbUFNZ3d6X1l1V1A3T2VTd3Rqd0JpZmNyTDZiMnhTM05nT0VLbU1GaTUzcXJ1WFJEYTFfbGZyZ1dHMVNtcDJZak1WWnNYN1BBMENKeVdfdGh3aHdhcGNSWnFjZFM2ZGplZEtacURnVWhpOExTUjg5Mkp2STRXZ2s?oc=5"
+            }
+          ],
+          "summary": "824 Seats, Fallen Fortresses & New Power Players: 2026 In Numbers As India's Political Map Was Redrawn News18…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-26T16:44:46.399Z"
+        },
+        {
+          "id": "7377f28e7779d48b",
+          "title": "Fire In Faridpur, Fortress At Benapole: Bangladesh’s Southwest Braces For Hasina’s Return | Exclusive",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSW1tT3RiRzdKdHBwQTY5Si1WcTZraGJlTk5NbFhPUDVEbUZCbjZXSHUwZ0lZZmctZUtFUWhnblhyVGhvSmV4RFhYUmhveFpLUm9xRndWNWNRb2tFNUEtTHM4TlM2RXEzbGZBQWYyeDFTYzRlb0h4emltc2hZak56XzBSTUVjaGZXM2l4ZG8yZGx2azBUUUl2a0w0QjdVOXlHd091SW1UX3luSUFRV3VOMUlOMmgxV2NlRS1iLWpabWotSml4QXViaFAyaENpYjFSNy11RDVsb0RFelhhR1HSAeMBQVVfeXFMTUZKSmluOUcta3ZpcmQ3bXhaV2xFQ2wydU5fUllSMVNXVkhOT0R6aXpETU8weVYyVkF6TFNNNEluU0N1ZjdQclpBMmE0MDZqY3h2X1dpZ3Fmd0R3VkR6eVBMVFVQMHhzUVRLeXFXSng0WUNyb2RkdVpLNFJWVTl2M2lacThRcEJjMVFlTDEtXzVjY29GVVRidVNhZWczeUdZRTFsMkxVd09PcHFfZEFfbzJpTy1EcThFNkNTSHk3M1NCVjZUZFYtUlZRNjg0RUN3OHQwS2J4NDNqbkIzRjhFQVI3MkE?oc=5",
+          "source": "News18",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-26T12:33:37.000Z",
+          "snippet": "Fire In Faridpur, Fortress At Benapole: Bangladesh’s Southwest Braces For Hasina’s Return | Exclusive News18",
+          "score": 21.6,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "ccc4f91cda554fca",
+          "cluster_id": "14aeee758551",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "News18",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSW1tT3RiRzdKdHBwQTY5Si1WcTZraGJlTk5NbFhPUDVEbUZCbjZXSHUwZ0lZZmctZUtFUWhnblhyVGhvSmV4RFhYUmhveFpLUm9xRndWNWNRb2tFNUEtTHM4TlM2RXEzbGZBQWYyeDFTYzRlb0h4emltc2hZak56XzBSTUVjaGZXM2l4ZG8yZGx2azBUUUl2a0w0QjdVOXlHd091SW1UX3luSUFRV3VOMUlOMmgxV2NlRS1iLWpabWotSml4QXViaFAyaENpYjFSNy11RDVsb0RFelhhR1HSAeMBQVVfeXFMTUZKSmluOUcta3ZpcmQ3bXhaV2xFQ2wydU5fUllSMVNXVkhOT0R6aXpETU8weVYyVkF6TFNNNEluU0N1ZjdQclpBMmE0MDZqY3h2X1dpZ3Fmd0R3VkR6eVBMVFVQMHhzUVRLeXFXSng0WUNyb2RkdVpLNFJWVTl2M2lacThRcEJjMVFlTDEtXzVjY29GVVRidVNhZWczeUdZRTFsMkxVd09PcHFfZEFfbzJpTy1EcThFNkNTSHk3M1NCVjZUZFYtUlZRNjg0RUN3OHQwS2J4NDNqbkIzRjhFQVI3MkE?oc=5"
+            }
+          ],
+          "summary": "Fire In Faridpur, Fortress At Benapole: Bangladesh’s Southwest Braces For Hasina’s Return | Exclusive News18…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-26T16:44:46.399Z"
+        },
+        {
           "id": "04bb98318988a7d1",
           "title": "This historic Mallorca fortress is planning a major makeover to become a tourist attraction",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNklQQm5uc1NRRUVNVzNRSl9OSzhRVDdhUnhza2xoQzNwOEFTc3IwQWVtTmo4dDQ3eHZTREFmeTlKWWJtdGpfbXdVMTVYbVhUNW53YlNCRkJQeHB2MGlxZUVPYzRyYTVOQjRYZVZ5RmpIUXkxVE1MdmhmNWtCSXI2U2RfNTRQU3hrUXVVU3ZNdldKOE44VHQ1VFh6WDRGcmgwZml1Q1BUejVlUG12WGJaVllhRlItbDBsdEV6bkJjMmdDd3pOU0JuZlM0dG5Rd2xKUklwUkJ2bzdaM0NZampQdnBCVkZndS04SEVlVDMyMHbSAfABQVVfeXFMUEsxcUJhVGdzaC1nNUtFVS01dmdHRnFZX0dHVEJSbkRuZlkyMDJqa014LU9SaXpzdGdMUFJlUTc2TzdlOFJvTjFTc0hET0FCS3lfdmQ2RkkzQ2tkRTdiaElVQnBuNTlIRlhhRk5NU3Vpa3AtTEVVcXRQdGlVeWFRbkc1NTlfRFFNZnBTYXZrNEh0YmNRRUdpblllX2lJN1ZtSGJBbTJFaUd6dkt3QXlxVzFleTFTVHRSZzRaS25GT0loUUh2SFVKS0dycHZkN1FOb1dJQkRlcWd5WU1xN1dyNGwyYXYwTHN0Y09PbTRLcEMx?oc=5",
@@ -2307,7 +2414,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T10:05:55.000Z",
           "snippet": "This historic Mallorca fortress is planning a major makeover to become a tourist attraction Majorca Daily Bulletin",
-          "score": 21.8,
+          "score": 21.4,
           "flags": [
             {
               "id": "reit",
@@ -2341,7 +2448,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T09:05:00.000Z",
           "snippet": "Emery: Leeds are ahead of us and Villa Park must be our fortress السعودية نيوز",
-          "score": 21.7,
+          "score": 21.3,
           "flags": [
             {
               "id": "reit",
@@ -2371,17 +2478,17 @@
           "first_seen": "2026-12-26T11:32:47.097Z"
         },
         {
-          "id": "2bfdae85ce124bb3",
-          "title": "Kotor: House arrest for suspects of fraud in collecting entrance tickets to the fortress",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZTJyWUlLQ1BCZEJORUpxQWpvbjZuc0FJM2daeXJwT1ZpR1lncFE5MXFtMGlaN21aVTZQWWctRzh6REczYjFqcDA4b1Y4R2FPdlpCd0ZBVzZ3aHBTajQydXJfemFKQ0xka29qemhwWHk5MUNBSmd2Tk1ZTVNCYl9oYngzcDFLU2dqMUVNN3I4MWN0akVGdTY0Vl91MElUV2lEZDdZcVltT1FiNG5EcGlmU1BFNHZsS19ub19YMzViTG5tMWZFbExJZXBZZ29KSXhYSFd1R1AyQXXSAb8BQVVfeXFMTzZ6T3U5eVFTSFNtM25UUGNKUkRvUHg2eVhxREpELTRzTDVPeU1Gc0JWUWNpUkZremhibTJDbk5pTGpiZzJ2YUdrV2ZENi1MZWhOcTctRnVUWEY3bThrRzFzdGhhTEZiT1RpVzc5X2k2Z21zOEoxUlRWYzFMQlBZWTBZbmJ4T1RSR1BiYm5pd0NpdU9wN0ROaGR4ckY5WWtqNXRQVW1XMDA4aHA2OGhQVElfUm5qNEJFUHhnc0EyNDQ?oc=5",
-          "source": "vijesti.me",
+          "id": "2bbe9e3b255fb561",
+          "title": "In the midst of World War II, American pilot Charlie Brown was struggling to keep his heavily damaged B 17 Flying Fortress in the air after a devastat [DY jtP0IKs9] #FirstVideoChallenge #ThePawfectMoment",
+          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNdnIyQ2FqUkctaVdkaDlCRm9KOTFZUFZqSGV2aHR6NkRpNEc4MVFEaU5oSzdKdllFSUFLRXhyVGhpckN0SmUweHB5U1Q2eHRWdkJCb3ZBSkRtdXdiVUtFa3NSellUU3NTcmx3OVhuSXFibW1BQ2hKZXJYeGVIQlBOMjVkNzZlR3hWdUs5am1vVmRTSFlfT3JSSV90YzlUTDJEQ255MG5LLVRlaHppNGlEZzRZeHI2bV8wTWtZdWxjRVhwT0VYSUhtZEt6YlB4dzZsd2lhOUFvMWhFU3dIY05RRHNKUThpSlRxYkZ2WmpfNm5FUDRHM0NRYXBaUC1fMlJZdmxEVUcxXzM3blRXZHdidDAwejdBV2lmMzJjVEtwMFdCSVg5Q0pRNE93b2tObVJCQ1pzWVZVZThodVViTS04NDZEbnExRVlrajlibklmdU9taVZFbnRVZkQzbDU1T0F4ZDZUWlBYaW01MEJHOXIyYWpMVzhlUQ?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-26T08:00:00.000Z",
-          "snippet": "Kotor: House arrest for suspects of fraud in collecting entrance tickets to the fortress vijesti.me",
-          "score": 21.6,
+          "published_at": "2026-12-26T07:51:48.000Z",
+          "snippet": "In the midst of World War II, American pilot Charlie Brown was struggling to keep his heavily damaged B 17 Flying Fortress in the air after a devastat [DY jtP0IKs9] #FirstVideoChallenge #ThePawfectMoment NewsBreak: Local News & Alerts",
+          "score": 21.3,
           "flags": [
             {
               "id": "reit",
@@ -2390,18 +2497,19 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "52c2caa3aa0526aa",
-          "cluster_id": "7bed92d8807c",
+          "content_hash": "879fc9e3039c87fa",
+          "cluster_id": "2602ab15b111",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "vijesti.me",
-              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZTJyWUlLQ1BCZEJORUpxQWpvbjZuc0FJM2daeXJwT1ZpR1lncFE5MXFtMGlaN21aVTZQWWctRzh6REczYjFqcDA4b1Y4R2FPdlpCd0ZBVzZ3aHBTajQydXJfemFKQ0xka29qemhwWHk5MUNBSmd2Tk1ZTVNCYl9oYngzcDFLU2dqMUVNN3I4MWN0akVGdTY0Vl91MElUV2lEZDdZcVltT1FiNG5EcGlmU1BFNHZsS19ub19YMzViTG5tMWZFbExJZXBZZ29KSXhYSFd1R1AyQXXSAb8BQVVfeXFMTzZ6T3U5eVFTSFNtM25UUGNKUkRvUHg2eVhxREpELTRzTDVPeU1Gc0JWUWNpUkZremhibTJDbk5pTGpiZzJ2YUdrV2ZENi1MZWhOcTctRnVUWEY3bThrRzFzdGhhTEZiT1RpVzc5X2k2Z21zOEoxUlRWYzFMQlBZWTBZbmJ4T1RSR1BiYm5pd0NpdU9wN0ROaGR4ckY5WWtqNXRQVW1XMDA4aHA2OGhQVElfUm5qNEJFUHhnc0EyNDQ?oc=5"
+              "source": "NewsBreak: Local News & Alerts",
+              "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNdnIyQ2FqUkctaVdkaDlCRm9KOTFZUFZqSGV2aHR6NkRpNEc4MVFEaU5oSzdKdllFSUFLRXhyVGhpckN0SmUweHB5U1Q2eHRWdkJCb3ZBSkRtdXdiVUtFa3NSellUU3NTcmx3OVhuSXFibW1BQ2hKZXJYeGVIQlBOMjVkNzZlR3hWdUs5am1vVmRTSFlfT3JSSV90YzlUTDJEQ255MG5LLVRlaHppNGlEZzRZeHI2bV8wTWtZdWxjRVhwT0VYSUhtZEt6YlB4dzZsd2lhOUFvMWhFU3dIY05RRHNKUThpSlRxYkZ2WmpfNm5FUDRHM0NRYXBaUC1fMlJZdmxEVUcxXzM3blRXZHdidDAwejdBV2lmMzJjVEtwMFdCSVg5Q0pRNE93b2tObVJCQ1pzWVZVZThodVViTS04NDZEbnExRVlrajlibklmdU9taVZFbnRVZkQzbDU1T0F4ZDZUWlBYaW01MEJHOXIyYWpMVzhlUQ?oc=5"
             }
           ],
-          "summary": "Kotor: House arrest for suspects of fraud in collecting entrance tickets to the fortress vijesti.me…",
-          "status": "NEW"
+          "summary": "In the midst of World War II, American pilot Charlie Brown was struggling to keep his heavily damaged B 17 Flying Fortress in the air after a devastat [DY jtP0IKs9] #FirstVideoChallenge #ThePawfectMoment NewsBreak: Local…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-26T11:32:47.097Z"
         },
         {
           "id": "1b665ddb2efa0849",
@@ -2414,7 +2522,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-26T08:27:37.000Z",
           "snippet": "Hwaseong Fortress hosts New Year’s Eve concert on 31 December AD HOC NEWS",
-          "score": 21.6,
+          "score": 21.3,
           "flags": [
             {
               "id": "reit",
@@ -2436,6 +2544,33 @@
           "summary": "Hwaseong Fortress hosts New Year’s Eve concert on 31 December AD HOC NEWS…",
           "status": "ONGOING",
           "first_seen": "2026-12-26T11:32:47.097Z"
+        },
+        {
+          "id": "b74b579122436939",
+          "title": "Credit Card Debt: Balance Transfer Refused, How to Challenge the Decision and Stop the Interest (United Kingdom)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbmdtZzhzYkxfNHd0aXhUM3k4M1N1M3JzbUZ2UnpJb09XSEV0Wm8zM29MRmZtWUc5dHozUi1wU084b3pBZlpZdHp4VmlpbGpRVDQ2SXR6YldvUDR4ZmozbG9rT05HcXF6Mkc5b0hxOFFtM0JJREJDdmlTSUZIblF0UlM1dzRBZjBWN2lWT0t2clY4dHo0Mzg1aFpXMjlsUXVuOEJNSEtKSU1PMWdZWklsdnF2bHZGa28?oc=5",
+          "source": "Reda KOHEN",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-27T17:18:00.000Z",
+          "snippet": "Credit Card Debt: Balance Transfer Refused, How to Challenge the Decision and Stop the Interest (United Kingdom) Reda KOHEN",
+          "score": 21,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "09ae3460f5be1a36",
+          "cluster_id": "f0d9903e5e37",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reda KOHEN",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbmdtZzhzYkxfNHd0aXhUM3k4M1N1M3JzbUZ2UnpJb09XSEV0Wm8zM29MRmZtWUc5dHozUi1wU084b3pBZlpZdHp4VmlpbGpRVDQ2SXR6YldvUDR4ZmozbG9rT05HcXF6Mkc5b0hxOFFtM0JJREJDdmlTSUZIblF0UlM1dzRBZjBWN2lWT0t2clY4dHo0Mzg1aFpXMjlsUXVuOEJNSEtKSU1PMWdZWklsdnF2bHZGa28?oc=5"
+            }
+          ],
+          "summary": "Credit Card Debt: Balance Transfer Refused, How to Challenge the Decision and Stop the Interest (United Kingdom) Reda KOHEN…",
+          "status": "NEW"
         },
         {
           "id": "6ac8f83d17b89872",
@@ -2468,7 +2603,8 @@
             }
           ],
           "summary": "Living REIT (LSE:LIVE) - Stock Analysis Simply Wall St…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
         },
         {
           "id": "23f4aa078579f0f2",
@@ -2539,74 +2675,6 @@
           "first_seen": "2026-12-25T23:28:39.357Z"
         },
         {
-          "id": "f621612245504f0b",
-          "title": "UAH 2.28 bn and not one finished shelter: anatomy of the \"Fortress\" case",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE93UnItNURVaFVZWmlEeHJ4NEotZkUyUEFzS0txckdXR2VvVm5KcVlmUEpIUFlTZTZPS0JqUzRkZVFKZjVaNWYtWmpuZ3dDS0NOb1d4enlFQThROUNUVERhc191U1A5cm02VHBwWHU1MTNCQVhpZ3BNMTJpYVBsM2p4UURKR2oyR0pvUlV3SURIemFNUE1BYkJZbVdxTm1zY0Z5Z2xTWVJ4Zw?oc=5",
-          "source": "Spilno",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-25T06:00:00.000Z",
-          "snippet": "UAH 2.28 bn and not one finished shelter: anatomy of the \"Fortress\" case Spilno",
-          "score": 21,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "fbda31e061bfeff9",
-          "cluster_id": "da60c75ed15e",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Spilno",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdE93UnItNURVaFVZWmlEeHJ4NEotZkUyUEFzS0txckdXR2VvVm5KcVlmUEpIUFlTZTZPS0JqUzRkZVFKZjVaNWYtWmpuZ3dDS0NOb1d4enlFQThROUNUVERhc191U1A5cm02VHBwWHU1MTNCQVhpZ3BNMTJpYVBsM2p4UURKR2oyR0pvUlV3SURIemFNUE1BYkJZbVdxTm1zY0Z5Z2xTWVJ4Zw?oc=5"
-            }
-          ],
-          "summary": "UAH 2.28 bn and not one finished shelter: anatomy of the \"Fortress\" case Spilno…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-25T12:01:11.427Z"
-        },
-        {
-          "id": "f09c9173464731c1",
-          "title": "Operation Fortress: Former Deputy Minister and Businessman Remanded in Custody With Bail Option",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZW5FcFBDUjdkVGlWTUNKUjByNUo2bVFBTUhfRWt2UXdxMWZ1eV8zbDZYVnBnbFUtdmh1cnhGYnd0R1J3VDBONU9pZDM1d2tNank1SkRTQm5WbkhhU25NZkE1VW5aYUVuc3lwZmZVRWNSakRablRZRGpQdXR3OENlWmR6MTV0d0xPX1hHU2pSaGlaWWRlNTVvbEhucTNlMFFvSTRPNFUzbnZaLTRXTE1kWWJWMTcwdXdReFMyVjVNMWlOdURfbjJ1OGw0LWhLQXRZ0gHSAUFVX3lxTE95QzM5ZTI1RWdOVGt6VjdTck94QmJDYjFicTNmcWNtdU5QdDljWk80MmVRNXEzdmF1bmFtcjJvTHJodl9NVHVXbm56MGtDazE5VDBwdUdEYXIzZmg3YzBGN29PV0RxOFR5aTRSZjRZZTVZOEFEbGY5cjdWN09YZzhWVUJkMVVPUzNsSEJKOXhoN0oyUjZDTHE0RGhPeE9CTGdhRHdDbEF1Um0xSlV4ZWhRSUY3eUhtT1pyYl95a1BWSUxKaktUTktCS001ckh3SkFhdw?oc=5",
-          "source": "MY.UA",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-25T11:20:50.000Z",
-          "snippet": "Operation Fortress: Former Deputy Minister and Businessman Remanded in Custody With Bail Option MY.UA",
-          "score": 21,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "29dd0ba385c5a82d",
-          "cluster_id": "d4279e1f7c93",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "MY.UA",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZW5FcFBDUjdkVGlWTUNKUjByNUo2bVFBTUhfRWt2UXdxMWZ1eV8zbDZYVnBnbFUtdmh1cnhGYnd0R1J3VDBONU9pZDM1d2tNank1SkRTQm5WbkhhU25NZkE1VW5aYUVuc3lwZmZVRWNSakRablRZRGpQdXR3OENlWmR6MTV0d0xPX1hHU2pSaGlaWWRlNTVvbEhucTNlMFFvSTRPNFUzbnZaLTRXTE1kWWJWMTcwdXdReFMyVjVNMWlOdURfbjJ1OGw0LWhLQXRZ0gHSAUFVX3lxTE95QzM5ZTI1RWdOVGt6VjdTck94QmJDYjFicTNmcWNtdU5QdDljWk80MmVRNXEzdmF1bmFtcjJvTHJodl9NVHVXbm56MGtDazE5VDBwdUdEYXIzZmg3YzBGN29PV0RxOFR5aTRSZjRZZTVZOEFEbGY5cjdWN09YZzhWVUJkMVVPUzNsSEJKOXhoN0oyUjZDTHE0RGhPeE9CTGdhRHdDbEF1Um0xSlV4ZWhRSUY3eUhtT1pyYl95a1BWSUxKaktUTktCS001ckh3SkFhdw?oc=5"
-            }
-          ],
-          "summary": "Operation Fortress: Former Deputy Minister and Businessman Remanded in Custody With Bail Option MY.UA…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-25T23:28:39.357Z"
-        },
-        {
           "id": "513f19efd9178bea",
           "title": "Operation \"Fortress\": businessman Sokolov remanded in custody, bail set at 200 million hryvnias",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVEJzVlFidjZQbzRWXzFRNV9JVmtEeW54ekczTTcxbDlDZFUzQnowWDI2cUR5UXdEd0RXZ1BoR0k3OFhCc0pqc1Jpa25DLWt3VDJJYXFLWG1UTlQwQm5tckZQSkdfR0FOcDUyVVJkYkIzYi1wSW8wVDU4bHRJeWJwV1NVd3RrYVhqbGRuQ1dTNnpVRlptalpHSWFMS2U2bGZpQnpVVEpUZnVkc2NVcjVqOFNRcGxCUzFOT1l4UWZuUFdYeU0x?oc=5",
@@ -2639,6 +2707,40 @@
           "summary": "Operation \"Fortress\": businessman Sokolov remanded in custody, bail set at 200 million hryvnias Цензор.НЕТ…",
           "status": "ONGOING",
           "first_seen": "2026-12-25T12:01:11.427Z"
+        },
+        {
+          "id": "73b87dbc1e0d0e16",
+          "title": "'The Iliad by Fortress' begins piling work in Bashundhara",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkl3ZmhNUWlMQ0wySlpTNTdjY3VLb0w1QVkxUWVXWXZVdVhZOEp5U2JydExtRnY3WG56cEFUcHJjVkRBUmkxU3U5dnZZbER1VFNmVVByWDBtWjZEUW1zMUowVHNBa244UWRyclByZE81UEJKYnZPQzdYZXR3SVNPQXZoWjlSbjZUUDU2VmlkNm5BMGFmQ1RtQVZoV0Q?oc=5",
+          "source": "The Business Standard",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-25T17:52:14.000Z",
+          "snippet": "'The Iliad by Fortress' begins piling work in Bashundhara The Business Standard",
+          "score": 21,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "c2899641594370c2",
+          "cluster_id": "84e5762cbf24",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Business Standard",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkl3ZmhNUWlMQ0wySlpTNTdjY3VLb0w1QVkxUWVXWXZVdVhZOEp5U2JydExtRnY3WG56cEFUcHJjVkRBUmkxU3U5dnZZbER1VFNmVVByWDBtWjZEUW1zMUowVHNBa244UWRyclByZE81UEJKYnZPQzdYZXR3SVNPQXZoWjlSbjZUUDU2VmlkNm5BMGFmQ1RtQVZoV0Q?oc=5"
+            }
+          ],
+          "summary": "'The Iliad by Fortress' begins piling work in Bashundhara The Business Standard…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-19T16:36:41.845Z"
         },
         {
           "id": "025ac5d12b804aff",
@@ -2675,108 +2777,6 @@
           "first_seen": "2026-12-25T12:01:11.427Z"
         },
         {
-          "id": "04a8deb1901bf3cf",
-          "title": "Billions for energy protection and a fight over kickbacks: new names in the Fortress case",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNekptSUt4SWYtZm9weFNtZUozYmtNSTNpQ055TXRpejd1N2RHVE1VRWpmdl8tZmtnRTY1SkJoZEp0cVlGNUt6bHdBVmhWZW4xNGJVQ3ZUZERPWjI0RzQzR3JKS2dmRm1HdDZNU1g2VEJra29odEFwX1dldG9uM0hZY0pRemo2ajNPdWl4VS1ER003V2hFMkU4SVk3XzBWcm5rTFE5QXprTzNCQ3BOR0l2aU8wX2Jmc1V4?oc=5",
-          "source": "Spilno",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-25T08:00:00.000Z",
-          "snippet": "Billions for energy protection and a fight over kickbacks: new names in the Fortress case Spilno",
-          "score": 21,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "dccabed448fd2833",
-          "cluster_id": "549c9b29e580",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Spilno",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNekptSUt4SWYtZm9weFNtZUozYmtNSTNpQ055TXRpejd1N2RHVE1VRWpmdl8tZmtnRTY1SkJoZEp0cVlGNUt6bHdBVmhWZW4xNGJVQ3ZUZERPWjI0RzQzR3JKS2dmRm1HdDZNU1g2VEJra29odEFwX1dldG9uM0hZY0pRemo2ajNPdWl4VS1ER003V2hFMkU4SVk3XzBWcm5rTFE5QXprTzNCQ3BOR0l2aU8wX2Jmc1V4?oc=5"
-            }
-          ],
-          "summary": "Billions for energy protection and a fight over kickbacks: new names in the Fortress case Spilno…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-25T23:28:39.357Z"
-        },
-        {
-          "id": "9168c238f0559b9d",
-          "title": "Operation Fortress: Court Orders Arrest of Former Deputy Minister Oliinyk with Bail Set at 80 million hryvnia",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVndtUGxWQURCM0ZuNlVocHczdVg4MVpyazh6c28tMDMwU09BUjNHU0xha3hNbVRidmlXckJ4bVAzRGRpX0dkY2JWM2tPa2dyaFV5dm1fVVN5UzlkanZibDYzTktueWJuLWF2RElvRHRWSWZMaGJBT2c3WjdWbWxnSU1jWHNDMHlKMlNfeFdMTkJRZVc2SkJ1MzhSR2c2UERlSWN0Si1wXzNubHBPSk1ReTVIMlQxWVB4UlE?oc=5",
-          "source": "UA.NEWS",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-24T18:32:31.000Z",
-          "snippet": "Operation Fortress: Court Orders Arrest of Former Deputy Minister Oliinyk with Bail Set at 80 million hryvnia UA.NEWS",
-          "score": 21,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "0ce5ba1c1964f2d2",
-          "cluster_id": "091476bf60af",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "UA.NEWS",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVndtUGxWQURCM0ZuNlVocHczdVg4MVpyazh6c28tMDMwU09BUjNHU0xha3hNbVRidmlXckJ4bVAzRGRpX0dkY2JWM2tPa2dyaFV5dm1fVVN5UzlkanZibDYzTktueWJuLWF2RElvRHRWSWZMaGJBT2c3WjdWbWxnSU1jWHNDMHlKMlNfeFdMTkJRZVc2SkJ1MzhSR2c2UERlSWN0Si1wXzNubHBPSk1ReTVIMlQxWVB4UlE?oc=5"
-            }
-          ],
-          "summary": "Operation Fortress: Court Orders Arrest of Former Deputy Minister Oliinyk with Bail Set at 80 million hryvnia UA.NEWS…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-24T23:30:35.149Z"
-        },
-        {
-          "id": "62be42b41deb1280",
-          "title": "Six arrested on suspicion of fraud in ticket collection for Kotor Fortress, almost 150.000 euros seized",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc2ZkaFAtd25kZHBWX2doc2g2QUlKcnpYV1VmRGVLT0pmWWxhM2NTTTN5WTJ4UUhJd2FEdTRGTjBGcUt2OXQ0VmxoTV9ESHVYLVNUXzc0WHhmREZOWnFpSTlGY3RSaXNWT04tdjZKa2dhcXVBbXdHREc5UEZ3OUw5d2U0dGwxOXFzMmF0X0RVWTItamNVSmdMMlNHLWhVVHNoOUZQcHJibDVocEJHWk4zQl9jVkpoMU5MdGlKTWJPbGN0azlvZnFVSTVoWjVvbVJUWjBmbEpGZEwyNkxVTGNlMlN1SkhQclVPdnfSAdABQVVfeXFMTzl6OWwydHlNYXhrNUFlMEFFOUVjUzZJWGJFbjNPTGdFa2tEdjhmQU1NSzIwOE82eXMzakJaakdIVVBUM1Q1eGMtRHp6YWE0eFI1dkk1V1ZsN0J1N0dMWklPLU5NUExmY0FwaHJoYVBxNGNCWEpCa3BmSi16MmZzYWdJTVVWaVZoVHFLV0lTVTZTSnhlWDRLdFBobC1mYnRiT2lNSmJDQW4xWVpwTHRCRHA3ajU4NG5fd2lyRjExU0JpLVFsdThqUy14NTg5ekNtSA?oc=5",
-          "source": "vijesti.me",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-24T18:00:33.000Z",
-          "snippet": "Six arrested on suspicion of fraud in ticket collection for Kotor Fortress, almost 150.000 euros seized vijesti.me",
-          "score": 21,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "a5049d58200b7b79",
-          "cluster_id": "96cdbd55f12b",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "vijesti.me",
-              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc2ZkaFAtd25kZHBWX2doc2g2QUlKcnpYV1VmRGVLT0pmWWxhM2NTTTN5WTJ4UUhJd2FEdTRGTjBGcUt2OXQ0VmxoTV9ESHVYLVNUXzc0WHhmREZOWnFpSTlGY3RSaXNWT04tdjZKa2dhcXVBbXdHREc5UEZ3OUw5d2U0dGwxOXFzMmF0X0RVWTItamNVSmdMMlNHLWhVVHNoOUZQcHJibDVocEJHWk4zQl9jVkpoMU5MdGlKTWJPbGN0azlvZnFVSTVoWjVvbVJUWjBmbEpGZEwyNkxVTGNlMlN1SkhQclVPdnfSAdABQVVfeXFMTzl6OWwydHlNYXhrNUFlMEFFOUVjUzZJWGJFbjNPTGdFa2tEdjhmQU1NSzIwOE82eXMzakJaakdIVVBUM1Q1eGMtRHp6YWE0eFI1dkk1V1ZsN0J1N0dMWklPLU5NUExmY0FwaHJoYVBxNGNCWEpCa3BmSi16MmZzYWdJTVVWaVZoVHFLV0lTVTZTSnhlWDRLdFBobC1mYnRiT2lNSmJDQW4xWVpwTHRCRHA3ajU4NG5fd2lyRjExU0JpLVFsdThqUy14NTg5ekNtSA?oc=5"
-            }
-          ],
-          "summary": "Six arrested on suspicion of fraud in ticket collection for Kotor Fortress, almost 150.000 euros seized vijesti.me…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-24T23:30:35.149Z"
-        },
-        {
           "id": "5059449f2a900c57",
           "title": "Leeds fans' Christmas list - Daniel Farke makes key signing and maintain Elland Road fortress",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORzdkbEljMjE2ZHNXYVF5Y3puS1pjWmM0VTFJYkZfLWtzNGRhV1pDN1NhRGpBTnppcVFrME9UMFQyWVZrNk5qWTJwNTJBUW9aNFNzcWFvWGVNMG5FdC0zZmJkdHI3YjR5S1VaNTFuc1VDazVHWXdwcmJKY21aNW1RbkpTaUtxeV9EME5NYXU0STFGTUVlcW16dzdzOHRSNGxyTXpPYUJ4SFRyTjFNclQ0UTZvVEVjR0hvSDNOUXJR?oc=5",
@@ -2809,6 +2809,40 @@
           "summary": "Leeds fans' Christmas list - Daniel Farke makes key signing and maintain Elland Road fortress MOT Leeds News…",
           "status": "ONGOING",
           "first_seen": "2026-12-26T11:32:47.097Z"
+        },
+        {
+          "id": "9da0964c5e267b64",
+          "title": "The United Arab Emirates Union Fortress 11 Demonstrations Most people spend years looking for the truth in plain sight. #CaughtOnCamera #TrueCrimeStories",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSUZOWnFhRWs0Z3hINkZIUVdPdzN4dnpOUjUybVlVM3ZhVUVNS2MxbGkzd0l5cUxZOVh6U3VKbnllMWNQVVhOM0t4emlVeDJSUDBnazdDUjNGaGVHdWhSUEJFbTRORUJ4bFUwdm1TZFJ1NFJTVTlLZEVnUWdtWXR4UnY1UzRMSnBvaFRSS3Nhd0RVNjJyTlIxV29nR0Z2Skp4SEw1MXBtN0FzNGZxQTBqc0JrVTI2MHdjR21RYmZHc1g0amNRVlFlNHVwUExZck5RWlFoWDh3ZnY2enQxZ3pQREdzUW1ySkF4R01uSlV1NlFodTJfbFEwZEhGNVZBM19PWF9GRFVUSjhsNUpvTnBCY2trSjFkYV8wcFJadkkwMFM4bzh2OWI5eklOV2tfNTBzeWZWZUgyMGVieDlR?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-25T21:27:54.000Z",
+          "snippet": "The United Arab Emirates Union Fortress 11 Demonstrations Most people spend years looking for the truth in plain sight. #CaughtOnCamera #TrueCrimeStories NewsBreak: Local News & Alerts",
+          "score": 21,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "4e7611b943e8e614",
+          "cluster_id": "61bdeeb4b997",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "NewsBreak: Local News & Alerts",
+              "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSUZOWnFhRWs0Z3hINkZIUVdPdzN4dnpOUjUybVlVM3ZhVUVNS2MxbGkzd0l5cUxZOVh6U3VKbnllMWNQVVhOM0t4emlVeDJSUDBnazdDUjNGaGVHdWhSUEJFbTRORUJ4bFUwdm1TZFJ1NFJTVTlLZEVnUWdtWXR4UnY1UzRMSnBvaFRSS3Nhd0RVNjJyTlIxV29nR0Z2Skp4SEw1MXBtN0FzNGZxQTBqc0JrVTI2MHdjR21RYmZHc1g0amNRVlFlNHVwUExZck5RWlFoWDh3ZnY2enQxZ3pQREdzUW1ySkF4R01uSlV1NlFodTJfbFEwZEhGNVZBM19PWF9GRFVUSjhsNUpvTnBCY2trSjFkYV8wcFJadkkwMFM4bzh2OWI5eklOV2tfNTBzeWZWZUgyMGVieDlR?oc=5"
+            }
+          ],
+          "summary": "The United Arab Emirates Union Fortress 11 Demonstrations Most people spend years looking for the truth in plain sight.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T11:40:38.739Z"
         },
         {
           "id": "92324e8887f23036",
@@ -2845,6 +2879,68 @@
           "first_seen": "2026-12-26T11:32:47.097Z"
         },
         {
+          "id": "083778689c7bdf64",
+          "title": "Woman with respiratory issues near Fortress Drive, Chapin SC",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHoxNlhCMTJzcjRVNm1PZ1pEZ3lXZHB1V2xCTmhqYXpTWWVUTzJTMS1aQ2JOemh5M1lBQWhkRmVmcXlqejJHZGE2LVZaODdZcHdBYktUTjJTQU1LZHFOd1FaNWJEUWRKeTE3Qy0tcmw3V3l1VE1QOUFVMEkwdzlJdXJ4RzQyb25PRzNvQzJBdFlOVzFxR2sweHhNTkhkYUFEUHY3WGxNR1BhODdockFBdkhRNzYtOGFS?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-25T04:19:48.000Z",
+          "snippet": "Woman with respiratory issues near Fortress Drive, Chapin SC NewsBreak: Local News & Alerts",
+          "score": 21,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "3328f26ef2e4218f",
+          "cluster_id": "e55ecc11f879",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "NewsBreak: Local News & Alerts",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHoxNlhCMTJzcjRVNm1PZ1pEZ3lXZHB1V2xCTmhqYXpTWWVUTzJTMS1aQ2JOemh5M1lBQWhkRmVmcXlqejJHZGE2LVZaODdZcHdBYktUTjJTQU1LZHFOd1FaNWJEUWRKeTE3Qy0tcmw3V3l1VE1QOUFVMEkwdzlJdXJ4RzQyb25PRzNvQzJBdFlOVzFxR2sweHhNTkhkYUFEUHY3WGxNR1BhODdockFBdkhRNzYtOGFS?oc=5"
+            }
+          ],
+          "summary": "Woman with respiratory issues near Fortress Drive, Chapin SC NewsBreak: Local News & Alerts…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T11:40:38.739Z"
+        },
+        {
+          "id": "89745379b08aeaa0",
+          "title": "French Interest-Only Mortgage Due and the Bank Says You Are Too Late to Sue: Contest the Debt and Claim Compensation",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHBHNGNrSEFHbF9rbXFTZjVXOF94dTRiOVhhX0lIMVdlSmVRUGFVUU5TWnhNMkFEOWF4V2tadDFmMjVBSnVURml6SGRuUjJvUGduTnJZc0dic3o5a2xQRWp5TDFvaWliTDJFZHBJamxpa1dKcWN4NXVzQzgtamtBU1pIb3NQMWZZcmhKdVpTY2huVmhqN1J3cGliTHVRc3pLQjRjTkxTdmRULXMtTlBxQkdDbndNVzh0SWI3SG15aEJZZXZNTlJubE1R?oc=5",
+          "source": "Reda KOHEN",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-26T18:37:00.000Z",
+          "snippet": "French Interest-Only Mortgage Due and the Bank Says You Are Too Late to Sue: Contest the Debt and Claim Compensation Reda KOHEN",
+          "score": 18.3,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "4498d7ec33e42f16",
+          "cluster_id": "8cf26db74e47",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reda KOHEN",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHBHNGNrSEFHbF9rbXFTZjVXOF94dTRiOVhhX0lIMVdlSmVRUGFVUU5TWnhNMkFEOWF4V2tadDFmMjVBSnVURml6SGRuUjJvUGduTnJZc0dic3o5a2xQRWp5TDFvaWliTDJFZHBJamxpa1dKcWN4NXVzQzgtamtBU1pIb3NQMWZZcmhKdVpTY2huVmhqN1J3cGliTHVRc3pLQjRjTkxTdmRULXMtTlBxQkdDbndNVzh0SWI3SG15aEJZZXZNTlJubE1R?oc=5"
+            }
+          ],
+          "summary": "French Interest-Only Mortgage Due and the Bank Says You Are Too Late to Sue: Contest the Debt and Claim Compensation Reda KOHEN…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T17:14:23.609Z"
+        },
+        {
           "id": "b0d5c5afd3ec844a",
           "title": "Perella Weinberg - Independent Investment Banking",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZRVRpMHdCYTNBMWNQRzc0LUpZanZYZFozdlVOSlFudTV1VUpHUC0yaGpwZTRiTEpEX0psb09WMk9GQ3lYQ2NLWnBBaEg?oc=5",
@@ -2855,7 +2951,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-27T05:05:52.000Z",
           "snippet": "Perella Weinberg - Independent Investment Banking yespress.io",
-          "score": 19.1,
+          "score": 18.1,
           "flags": [],
           "tone": "neutral",
           "content_hash": "27bc63759e5dcc11",
@@ -2873,33 +2969,6 @@
           "first_seen": "2026-12-27T11:40:38.739Z"
         },
         {
-          "id": "89745379b08aeaa0",
-          "title": "French Interest-Only Mortgage Due and the Bank Says You Are Too Late to Sue: Contest the Debt and Claim Compensation",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHBHNGNrSEFHbF9rbXFTZjVXOF94dTRiOVhhX0lIMVdlSmVRUGFVUU5TWnhNMkFEOWF4V2tadDFmMjVBSnVURml6SGRuUjJvUGduTnJZc0dic3o5a2xQRWp5TDFvaWliTDJFZHBJamxpa1dKcWN4NXVzQzgtamtBU1pIb3NQMWZZcmhKdVpTY2huVmhqN1J3cGliTHVRc3pLQjRjTkxTdmRULXMtTlBxQkdDbndNVzh0SWI3SG15aEJZZXZNTlJubE1R?oc=5",
-          "source": "Reda KOHEN",
-          "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
-          "feedWeight": 8,
-          "published_at": "2026-12-26T18:37:00.000Z",
-          "snippet": "French Interest-Only Mortgage Due and the Bank Says You Are Too Late to Sue: Contest the Debt and Claim Compensation Reda KOHEN",
-          "score": 18.8,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "4498d7ec33e42f16",
-          "cluster_id": "8cf26db74e47",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Reda KOHEN",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHBHNGNrSEFHbF9rbXFTZjVXOF94dTRiOVhhX0lIMVdlSmVRUGFVUU5TWnhNMkFEOWF4V2tadDFmMjVBSnVURml6SGRuUjJvUGduTnJZc0dic3o5a2xQRWp5TDFvaWliTDJFZHBJamxpa1dKcWN4NXVzQzgtamtBU1pIb3NQMWZZcmhKdVpTY2huVmhqN1J3cGliTHVRc3pLQjRjTkxTdmRULXMtTlBxQkdDbndNVzh0SWI3SG15aEJZZXZNTlJubE1R?oc=5"
-            }
-          ],
-          "summary": "French Interest-Only Mortgage Due and the Bank Says You Are Too Late to Sue: Contest the Debt and Claim Compensation Reda KOHEN…",
-          "status": "NEW"
-        },
-        {
           "id": "d82418ad99b0d64d",
           "title": "Co-working firms lease record 17.9 million sq ft office space in 2026: Colliers",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRTJQMDEyNkN5eFhWd3lHeXJZUVRtYUZlZkxEQ3Z1MkRlTFE3Zkk5MVJsZTI2NHJWOHlVTDQ3bk1nZHZxQTlvTmxrT0JLYnh3UTVlMmV6VEpiZWhtMkRjX3B6ZWZzTnJaQ0VJLVM3QU4yUzd0UW9BY1RPQU91cEhtUm9QSkUxcVVvNS03NzdVSFRZcmRzMDVDSVFLXzFwN19lZjJLdHFMLXZCVmRWUjFvOdIBvgFBVV95cUxOUEJuRDVhOFhPaG9XRFJPNVNXVmI0RGdpTDdLUTdQbExTS2lKWkE5bl81SElkNGtvYnd6UG42a2xHWVRKYmxseF9ubzczLUowRHpLRXFweERrNmNFMkJ5aVgyZTRVYjhzcW1nN0M3UE1pYnZYeWJZdmE2Wjl0bXVEXzVTN1lIQUtiX1J4aFJ6VmNOOWRQQlNuMGgwN3hIaGZ5eUdHVlVBTDFEd01QajZ0VTl0eVVTLVIxWkFkbXBn?oc=5",
@@ -2910,7 +2979,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-26T15:07:52.000Z",
           "snippet": "Co-working firms lease record 17.9 million sq ft office space in 2026: Colliers The Pioneer",
-          "score": 18.3,
+          "score": 17.9,
           "flags": [],
           "tone": "neutral",
           "content_hash": "3b1ffde7ac8c3902",
@@ -2926,33 +2995,6 @@
           "summary": "Co-working firms lease record 17.9 million sq ft office space in 2026: Colliers The Pioneer…",
           "status": "ONGOING",
           "first_seen": "2026-12-26T16:44:46.399Z"
-        },
-        {
-          "id": "b5e436e0153adfa2",
-          "title": "Lineage Classic's 28th Siege War ends with three castle sweeps",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzN0TDE2VXVweFlCTkhKMGNKWTYyUWdodkloZWJ1VkdJZTE5S01OcEVCcFNxcXlRanFTaV9CcWpwZXk0VGk3YjRNTXU3QmNaU1psN25uRVc1RWlodzdBczNNV3dKTU94N2NxNzAwSVN3bG45R1lmeWx0MUFFUFVOY0p1ZW5ESVVlcDY4czRkd1M5THlRUTZ4ejJhcU53Q1piVDlMYzZGMA?oc=5",
-          "source": "Inven Global",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-27T14:46:09.000Z",
-          "snippet": "Lineage Classic's 28th Siege War ends with three castle sweeps Inven Global",
-          "score": 18,
-          "flags": [],
-          "tone": "neutral",
-          "content_hash": "18d8ac8618f7dcc6",
-          "cluster_id": "3719b1f65552",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Inven Global",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzN0TDE2VXVweFlCTkhKMGNKWTYyUWdodkloZWJ1VkdJZTE5S01OcEVCcFNxcXlRanFTaV9CcWpwZXk0VGk3YjRNTXU3QmNaU1psN25uRVc1RWlodzdBczNNV3dKTU94N2NxNzAwSVN3bG45R1lmeWx0MUFFUFVOY0p1ZW5ESVVlcDY4czRkd1M5THlRUTZ4ejJhcU53Q1piVDlMYzZGMA?oc=5"
-            }
-          ],
-          "summary": "Lineage Classic's 28th Siege War ends with three castle sweeps Inven Global…",
-          "status": "NEW"
         }
       ]
     }
@@ -3077,12 +3119,12 @@
       "label": "GBP/ZAR",
       "symbol": "GBPZAR=X",
       "group": "fx",
-      "price": 22.6669,
+      "price": 22.6459,
       "prevClose": 22.6686,
-      "change": -0.0017000000000031434,
-      "pct": -0.01,
+      "change": -0.022700000000000387,
+      "pct": -0.1,
       "currency": "ZAR",
-      "asof": "2026-12-27T16:40:45.000Z",
+      "asof": "2026-12-27T21:13:45.000Z",
       "ok": true
     },
     {
@@ -3090,12 +3132,12 @@
       "label": "USD/ZAR",
       "symbol": "USDZAR=X",
       "group": "fx",
-      "price": 17.7335,
+      "price": 17.7337,
       "prevClose": 17.7595,
-      "change": -0.0259999999999998,
+      "change": -0.025800000000000267,
       "pct": -0.15,
       "currency": "ZAR",
-      "asof": "2026-12-27T16:12:10.000Z",
+      "asof": "2026-12-27T21:00:30.000Z",
       "ok": true
     },
     {
@@ -3142,41 +3184,62 @@
       "label": "Bitcoin",
       "symbol": "BTC-USD",
       "group": "crypto",
-      "price": 49873.49,
+      "price": 49800,
       "prevClose": 46998.785,
-      "change": 2874.7049999999945,
-      "pct": 6.12,
+      "change": 2801.2149999999965,
+      "pct": 5.96,
       "currency": "USD",
-      "asof": "2026-12-27T17:14:22.000Z",
+      "asof": "2026-12-27T21:14:36.000Z",
       "ok": true
     }
   ],
   "whatMattersToMe": {
     "top5": [
       {
-        "title": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool",
-        "summary": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool Goal.com…",
-        "source": "Goal.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlNVUWo5cVE0cHVKcG5Kakduc0JVN1prTnFScGxGYkFDUmRIWUxSM3hfbjdlSlZYUjN3X1huUnZBaGZLUlNuWFZFOGZEWnhTbFBMWmZmSWRIS29TOUdUYU9PM3JXWTc1dkJQMU9YbHVodGlYbnlhRlcxanhyT3RsSFZRakVVX3RVTTI4Rl9pTWI1SmhmZGp1Qw?oc=5",
-        "tone": "positive",
+        "title": "AI debt insurance cost surges to record level",
+        "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks…",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+        "tone": "negative",
         "flags": [
           {
-            "id": "reit",
-            "label": "REIT UPDATE",
-            "tone": "neutral"
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
           }
         ],
         "status": "NEW",
-        "section": "realestate",
-        "published_at": "2026-12-27T14:42:03.000Z",
-        "score": 30,
+        "section": "uk",
+        "published_at": "2026-12-27T17:00:00.000Z",
+        "score": 36.9,
+        "also_in": [
+          "Financial Times"
+        ]
+      },
+      {
+        "title": "US builds up military presence near Cuba as speculation of strike mounts",
+        "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises…",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+        "tone": "negative",
+        "flags": [
+          {
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
+          }
+        ],
+        "status": "NEW",
+        "section": "uk",
+        "published_at": "2026-12-27T20:13:52.000Z",
+        "score": 33,
         "also_in": []
       },
       {
-        "title": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons",
-        "summary": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons games.gg…",
-        "source": "games.gg",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmxoZXM2eU5uOEV6dUJ3cHlubjhteHFsMWtKbFpOaVpWU0ZkblBNMWpKTVMxbDRqc3g3WGJiM28yWVAxSkpNUEhwclBERUF6MDNQYWx0LXFBNlhUbjFfeU5iUVF4NkFwSURqWENiTWN3aGRJc0QtVl9lN1Jqb2tFMFJ0X1RTV09VLXk0Tm9fUFNGc0pBRXJTUXMyWEJndw?oc=5",
+        "title": "Antiquities Authority condemns Saudi airstrikes on historic Moaymira Fortress in Taiz",
+        "summary": "Antiquities Authority condemns Saudi airstrikes on historic Moaymira Fortress in Taiz وكالة سبأ…",
+        "source": "وكالة سبأ",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oZlVJX091dmdibWNvQTNCYklkd2xxUEdaczE5bGhRejRlRjRWcFBhWGw3UzhqdVFDb2xfenVsd0plTzRtei1JRUhKbmxTczA?oc=5",
         "tone": "neutral",
         "flags": [
           {
@@ -3187,7 +3250,7 @@
         ],
         "status": "NEW",
         "section": "realestate",
-        "published_at": "2026-12-27T15:58:08.000Z",
+        "published_at": "2026-12-27T20:42:43.000Z",
         "score": 30,
         "also_in": []
       },
@@ -3207,14 +3270,14 @@
         "status": "ONGOING",
         "section": "realestate",
         "published_at": "2026-12-26T19:51:29.000Z",
-        "score": 29,
+        "score": 28.4,
         "also_in": []
       },
       {
-        "title": "Judiciary As Last Fortress Of Democracy: Who Guards The Guardians? (2)",
-        "summary": "Judiciary As Last Fortress Of Democracy: Who Guards The Guardians?…",
-        "source": "New Telegraph",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT1lNbWIwNmNYWGRNNGRvMDVzNldiVDFqTmliNjlYdThITTZzUkdJQnVRX2ZKdzVSczNNalJiRTYwUHA3S191R2Y1ZE9lYWk1ZlllVG11QjJKaGdDRFJjLTZneTN6cmpfS21TdzZCWV9tUzBuR0p4VjdHeWN0Y2ttTzhrUHZSQ0ViZllPY1V3REpVTDA1eDhaTDdB?oc=5",
+        "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+        "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
         "tone": "neutral",
         "flags": [
           {
@@ -3224,56 +3287,58 @@
           }
         ],
         "status": "NEW",
-        "section": "realestate",
-        "published_at": "2026-12-27T13:05:15.000Z",
-        "score": 27.9,
-        "also_in": []
-      },
-      {
-        "title": "Hasina's Return Countdown: India-Bangladesh Border Turns Fortress, BNP-Awami Spar, Lockdown In Dhaka",
-        "summary": "Hasina's Return Countdown: India-Bangladesh Border Turns Fortress, BNP-Awami Spar, Lockdown In Dhaka The Times of India…",
-        "source": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcllVVXdoNFN3ZkF1X0hjOThibnFaekwySUpZRDNJZnhxd0ZCZlBVQlk0NjkwZzZzSFJBYVNQUlZhWGZGeFZXWWVudGpvS0dQdVA5MDdNbnRIVkkzRmJPbFlrZ0lTTFJGbjlDT2tPbW5sdHJ5MEo1OGVoeTA1eVNYQjJvSGxRTnB6Vi1mUmJXSHQzTnVISkp2QVBtckJCeXpzcDYxcnI1ZjdtNm1FNmxEN0tScVNEN1dfR2lGOERNNFo0UDRfMXdLcGdxWXlQQ2pSa01sRDh2VmFETzRyTE5rU3BJUUJUM1FCQ3J3M0VlWklGQlMxN0I2Y0tWVks0OUc0NHV2dtIBigJBVV95cUxNQ1VpejhPc2VzdERuUUt0dmVQSXppR2EzaW5ycFpPRUJxZnNzeGVPbUJXXzk5TFlrQTMtWk1vQjJTa3N3YW5mUEp5RXQ3R0t0TkxIVnFzNlJNWlZBLWlmSUdodWdZM1FxS0xVeU82MlVpdVBTVThoeUdJdGRjNzBGUUJBRVJJVEk2R1lKNHRXN2tlSXNPOWFUWHhmcVlIYjdyTFRQQTN0a2pFbUJucnA2dUJKT3JOUmtsdFRfNnFqc1llRXdWQ013RVoyWWUzNm4zV1hma01hSDZYYXg1YkxtTHpDdXhoQ0U3cXBrRU9ycTZXV1daN19Cc0FVVF9rS0VvaDdhVENqWlRQZw?oc=5",
-        "tone": "neutral",
-        "flags": [
-          {
-            "id": "reit",
-            "label": "REIT UPDATE",
-            "tone": "neutral"
-          }
-        ],
-        "status": "NEW",
-        "section": "realestate",
-        "published_at": "2026-12-27T12:53:00.000Z",
-        "score": 27.8,
+        "section": "uk",
+        "published_at": "2026-12-27T18:22:24.000Z",
+        "score": 28,
         "also_in": []
       }
     ],
     "creTop3": [
       {
-        "title": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool",
-        "summary": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool Goal.com…",
-        "source": "Goal.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlNVUWo5cVE0cHVKcG5Kakduc0JVN1prTnFScGxGYkFDUmRIWUxSM3hfbjdlSlZYUjN3X1huUnZBaGZLUlNuWFZFOGZEWnhTbFBMWmZmSWRIS29TOUdUYU9PM3JXWTc1dkJQMU9YbHVodGlYbnlhRlcxanhyT3RsSFZRakVVX3RVTTI4Rl9pTWI1SmhmZGp1Qw?oc=5",
-        "tone": "positive",
+        "title": "AI debt insurance cost surges to record level",
+        "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks…",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+        "tone": "negative",
         "flags": [
           {
-            "id": "reit",
-            "label": "REIT UPDATE",
-            "tone": "neutral"
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
           }
         ],
         "status": "NEW",
-        "section": "realestate",
-        "published_at": "2026-12-27T14:42:03.000Z",
-        "score": 30,
+        "section": "uk",
+        "published_at": "2026-12-27T17:00:00.000Z",
+        "score": 36.9,
+        "also_in": [
+          "Financial Times"
+        ]
+      },
+      {
+        "title": "US builds up military presence near Cuba as speculation of strike mounts",
+        "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises…",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+        "tone": "negative",
+        "flags": [
+          {
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
+          }
+        ],
+        "status": "NEW",
+        "section": "uk",
+        "published_at": "2026-12-27T20:13:52.000Z",
+        "score": 33,
         "also_in": []
       },
       {
-        "title": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons",
-        "summary": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons games.gg…",
-        "source": "games.gg",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmxoZXM2eU5uOEV6dUJ3cHlubjhteHFsMWtKbFpOaVpWU0ZkblBNMWpKTVMxbDRqc3g3WGJiM28yWVAxSkpNUEhwclBERUF6MDNQYWx0LXFBNlhUbjFfeU5iUVF4NkFwSURqWENiTWN3aGRJc0QtVl9lN1Jqb2tFMFJ0X1RTV09VLXk0Tm9fUFNGc0pBRXJTUXMyWEJndw?oc=5",
+        "title": "Antiquities Authority condemns Saudi airstrikes on historic Moaymira Fortress in Taiz",
+        "summary": "Antiquities Authority condemns Saudi airstrikes on historic Moaymira Fortress in Taiz وكالة سبأ…",
+        "source": "وكالة سبأ",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oZlVJX091dmdibWNvQTNCYklkd2xxUEdaczE5bGhRejRlRjRWcFBhWGw3UzhqdVFDb2xfenVsd0plTzRtei1JRUhKbmxTczA?oc=5",
         "tone": "neutral",
         "flags": [
           {
@@ -3284,33 +3349,14 @@
         ],
         "status": "NEW",
         "section": "realestate",
-        "published_at": "2026-12-27T15:58:08.000Z",
+        "published_at": "2026-12-27T20:42:43.000Z",
         "score": 30,
-        "also_in": []
-      },
-      {
-        "title": "Fortress Value Acquisition Corp. V Market Cap – NASDAQ:FVAV",
-        "summary": "Fortress Value Acquisition Corp. V Market Cap – NASDAQ:FVAV TradingView…",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41LXI4dzMxUl9aSVppdUdlRTRfeVhDdG9JWGdkdnJlZUVZTzZnQWZYblBNejJkaTU2ckdWOWFsT29oM0tTY2VKeDJObzhFX1l2QXozWmhjV0JNMEwtTHVoWE12U1lING1nRnRhWnkzWHZhQ1BtbXhGX0JR?oc=5",
-        "tone": "neutral",
-        "flags": [
-          {
-            "id": "reit",
-            "label": "REIT UPDATE",
-            "tone": "neutral"
-          }
-        ],
-        "status": "ONGOING",
-        "section": "realestate",
-        "published_at": "2026-12-26T19:51:29.000Z",
-        "score": 29,
         "also_in": []
       }
     ],
     "implications": [
       "US 10y treasury at 5.028 sets the global rate backdrop influencing cross-border capital into London offices.",
-      "4 refinancing/distress item(s) flagged today — watch for read-across to debt availability and office valuations.",
+      "6 refinancing/distress item(s) flagged today — watch for read-across to debt availability and office valuations.",
       "1 sizeable transaction(s) flagged (£20m+) — pricing evidence for the investment market.",
       "FTSE 100 up 3.22% — broad risk sentiment proxy for listed property.",
       "GBP/USD at 1.2796 affects overseas-buyer appetite for London assets."
@@ -3319,13 +3365,49 @@
   },
   "changes": {
     "previousId": "2026-12-27-midday",
-    "addedCount": 31,
-    "carriedCount": 59,
+    "addedCount": 34,
+    "carriedCount": 56,
     "newHeadlines": [
       {
-        "title": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool",
-        "source": "Goal.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlNVUWo5cVE0cHVKcG5Kakduc0JVN1prTnFScGxGYkFDUmRIWUxSM3hfbjdlSlZYUjN3X1huUnZBaGZLUlNuWFZFOGZEWnhTbFBMWmZmSWRIS29TOUdUYU9PM3JXWTc1dkJQMU9YbHVodGlYbnlhRlcxanhyT3RsSFZRakVVX3RVTTI4Rl9pTWI1SmhmZGp1Qw?oc=5",
+        "title": "AI debt insurance cost surges to record level",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+        "flags": [
+          {
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
+          }
+        ]
+      },
+      {
+        "title": "US builds up military presence near Cuba as speculation of strike mounts",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+        "flags": [
+          {
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
+          }
+        ]
+      },
+      {
+        "title": "Antiquities Authority condemns Saudi airstrikes on historic Moaymira Fortress in Taiz",
+        "source": "وكالة سبأ",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oZlVJX091dmdibWNvQTNCYklkd2xxUEdaczE5bGhRejRlRjRWcFBhWGw3UzhqdVFDb2xfenVsd0plTzRtei1JRUhKbmxTczA?oc=5",
+        "flags": [
+          {
+            "id": "reit",
+            "label": "REIT UPDATE",
+            "tone": "neutral"
+          }
+        ]
+      },
+      {
+        "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
         "flags": [
           {
             "id": "reit",
@@ -3338,6 +3420,18 @@
         "title": "Team Fortress 2 Festivizer: How to Get It and 38 New Weapons",
         "source": "games.gg",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTmxoZXM2eU5uOEV6dUJ3cHlubjhteHFsMWtKbFpOaVpWU0ZkblBNMWpKTVMxbDRqc3g3WGJiM28yWVAxSkpNUEhwclBERUF6MDNQYWx0LXFBNlhUbjFfeU5iUVF4NkFwSURqWENiTWN3aGRJc0QtVl9lN1Jqb2tFMFJ0X1RTV09VLXk0Tm9fUFNGc0pBRXJTUXMyWEJndw?oc=5",
+        "flags": [
+          {
+            "id": "reit",
+            "label": "REIT UPDATE",
+            "tone": "neutral"
+          }
+        ]
+      },
+      {
+        "title": "Sorba Thomas hails Hull City 'fortress' after inspiring spirited comeback draw against Liverpool",
+        "source": "Goal.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2paTHhvdGktdHJjV1FaT0gxRXVWOWp3SS13N2t6ZVBMcE5mb2JLak4xQ1dHelg4MDVteUtyc2ozbWVtb28zSTBuTW13N2RXUHZGckRIakM3b3dmNXFpbzNTdXBCcjFSTlBIZ0pJZ0xkOS1NTXhYNThOcVc3RFpPZGJ0UDdxdXNoSGVNVkhISS1LTElu?oc=5",
         "flags": [
           {
             "id": "reit",
@@ -3369,84 +3463,46 @@
             "tone": "neutral"
           }
         ]
-      },
-      {
-        "title": "Berkshire at $580: Abel's First Year Built a Fortress, Not a Bargain",
-        "source": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VVlhyaW0yM3ZKaFE2U0xwTkJudS1DLVJROFVibTNIUkgwQXM3aXpxR2ctUmRIcnA4TnFscENQazljMkp2NC1iZmg3NmNDN1ZsYTFVNGNGTGl2RHM?oc=5",
-        "flags": [
-          {
-            "id": "reit",
-            "label": "REIT UPDATE",
-            "tone": "neutral"
-          }
-        ]
-      },
-      {
-        "title": "JSW Combat wants to redefine SUVs in India. It has the looks and the technology",
-        "source": "ThePrint",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnc1ZkNsSjVjQU9tNS1rM29KdDh6alo2aDlhWFdRM3ZDR3oyTVVUOXdvaHl6VjF1QzBsdWJUbWM2Y1V3eHFUZWduT0F1MjB0dXRLSHM3anE1N2FlYS1Wb24wQTFodnZielVNZkV6Q1NhcGpUTWYweERCYzRmdFdQcUlQRzJNeS1kS0tQdUotWm1wd2dV0gGaAUFVX3lxTFBaZ0dTdEhJMlR4Y0o1RmJwUGR5cHhLT2lhOWNjeTNLY281eGJReEhqclBCb2tGT3NSVng3bDJYWnZQdkdmYmotLU95cU90UjdRd3RpR3ZIQi01czEyMG9ZOVNvRTZTWjRacG9MWmVxX05RVXpUdEZsUE5HRHNGN1otc3dXdGV6U2wzUUdKMENZakkyYmlrVXFZcFE?oc=5",
-        "flags": [
-          {
-            "id": "reit",
-            "label": "REIT UPDATE",
-            "tone": "neutral"
-          }
-        ]
-      },
-      {
-        "title": "WSJ Admits: Trump’s Migration Policies Cut Rents for Younger Americans",
-        "source": "Breitbart",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFRxMWdNVENLeDJtUTUzUVBTalBVcHVUZE1FNHlsdTVtN0RnT24xR1p6Sno4SHRVREhwdW9VbkVGZmF4RzN2RHUtay1mLVZXYlFsS25oWEJUODVBQm9iSURpbGd1MTBnay1fa1hJZDZPN21zUjVicm51OXNKS1hwLUY0NU0weF91T3FjMkdNdHdHZTRJelRxZkNCYm56cXVWSEk1SnlLd18ybjdzdVBV?oc=5",
-        "flags": [
-          {
-            "id": "reit",
-            "label": "REIT UPDATE",
-            "tone": "neutral"
-          }
-        ]
-      },
-      {
-        "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-        "source": "Financial Times",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUpLdnJCbm5kWEJpWnJzTGkzcHR5eERZclVhYndhc2NNSmxzOVRqYnFyQ2IzYnFVcHN1RlA1MzRteVR4SUcyZlpUd3BaMVZDWnlrRl95X1NTTUJYSjREbGVxU0lPZThoeVFWSnYyRGV0UFIwdGR5eHlJbjkyUkJMU29VVzY?oc=5",
-        "flags": []
       }
     ]
   },
   "allStoryIds": [
-    "767f29f4504a6277",
-    "e7e9dc3e5123e255",
+    "bc773dc41f84b5c4",
+    "d5b01f691aede892",
+    "b4af6e2ae6373ecf",
     "2d90a82b8b902813",
+    "f4f3d9554476faee",
+    "e7e9dc3e5123e255",
+    "a17ef38d39178e26",
     "a715831b2d2b0b67",
     "5f868d43d6e13f99",
     "97dbbf1a32d6eb91",
-    "9f13655f74cd3304",
+    "ca7de028143f07fc",
     "4c4e99ebcb12601f",
+    "9f13655f74cd3304",
     "0587d0cf240f7bfe",
     "6bdb1d16d97e8223",
+    "f57b2aa9bf0433d6",
+    "d1a2fb1b9365f7e1",
+    "c84f56afad15c206",
     "95f74814eefa2e21",
-    "ca7de028143f07fc",
     "fac06ea251821678",
     "1697a75a75fc8c1e",
     "d4b45f5665488737",
-    "d1a2fb1b9365f7e1",
-    "c84f56afad15c206",
     "8dadbad7b7308e15",
+    "f52598c0398c801d",
     "c4fd8b6e672ee7e3",
-    "f31088a900308071",
-    "e45f59780d2097bf",
     "acb23f855a4374da",
+    "f31088a900308071",
     "b4a1dcf168516d2f",
-    "9be90429680927ed",
+    "cbb2afee3b2d9403",
+    "c34e032ba93447df",
+    "914aae2a3db9cf4a",
     "887f8c0e20ec38e2",
+    "e45f59780d2097bf",
+    "9be90429680927ed",
     "3cbf3a44b87449d5",
     "21468d88ecd66915",
-    "10d90f13236b2ed6",
-    "6dba81c84bf4ce03",
-    "7d325a767df1f470",
-    "0be70ac0fac73b48",
-    "538f00c060f88ba5",
     "588d3a29a5083e90",
     "6b9b56d5bfa385b8",
     "86408fa66cc1e467",
@@ -3455,55 +3511,51 @@
     "50c4336563f5bffc",
     "2c08b949f2a3b029",
     "1d26779745d3f752",
+    "7d325a767df1f470",
     "f973eef3d491a1e2",
-    "5ebc78898cf8ad70",
-    "ce0301cbcef7d148",
-    "7377f28e7779d48b",
     "443a30a47eb31d39",
+    "10d90f13236b2ed6",
+    "6dba81c84bf4ce03",
+    "0be70ac0fac73b48",
+    "538f00c060f88ba5",
+    "7377f28e7779d48b",
     "04bb98318988a7d1",
     "fda4d28a0fe65cdd",
-    "2bfdae85ce124bb3",
+    "2bbe9e3b255fb561",
     "1b665ddb2efa0849",
-    "084249d09d7aec64",
-    "44cda916c5e853c5",
-    "42f8f8bd74be2723",
+    "b74b579122436939",
     "6ac8f83d17b89872",
     "23f4aa078579f0f2",
     "7d8e9f8637d00b3c",
-    "f621612245504f0b",
-    "f09c9173464731c1",
     "513f19efd9178bea",
+    "73b87dbc1e0d0e16",
     "025ac5d12b804aff",
-    "04a8deb1901bf3cf",
-    "9168c238f0559b9d",
-    "62be42b41deb1280",
     "5059449f2a900c57",
+    "9da0964c5e267b64",
     "92324e8887f23036",
-    "169b765b766b9500",
-    "ee28af50d06e686c",
-    "854e103ab6fe2faa",
+    "083778689c7bdf64",
+    "44cda916c5e853c5",
+    "b92644e5689f345a",
+    "469cbbb3eb5d7022",
     "3707615aee6a0281",
     "8e10909475f99426",
     "b44a67958b826bad",
-    "d3ba2cafdc6dd222",
-    "b326443b867ea888",
-    "e76319255eeb6548",
-    "b0d5c5afd3ec844a",
+    "42f8f8bd74be2723",
+    "ee28af50d06e686c",
+    "169b765b766b9500",
     "5a1f54b5109e083c",
-    "3a3f101857ab23bb",
-    "eedffabf677cbd02",
+    "9d63358c7b2754d2",
+    "b326443b867ea888",
     "89745379b08aeaa0",
-    "8262890837a20d00",
-    "a44a1c7cfeedf91e",
+    "e76319255eeb6548",
+    "2bbee1bc783de7ef",
+    "b0d5c5afd3ec844a",
+    "95a2cb33ed5dea45",
+    "a31c7e62ed3f7320",
+    "9f1b443983e9ccec",
     "d82418ad99b0d64d",
-    "d982538a21e3a6b2",
-    "78b8c6b605691e1c",
-    "51a85a6b62792e14",
-    "5265e0002e36f871",
-    "21ff73ee5d7322de",
-    "b5e436e0153adfa2",
-    "cc8b0e2217c8e619",
-    "5c3155b6896e7287",
-    "a447a5b3785a253a"
+    "84fe8fd0919e1f54",
+    "8262890837a20d00",
+    "d982538a21e3a6b2"
   ]
 }
