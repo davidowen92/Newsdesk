@@ -1,8 +1,8 @@
 {
-  "edition": "2026-12-29-evening",
-  "generated_at": "2026-12-29T22:34:32.052Z",
+  "edition": "2026-12-30-midday",
+  "generated_at": "2026-12-30T12:41:12.163Z",
   "feeds": 32,
-  "items": 1111,
+  "items": 968,
   "stories": 90,
   "markets_ok": 14,
   "markets_total": 15,
@@ -10,8 +10,16 @@
     {
       "feed": "engineeringnews",
       "error": "Status code 403"
+    },
+    {
+      "feed": "gn-bloomberg-markets",
+      "error": "Status code 429"
+    },
+    {
+      "feed": "gn-middleeast",
+      "error": "Status code 429"
     }
   ],
   "summariser": "extractive",
-  "duration_ms": 5070
+  "duration_ms": 4692
 }
