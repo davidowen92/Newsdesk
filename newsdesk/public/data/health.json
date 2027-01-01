@@ -1,8 +1,8 @@
 {
   "edition": "2027-01-01-evening",
-  "generated_at": "2027-01-01T18:40:57.597Z",
+  "generated_at": "2027-01-01T22:32:03.566Z",
   "feeds": 32,
-  "items": 1156,
+  "items": 1049,
   "stories": 90,
   "markets_ok": 14,
   "markets_total": 15,
@@ -10,8 +10,16 @@
     {
       "feed": "engineeringnews",
       "error": "Status code 403"
+    },
+    {
+      "feed": "gn-bloomberg-markets",
+      "error": "Status code 429"
+    },
+    {
+      "feed": "gn-uk-cre-leasing",
+      "error": "Status code 429"
     }
   ],
   "summariser": "extractive",
-  "duration_ms": 4851
+  "duration_ms": 4718
 }

@@ -1,23 +1,23 @@
 {
   "id": "2027-01-01-evening",
   "label": "Evening",
-  "created_at": "2027-01-01T18:40:52.750Z",
+  "created_at": "2027-01-01T22:31:58.850Z",
   "ukDate": "2027-01-01",
   "story_count": 90,
   "executiveSummary": [
     {
-      "title": "Prime Bank customers to get Fortress Developments benefits",
-      "source": "New Age BD",
+      "title": "Icade’s Property Income Faces Refinancing and Portfolio-Value Tests",
+      "source": "kalkine.co.uk",
       "tone": "neutral",
       "flags": [
         {
-          "id": "reit",
-          "label": "REIT UPDATE",
+          "id": "refi",
+          "label": "REFINANCING",
           "tone": "neutral"
         }
       ],
       "status": "NEW",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1R4VnNVcmdHQVZyMi01enpkekdnLUtwR1hqT0xELXB6ZDRpemJTWEVpaWgwUHdYXzBtU21nY29tX0RteEQ2M3Vrd25RbFQtc0xpc2h1eUprYmVsZ3B6RzhieDhQX0hZTjZTZ1JaTzZWX1h5R1NlLWVTNXgtckRNcUVSRV9YTkNSRTJJaE5yU2JfM2dUY1lNS3FBRU9tb3NaYkI1UnNn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1FJUXlTX2Jqd05KTlZzbWdRUDcwMnl0YXAzUUNyS2JYXzREdlhmbEdZbDZweTlKcjRjRU42dGM5RzhhNHUtalk4NGluclp0QXFPTF9DR2pTYkxETUFTb1AwcWNPazRDaVlEekR6RlRGRmpzZHlmdVdnQ1NLa3VQbExDRDNLUkpoVVFVWFRzWUZRSjUwY1l1TS1Nd2JnQ2NpRWczRVhvZVZkczhGaEE?oc=5"
     },
     {
       "title": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure",
@@ -34,20 +34,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVR2Y2NpYTJDNC1JMmhBVURkWmp1MWt3ZTBocUdwX3FDUkNkVFZBT1BzOTRnaTJfc29jU3RwcXNPZHYyT3dSa2xia0w0R2ZTMW9FVU1XOUJRZHZhanBSLXlrbXU0TEw0YTEzbEFoX0ZTckF4VkREdG4tMUFPRlJmb19VRXBnYkMzbGdzSmhsUUVfZkx0VHNheFczREV1c3diaEhqMFVCd1I5LU11T0FvZVZmUm5McnJBWUpCNU1LaWQ4dw?oc=5"
     },
     {
-      "title": "Chinese court declares Evergrande onshore unit bankrupt",
-      "source": "Financial Times",
-      "tone": "negative",
-      "flags": [
-        {
-          "id": "distress",
-          "label": "DISTRESS",
-          "tone": "negative"
-        }
-      ],
-      "status": "ONGOING",
-      "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1"
-    },
-    {
       "title": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings",
       "source": "Kalkine Media",
       "tone": "neutral",
@@ -62,6 +48,34 @@
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOURxSGFRbUVnZDNPRmZkSWxqZnZKNm1NVHJCWlpuV1hCZ1ZzZG9odm9MSHpmdWVydWUwMi0zaGtxaGlyckcyU0JMQ3dyWG85WmI5T1JYNGM1dmFEaU14NWl5aEZUbDR2Z1dnRDU5SUxmWHFQbE9mRndTNHgtcFBLWjZLMFRpemxubndDZE55X3ZZOTRrSzJsVTAwcGxEdm4xaG9tTGQ5b2F0bTNsR1RBZGp6QmFybmtFQVQ3OXM4d3RNaDBVcUtjWDEweGhFdjJaRzlTV2ZQMlIxRHNBOVVXdWlVMmNOcGpXN1ZaRTJyZS1BLWpNWmN5YjcxemttajE3dV9UMnFMMHVyQQ?oc=5"
     },
     {
+      "title": "Prime Bank customers to get Fortress Developments benefits",
+      "source": "New Age BD",
+      "tone": "neutral",
+      "flags": [
+        {
+          "id": "reit",
+          "label": "REIT UPDATE",
+          "tone": "neutral"
+        }
+      ],
+      "status": "ONGOING",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1R4VnNVcmdHQVZyMi01enpkekdnLUtwR1hqT0xELXB6ZDRpemJTWEVpaWgwUHdYXzBtU21nY29tX0RteEQ2M3Vrd25RbFQtc0xpc2h1eUprYmVsZ3B6RzhieDhQX0hZTjZTZ1JaTzZWX1h5R1NlLWVTNXgtckRNcUVSRV9YTkNSRTJJaE5yU2JfM2dUY1lNS3FBRU9tb3NaYkI1UnNn?oc=5"
+    },
+    {
+      "title": "Chinese court declares Evergrande onshore unit bankrupt",
+      "source": "Financial Times",
+      "tone": "negative",
+      "flags": [
+        {
+          "id": "distress",
+          "label": "DISTRESS",
+          "tone": "negative"
+        }
+      ],
+      "status": "ONGOING",
+      "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1"
+    },
+    {
       "title": "FTSE 250 Stock Derwent London (LSE:DLN) Edges Lower As Focus Turns To Central London Office Property",
       "source": "Kalkine Media",
       "tone": "neutral",
@@ -74,20 +88,6 @@
       ],
       "status": "ONGOING",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQR0JDSEV0UUZ2R3gzS0U3NjZELVJIWl9vdmIwbXlZLUlEaTRPRVVEX09fVG9jRzcxNF9MYlRJUFhuLUo5UEQtMkJveFpiclZvNFRBTkJBcDdUdVBmVDNZVnR5Qy1rZC14ZXhDU185aVVRdlFnUGY3N2RtT0lyQ3ZPclZfb1Jnbk05Qjl5OU1yaFkxUDFicHhHa1pXUWNSRC1BaEx3SmZxRTBuZFUtUXlHZ2MwQm1CRllHbkZmRzFlY2MtRkp3RGR4UXZjYVJhdm52SndXM0kwOEJlUjNVQjVVVHR0RjBaTjhVX2ZQenRDNDdUZjJOSXc?oc=5"
-    },
-    {
-      "title": "Fortress Value Acquisition Corp. V (FVAV) Seasonal Returns Chart - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "tone": "neutral",
-      "flags": [
-        {
-          "id": "reit",
-          "label": "REIT UPDATE",
-          "tone": "neutral"
-        }
-      ],
-      "status": "NEW",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vSkEtMWFYM1V5QVplQm0xblBaUGNyazBpZXVGWml3Wm1DSTRsYUZ5WXo2VFRvVEhzTE5na1RNa1EwN2lfVWkzc3lpaUtxU1Q1bC1PV0xxYlRXdzlwY0U2YURB?oc=5"
     }
   ],
   "sections": {
@@ -105,7 +105,7 @@
           "feedWeight": 8,
           "published_at": "2027-01-01T08:16:17.000Z",
           "snippet": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
-          "score": 35.6,
+          "score": 34.5,
           "flags": [
             {
               "id": "distress",
@@ -116,19 +116,14 @@
           "tone": "negative",
           "content_hash": "148ac85277681002",
           "cluster_id": "9edebe1c7209",
-          "duplicate_count": 3,
+          "duplicate_count": 2,
           "also_in": [
-            "Bloomberg",
             "Reuters"
           ],
           "all_links": [
             {
               "source": "Financial Times",
               "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1"
-            },
-            {
-              "source": "Bloomberg",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1lHaV80VTRCd2hIaHNkVTQ1Q0RfbGZTbWw4WkFuTl9ueGVMQWVTd3BTRTNyNWxGampxWjFMNV92anBiWjcyNkNNeE5XRG82cmZBRHB4TVpIU3JQUFAyUTNHcnVDVThhTHBzRHRVbGZYSzFIeDMxT1ZmM2I0aldYNmRld0xIaHMzQWpZb3ZoRFByZTNSX1QwOVZfb0FoRUZncTNuUEE3dTZ6RzZ6Q1ppN3dpYw?oc=5"
             },
             {
               "source": "Reuters",
@@ -362,7 +357,7 @@
           "subsection": "business",
           "geo": "uk",
           "feedWeight": 8,
-          "published_at": "2027-01-01T18:31:22.000Z",
+          "published_at": "2027-01-01T21:57:45.000Z",
           "snippet": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
           "score": 22,
           "flags": [],
@@ -378,7 +373,8 @@
             }
           ],
           "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T18:40:52.750Z"
         }
       ]
     },
@@ -430,7 +426,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-31T09:18:00.000Z",
           "snippet": "Spot gold is down nearly 18% since January; the dollar, bond yields and inflation-fighting policy have reversed forces behind its multiyear rally.",
-          "score": 21.6,
+          "score": 21.3,
           "flags": [],
           "tone": "positive",
           "content_hash": "1ff8a881b7056029",
@@ -463,7 +459,7 @@
           "feedWeight": 5,
           "published_at": "2027-01-01T17:14:09.000Z",
           "snippet": "Ramaphosa Administration Turns to China, India, Europe and African Markets as Trump Administration Terminates AGOA Benefits Free State Central News",
-          "score": 30,
+          "score": 27.5,
           "flags": [
             {
               "id": "distress",
@@ -483,7 +479,8 @@
             }
           ],
           "summary": "Ramaphosa Administration Turns to China, India, Europe and African Markets as Trump Administration Terminates AGOA Benefits Free State Central News…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T18:40:52.750Z"
         },
         {
           "id": "6ef8df64311af4ea",
@@ -496,7 +493,7 @@
           "feedWeight": 5,
           "published_at": "2027-01-01T08:16:34.000Z",
           "snippet": "U.S. Fed Minutes Reveal Strong Support for Further Interest Rate Hikes as Inflation Concerns Persist Tekedia",
-          "score": 26.6,
+          "score": 25.5,
           "flags": [],
           "tone": "positive",
           "content_hash": "9c1a6b756640c19c",
@@ -510,101 +507,61 @@
             }
           ],
           "summary": "U.S. Fed Minutes Reveal Strong Support for Further Interest Rate Hikes as Inflation Concerns Persist Tekedia…",
-          "status": "NEW"
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T18:40:52.750Z"
         },
         {
-          "id": "0225229293475e42",
-          "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
-          "source": "Google News",
+          "id": "56d16dfc274b14a2",
+          "title": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sU0FNTklERnhqQk9haFotRWZsU3JyeDUxaVpjRTZGSkFJdmJBd2FMZTV0Qks1eFVFa2U1TzF3d3gyR2cyR2tKYjJ6NEV0OFdod2lXRE9IalFkckJ2UGZURXZn?oc=5",
+          "source": "재경일보",
           "section": "global",
           "subsection": "us",
           "geo": "us",
           "feedWeight": 5,
-          "published_at": "2027-01-01T08:02:10.000Z",
-          "snippet": "Here's a list of the individuals, including James Comey, targeted by the Trump administration ABC News - Breaking News, Latest News and Videos",
-          "score": 25.5,
-          "flags": [
-            {
-              "id": "distress",
-              "label": "DISTRESS",
-              "tone": "negative"
-            }
-          ],
-          "tone": "negative",
-          "content_hash": "96ec5c197f4e7ffa",
-          "cluster_id": "6b218fa7e47b",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Google News",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5"
-            }
-          ],
-          "summary": "Here's a list of the individuals, including James Comey, targeted by the Trump administration ABC News - Breaking News, Latest News and Videos…",
-          "status": "ONGOING",
-          "first_seen": "2026-06-05T14:11:28.876Z"
-        },
-        {
-          "id": "e6ebcff036c473da",
-          "title": "US judge rejects Trump administration bid to block Minnesota climate lawsuit",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXk4N19Gc3BNcmtxcThTRU1xYTJXQnA2M0taeDVrbmFLVE1CdVdSa1ZMZ2lNMXI3Zk5XTE00ZGdZemQzZGdhUmZtLWxEaFFPN0xOWEtNYkRocXhDMVZJMS04MVhmMXJiUHVSWk5hSmU5OEFLY3NFN2lUSW9OUEN0N1FXdjNPc3Atb2pySDZqUUVJNHFRc0lPRWlSS1UyMTBNMXU5ZTZQYjYtbTZTVXQ4YVhQOVNWZWM5ZXVZSjVrZ2VnVktj?oc=5",
-          "source": "Reuters",
-          "section": "global",
-          "subsection": "markets",
-          "geo": "global",
-          "feedWeight": 7,
-          "published_at": "2026-12-31T21:34:21.000Z",
-          "snippet": "US judge rejects Trump administration bid to block Minnesota climate lawsuit Reuters",
-          "score": 25.1,
-          "flags": [
-            {
-              "id": "distress",
-              "label": "DISTRESS",
-              "tone": "negative"
-            }
-          ],
-          "tone": "negative",
-          "content_hash": "e4053228c3491631",
-          "cluster_id": "d4e09d9c5f0b",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Reuters",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXk4N19Gc3BNcmtxcThTRU1xYTJXQnA2M0taeDVrbmFLVE1CdVdSa1ZMZ2lNMXI3Zk5XTE00ZGdZemQzZGdhUmZtLWxEaFFPN0xOWEtNYkRocXhDMVZJMS04MVhmMXJiUHVSWk5hSmU5OEFLY3NFN2lUSW9OUEN0N1FXdjNPc3Atb2pySDZqUUVJNHFRc0lPRWlSS1UyMTBNMXU5ZTZQYjYtbTZTVXQ4YVhQOVNWZWM5ZXVZSjVrZ2VnVktj?oc=5"
-            }
-          ],
-          "summary": "US judge rejects Trump administration bid to block Minnesota climate lawsuit Reuters…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-31T22:28:13.241Z"
-        },
-        {
-          "id": "1d59c02f5b459a5b",
-          "title": "Central Banks Are Buying Insurance. Debtors Will Pay the Premium",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNl9UczkyLTE0WXhPY25qSlZfVk95RG0yTTcyd0lYYWJTMk9TVFZMb1VYTEZjN3pkWEpfWXRkT3h4RGxiQkx6b3ZlTVZUeXA2M0JSSWJzbkYwczl1MmRQUE1hdDVtUnhZeFgwOHFsZXhOOUt3WnFVTkxDX05pb2ZERWgxN043MWR3N2J4Z3hTZ2dIT0tFRlJXZDdMWEpwUWs?oc=5",
-          "source": "Modern Diplomacy",
-          "section": "global",
-          "subsection": "europe",
-          "geo": "europe",
-          "feedWeight": 5,
-          "published_at": "2027-01-01T14:39:51.000Z",
-          "snippet": "Central Banks Are Buying Insurance. Debtors Will Pay the Premium Modern Diplomacy",
-          "score": 21,
+          "published_at": "2027-01-01T00:05:04.000Z",
+          "snippet": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027 재경일보",
+          "score": 24.9,
           "flags": [],
           "tone": "neutral",
-          "content_hash": "42bb6c0c3bcc3e0f",
-          "cluster_id": "ba917a4816d8",
+          "content_hash": "7c0b486253c1191c",
+          "cluster_id": "83089b1626d5",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Modern Diplomacy",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNl9UczkyLTE0WXhPY25qSlZfVk95RG0yTTcyd0lYYWJTMk9TVFZMb1VYTEZjN3pkWEpfWXRkT3h4RGxiQkx6b3ZlTVZUeXA2M0JSSWJzbkYwczl1MmRQUE1hdDVtUnhZeFgwOHFsZXhOOUt3WnFVTkxDX05pb2ZERWgxN043MWR3N2J4Z3hTZ2dIT0tFRlJXZDdMWEpwUWs?oc=5"
+              "source": "재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sU0FNTklERnhqQk9haFotRWZsU3JyeDUxaVpjRTZGSkFJdmJBd2FMZTV0Qks1eFVFa2U1TzF3d3gyR2cyR2tKYjJ6NEV0OFdod2lXRE9IalFkckJ2UGZURXZn?oc=5"
             }
           ],
-          "summary": "Central Banks Are Buying Insurance. Debtors Will Pay the Premium Modern Diplomacy…",
+          "summary": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027 재경일보…",
+          "status": "NEW"
+        },
+        {
+          "id": "c1cd827762a6fc50",
+          "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR0lYY1FsQnlKQ1ZSaEZFdHVzdzVlbG81ZkJPT0lhV3RBcHFJdFl5RWFPRVZUcjJDYlpOSm1ERk5TNXRoSVl2UjRIWXR4MkNxYXdGTlpsSzhwRmZJYVJlUjVrYjFLdi1yUDI3cmlSY2tOTVA3ajV3R1A2YmFWWkhsRE9BR1NNSXBYUE5jVGt1WXlDNXdhOE5aSVB0MWpYMkVES2ZBcFdvaW13dzZuYkxFSmlReU5sU3hJdHU2RmY4WGxBUnc?oc=5",
+          "source": "Jamaica Gleaner",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-01T18:39:07.000Z",
+          "snippet": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern Jamaica Gleaner",
+          "score": 23.1,
+          "flags": [],
+          "tone": "positive",
+          "content_hash": "0da291dc1f6691c1",
+          "cluster_id": "603d67c32729",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Jamaica Gleaner",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR0lYY1FsQnlKQ1ZSaEZFdHVzdzVlbG81ZkJPT0lhV3RBcHFJdFl5RWFPRVZUcjJDYlpOSm1ERk5TNXRoSVl2UjRIWXR4MkNxYXdGTlpsSzhwRmZJYVJlUjVrYjFLdi1yUDI3cmlSY2tOTVA3ajV3R1A2YmFWWkhsRE9BR1NNSXBYUE5jVGt1WXlDNXdhOE5aSVB0MWpYMkVES2ZBcFdvaW13dzZuYkxFSmlReU5sU3hJdHU2RmY4WGxBUnc?oc=5"
+            }
+          ],
+          "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern Jamaica Gleaner…",
           "status": "NEW"
         }
       ]
@@ -613,47 +570,36 @@
       "title": "Real Estate Intelligence",
       "stories": [
         {
-          "id": "1b5649368d7f7cbc",
-          "title": "Prime Bank customers to get Fortress Developments benefits",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1R4VnNVcmdHQVZyMi01enpkekdnLUtwR1hqT0xELXB6ZDRpemJTWEVpaWgwUHdYXzBtU21nY29tX0RteEQ2M3Vrd25RbFQtc0xpc2h1eUprYmVsZ3B6RzhieDhQX0hZTjZTZ1JaTzZWX1h5R1NlLWVTNXgtckRNcUVSRV9YTkNSRTJJaE5yU2JfM2dUY1lNS3FBRU9tb3NaYkI1UnNn?oc=5",
-          "source": "New Age BD",
+          "id": "c1ccc59aa65913f7",
+          "title": "Icade’s Property Income Faces Refinancing and Portfolio-Value Tests",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1FJUXlTX2Jqd05KTlZzbWdRUDcwMnl0YXAzUUNyS2JYXzREdlhmbEdZbDZweTlKcjRjRU42dGM5RzhhNHUtalk4NGluclp0QXFPTF9DR2pTYkxETUFTb1AwcWNPazRDaVlEekR6RlRGRmpzZHlmdVdnQ1NLa3VQbExDRDNLUkpoVVFVWFRzWUZRSjUwY1l1TS1Nd2JnQ2NpRWczRVhvZVZkczhGaEE?oc=5",
+          "source": "kalkine.co.uk",
           "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
+          "subsection": "uk-debt",
+          "geo": "uk",
           "feedWeight": 8,
-          "published_at": "2027-01-01T17:00:33.000Z",
-          "snippet": "Prime Bank customers to get Fortress Developments benefits New Age BD",
-          "score": 37,
+          "published_at": "2027-01-01T04:56:00.000Z",
+          "snippet": "Icade’s Property Income Faces Refinancing and Portfolio-Value Tests kalkine.co.uk",
+          "score": 39.8,
           "flags": [
             {
-              "id": "reit",
-              "label": "REIT UPDATE",
+              "id": "refi",
+              "label": "REFINANCING",
               "tone": "neutral"
             }
           ],
           "tone": "neutral",
-          "content_hash": "d71c767997639024",
-          "cluster_id": "c2ca4604f7e4",
-          "duplicate_count": 3,
-          "also_in": [
-            "The Financial Express",
-            "The Business Standard"
-          ],
+          "content_hash": "953ba5c89a0948cb",
+          "cluster_id": "acdbf0cf337c",
+          "duplicate_count": 1,
+          "also_in": [],
           "all_links": [
             {
-              "source": "New Age BD",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1R4VnNVcmdHQVZyMi01enpkekdnLUtwR1hqT0xELXB6ZDRpemJTWEVpaWgwUHdYXzBtU21nY29tX0RteEQ2M3Vrd25RbFQtc0xpc2h1eUprYmVsZ3B6RzhieDhQX0hZTjZTZ1JaTzZWX1h5R1NlLWVTNXgtckRNcUVSRV9YTkNSRTJJaE5yU2JfM2dUY1lNS3FBRU9tb3NaYkI1UnNn?oc=5"
-            },
-            {
-              "source": "The Financial Express",
-              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWlVmSUtvMW1jRmtLSUQ5eEJyY1BFc2JFRmd3MnNhem1FMldjY3M5bng0bFpQdm1UTzhLanhqWm9HMGRjb3ZSWDI3a0R1LVE5TkM4R29QNmgtV2dBa3dackpvTnJWMW52ODdjMG93dVdZci1mU2FpMkJqUUpvRHY3N2tSVDcxamlVMjRYaHYtTTdQQXdXd09kOE1lLXZNUkdIbFZxem8yaG1zVDNNSVZveGdzQ1RzeFBueEt6eTIyMU5oX21HcWlaTw?oc=5"
-            },
-            {
-              "source": "The Business Standard",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0VuNTZjU3lJMVl4N2s5VXdqV1pMUHlqQkhDX0lkdDd1ekFNckxxQmFObjRjN0lDVl9FM0RGUGYtb2RoblpDVGpTSF9jQ2tGYzZBY1EyVlBnTzMtYVVFMmJEYXR6LWZGMDItOEo0YlFCbTRKWjVjQ0lGdHpZOE1rbkNOanV4R1B5YWtxalVpUkhPNVNnajdoVnJUWGd3emt4SVFXcDVxZUJ5S2pRX0ZYRC1uaENfclht?oc=5"
+              "source": "kalkine.co.uk",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1FJUXlTX2Jqd05KTlZzbWdRUDcwMnl0YXAzUUNyS2JYXzREdlhmbEdZbDZweTlKcjRjRU42dGM5RzhhNHUtalk4NGluclp0QXFPTF9DR2pTYkxETUFTb1AwcWNPazRDaVlEekR6RlRGRmpzZHlmdVdnQ1NLa3VQbExDRDNLUkpoVVFVWFRzWUZRSjUwY1l1TS1Nd2JnQ2NpRWczRVhvZVZkczhGaEE?oc=5"
             }
           ],
-          "summary": "Prime Bank customers to get Fortress Developments benefits New Age BD…",
+          "summary": "Icade’s Property Income Faces Refinancing and Portfolio-Value Tests kalkine.co.uk…",
           "status": "NEW"
         },
         {
@@ -701,7 +647,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-31T16:55:00.000Z",
           "snippet": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings Kalkine Media",
-          "score": 35.4,
+          "score": 34.9,
           "flags": [
             {
               "id": "reit",
@@ -725,6 +671,51 @@
           "first_seen": "2027-01-01T13:29:52.140Z"
         },
         {
+          "id": "1b5649368d7f7cbc",
+          "title": "Prime Bank customers to get Fortress Developments benefits",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1R4VnNVcmdHQVZyMi01enpkekdnLUtwR1hqT0xELXB6ZDRpemJTWEVpaWgwUHdYXzBtU21nY29tX0RteEQ2M3Vrd25RbFQtc0xpc2h1eUprYmVsZ3B6RzhieDhQX0hZTjZTZ1JaTzZWX1h5R1NlLWVTNXgtckRNcUVSRV9YTkNSRTJJaE5yU2JfM2dUY1lNS3FBRU9tb3NaYkI1UnNn?oc=5",
+          "source": "New Age BD",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T18:00:00.000Z",
+          "snippet": "Prime Bank customers to get Fortress Developments benefits New Age BD",
+          "score": 34.8,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "d71c767997639024",
+          "cluster_id": "c2ca4604f7e4",
+          "duplicate_count": 3,
+          "also_in": [
+            "The Financial Express",
+            "The Business Standard"
+          ],
+          "all_links": [
+            {
+              "source": "New Age BD",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1R4VnNVcmdHQVZyMi01enpkekdnLUtwR1hqT0xELXB6ZDRpemJTWEVpaWgwUHdYXzBtU21nY29tX0RteEQ2M3Vrd25RbFQtc0xpc2h1eUprYmVsZ3B6RzhieDhQX0hZTjZTZ1JaTzZWX1h5R1NlLWVTNXgtckRNcUVSRV9YTkNSRTJJaE5yU2JfM2dUY1lNS3FBRU9tb3NaYkI1UnNn?oc=5"
+            },
+            {
+              "source": "The Financial Express",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWlVmSUtvMW1jRmtLSUQ5eEJyY1BFc2JFRmd3MnNhem1FMldjY3M5bng0bFpQdm1UTzhLanhqWm9HMGRjb3ZSWDI3a0R1LVE5TkM4R29QNmgtV2dBa3dackpvTnJWMW52ODdjMG93dVdZci1mU2FpMkJqUUpvRHY3N2tSVDcxamlVMjRYaHYtTTdQQXdXd09kOE1lLXZNUkdIbFZxem8yaG1zVDNNSVZveGdzQ1RzeFBueEt6eTIyMU5oX21HcWlaTw?oc=5"
+            },
+            {
+              "source": "The Business Standard",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0VuNTZjU3lJMVl4N2s5VXdqV1pMUHlqQkhDX0lkdDd1ekFNckxxQmFObjRjN0lDVl9FM0RGUGYtb2RoblpDVGpTSF9jQ2tGYzZBY1EyVlBnTzMtYVVFMmJEYXR6LWZGMDItOEo0YlFCbTRKWjVjQ0lGdHpZOE1rbkNOanV4R1B5YWtxalVpUkhPNVNnajdoVnJUWGd3emt4SVFXcDVxZUJ5S2pRX0ZYRC1uaENfclht?oc=5"
+            }
+          ],
+          "summary": "Prime Bank customers to get Fortress Developments benefits New Age BD…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T18:40:52.750Z"
+        },
+        {
           "id": "2c3f601ba843449a",
           "title": "FTSE 250 Stock Derwent London (LSE:DLN) Edges Lower As Focus Turns To Central London Office Property",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQR0JDSEV0UUZ2R3gzS0U3NjZELVJIWl9vdmIwbXlZLUlEaTRPRVVEX09fVG9jRzcxNF9MYlRJUFhuLUo5UEQtMkJveFpiclZvNFRBTkJBcDdUdVBmVDNZVnR5Qy1rZC14ZXhDU185aVVRdlFnUGY3N2RtT0lyQ3ZPclZfb1Jnbk05Qjl5OU1yaFkxUDFicHhHa1pXUWNSRC1BaEx3SmZxRTBuZFUtUXlHZ2MwQm1CRllHbkZmRzFlY2MtRkp3RGR4UXZjYVJhdm52SndXM0kwOEJlUjNVQjVVVHR0RjBaTjhVX2ZQenRDNDdUZjJOSXc?oc=5",
@@ -735,7 +726,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-31T16:55:00.000Z",
           "snippet": "FTSE 250 Stock Derwent London (LSE:DLN) Edges Lower As Focus Turns To Central London Office Property Kalkine Media",
-          "score": 34.4,
+          "score": 33.9,
           "flags": [
             {
               "id": "reit",
@@ -759,39 +750,6 @@
           "first_seen": "2027-01-01T13:29:52.140Z"
         },
         {
-          "id": "51de619c3f032478",
-          "title": "Fortress Value Acquisition Corp. V (FVAV) Seasonal Returns Chart - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vSkEtMWFYM1V5QVplQm0xblBaUGNyazBpZXVGWml3Wm1DSTRsYUZ5WXo2VFRvVEhzTE5na1RNa1EwN2lfVWkzc3lpaUtxU1Q1bC1PV0xxYlRXdzlwY0U2YURB?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2027-01-01T13:07:34.000Z",
-          "snippet": "Fortress Value Acquisition Corp. V (FVAV) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
-          "score": 33.3,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "82d75c62dce0dab6",
-          "cluster_id": "85535e9a813b",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vSkEtMWFYM1V5QVplQm0xblBaUGNyazBpZXVGWml3Wm1DSTRsYUZ5WXo2VFRvVEhzTE5na1RNa1EwN2lfVWkzc3lpaUtxU1Q1bC1PV0xxYlRXdzlwY0U2YURB?oc=5"
-            }
-          ],
-          "summary": "Fortress Value Acquisition Corp. V (FVAV) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada…",
-          "status": "NEW"
-        },
-        {
           "id": "92cde17e51d39527",
           "title": "Medical Properties Trust Stock In Focus After Debt Refinance Extends Maturities To 2029",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTVVbkluRGZDQ0xyZlJiY181Y21jc0ZWV3BVYmt5aHNKWGRqWE1oVEdGT3pEYkM5VFV1NHgzcGtxaXBuVml0a0NxamFLYnU2X0l5Z1pwYTNUTXpid0pTYTRNMHdZZ0c2WE14eDQ2ZzJBeXFYYXZBSjdRdjFNRVl2VGE5ZFFKYWNNbW5oTWVoSDVqNUlNV1daMjNPdEg3WU8tbElRdC1QTG5wX1RaQzQ5YldELU1kWHFpNzR2MEt5Z0R5QmVNdXpHa2dyWFd3Z00tTGlteFN6RHZPMXPSAeABQVVfeXFMT3ptdTFpX1ZKUmVibXRuZllVRERvWHNOLXZMcXNBdGFycjAyNWM4Q0dsYjkwVFRMYjd6OElTa29HelRnaVZFNWh4WnRYcmU0MUU2R2FHNEI3ODQtM2lfT1VDTFFpdzJra0xMM2ZPUTVBXzZZSko5WkhtVDhwOEUzMDVGWU45UnZOLW1jbVVPcnh0WWpXM2ZXd2lPOUs3VElZS0R3MmJSQ3ZFZVF6X3NWTkY0N2UxMFdycjNGMWxMWFdYRHdaazJwV3pGblJlbEN3eDNXV0xqTHg2YlZiVEdSa0o?oc=5",
@@ -802,7 +760,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T21:10:43.000Z",
           "snippet": "Medical Properties Trust Stock In Focus After Debt Refinance Extends Maturities To 2029 Simply Wall St",
-          "score": 32,
+          "score": 31.4,
           "flags": [
             {
               "id": "refi",
@@ -870,7 +828,7 @@
           "feedWeight": 8,
           "published_at": "2027-01-01T15:41:29.000Z",
           "snippet": "College Students' Impeachment Protests Redefine Gen Z 조선일보",
-          "score": 31,
+          "score": 27.8,
           "flags": [
             {
               "id": "reit",
@@ -890,107 +848,41 @@
             }
           ],
           "summary": "College Students' Impeachment Protests Redefine Gen Z 조선일보…",
-          "status": "NEW"
-        },
-        {
-          "id": "6c9dbafd74dc209d",
-          "title": "Musician from Silistra becomes the first visitor to Tsarevets Fortress in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbjJWUlU2VTZDa2RpU295M1dBUndyQ2F2cW5sb0NKLThqWlV0NWNXWU5fOVRleG9xYXNjT3NCc1NZT0lFR0VDWXMtZENkWUpFMDB3RVV3VHhfd0hwZU9Db3cwZW1uRjdDRy1FNUtjQll4cHlHbVJSN0t2LUFxRjg3NWxVcnB2cFFFeVV1blZBZ0tncWtFRHVwXy16aXo4cGpQRFFUWkc1YU5yaTVGYWlSZkJGQlZSelczQkZTWTE0ZDE?oc=5",
-          "source": "БНР Новини",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2027-01-01T15:37:15.000Z",
-          "snippet": "Musician from Silistra becomes the first visitor to Tsarevets Fortress in 2027 БНР Новини",
-          "score": 28.4,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "ded44984160c8a4a",
-          "cluster_id": "70edd8b0cbd2",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "БНР Новини",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbjJWUlU2VTZDa2RpU295M1dBUndyQ2F2cW5sb0NKLThqWlV0NWNXWU5fOVRleG9xYXNjT3NCc1NZT0lFR0VDWXMtZENkWUpFMDB3RVV3VHhfd0hwZU9Db3cwZW1uRjdDRy1FNUtjQll4cHlHbVJSN0t2LUFxRjg3NWxVcnB2cFFFeVV1blZBZ0tncWtFRHVwXy16aXo4cGpQRFFUWkc1YU5yaTVGYWlSZkJGQlZSelczQkZTWTE0ZDE?oc=5"
-            }
-          ],
-          "summary": "Musician from Silistra becomes the first visitor to Tsarevets Fortress in 2027 БНР Новини…",
-          "status": "NEW"
-        },
-        {
-          "id": "dabca1819256c4e2",
-          "title": "Redefine your daily rotation",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Yi1LWUtKLWlia19UODhMc1JMRWpqOS1tVUJVeDFnS01sSGYtLWVZVm5ocEh6ZW1CR1djUHZzT21ybWcwMkhXSzk0U1dnUWRfU3hiY1p5N3pFWEZlV3g0WHJ1SDNrWnJPVXgtOUQxUnBvVHc?oc=5",
-          "source": "Manila Standard",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2027-01-01T12:31:25.000Z",
-          "snippet": "Redefine your daily rotation Manila Standard",
-          "score": 28.1,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "96acdf4c39fe654e",
-          "cluster_id": "6759b9d36934",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Manila Standard",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Yi1LWUtKLWlia19UODhMc1JMRWpqOS1tVUJVeDFnS01sSGYtLWVZVm5ocEh6ZW1CR1djUHZzT21ybWcwMkhXSzk0U1dnUWRfU3hiY1p5N3pFWEZlV3g0WHJ1SDNrWnJPVXgtOUQxUnBvVHc?oc=5"
-            }
-          ],
-          "summary": "Redefine your daily rotation Manila Standard…",
-          "status": "NEW"
-        },
-        {
-          "id": "1697a75a75fc8c1e",
-          "title": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iT1FuTkFac3paaUJ5bGVsLUtmdVlWMXJNcG85RTliMzl1Q2FOSzM3UGlMd0tuQ1licl9ITGNQMEVmajc2QTNPS3lodnJ4ekNjQ2FMVEhDLUFZdlluQVBPX0l1aGt2c0FG?oc=5",
-          "source": "Motor1.com",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2027-01-01T11:51:19.000Z",
-          "snippet": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars Motor1.com",
-          "score": 27.8,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "negative",
-          "content_hash": "29190cb7cb9c9d2a",
-          "cluster_id": "7a5b8ef3676a",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Motor1.com",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iT1FuTkFac3paaUJ5bGVsLUtmdVlWMXJNcG85RTliMzl1Q2FOSzM3UGlMd0tuQ1licl9ITGNQMEVmajc2QTNPS3lodnJ4ekNjQ2FMVEhDLUFZdlluQVBPX0l1aGt2c0FG?oc=5"
-            }
-          ],
-          "summary": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars Motor1.com…",
           "status": "ONGOING",
-          "first_seen": "2026-06-03T07:50:52.500Z"
+          "first_seen": "2027-01-01T18:40:52.750Z"
+        },
+        {
+          "id": "5497c200e11b53e5",
+          "title": "iGA Istanbul Airport and Unifree launch UNIGA Duty Free to redefine the airport retail experience",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVBqakdHeVdtakhaMUpJMzZWdTFKNVkxaEtOU2tBUGx3dk1KakN5cnJ2aW9SX0dLYWdDRmQwZ01GTVdla05DeEVCQjAzZkxoWFdxLWdvZmc5cXdyZ0NUSGRsTFc4bzY3MFEyUFM5S0hwSWRaWVRZblA2QmtsUHczVE5TY0NnVVZDVnJGa2VrbzFmaTZvMTFGVlR2eWZyX1N2TjBlUXQyaEF4TDIxS0JfVkluMXZHSzZZdTA3MWlYaVR1aE9MYWJmZzdONWhDejUwQ1MycGV1WUFXbEQ3WGc?oc=5",
+          "source": "Apex Future Travel Experience",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T13:18:11.000Z",
+          "snippet": "iGA Istanbul Airport and Unifree launch UNIGA Duty Free to redefine the airport retail experience Apex Future Travel Experience",
+          "score": 27,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "0d54d856e5a0206e",
+          "cluster_id": "62a867f852e1",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Apex Future Travel Experience",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVBqakdHeVdtakhaMUpJMzZWdTFKNVkxaEtOU2tBUGx3dk1KakN5cnJ2aW9SX0dLYWdDRmQwZ01GTVdla05DeEVCQjAzZkxoWFdxLWdvZmc5cXdyZ0NUSGRsTFc4bzY3MFEyUFM5S0hwSWRaWVRZblA2QmtsUHczVE5TY0NnVVZDVnJGa2VrbzFmaTZvMTFGVlR2eWZyX1N2TjBlUXQyaEF4TDIxS0JfVkluMXZHSzZZdTA3MWlYaVR1aE9MYWJmZzdONWhDejUwQ1MycGV1WUFXbEQ3WGc?oc=5"
+            }
+          ],
+          "summary": "iGA Istanbul Airport and Unifree launch UNIGA Duty Free to redefine the airport retail experience Apex Future Travel Experience…",
+          "status": "NEW"
         },
         {
           "id": "f60173e91b2a3cc8",
@@ -1027,17 +919,17 @@
           "first_seen": "2026-12-30T18:12:44.022Z"
         },
         {
-          "id": "d8a6a44bf49b1081",
-          "title": "2027 Outlook: AI and Digital Health Set to Redefine India's Cardiovascular Care",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUnIzcmNQWTlITHBfTmpLbXFybEhXazJWdERMU1FrMHZkU0thWTdkWUkxQi00OUppQ2JjNlRGZTZoVHEyZ2pHcG53MlVXek5OQkNYTm5WWm9abU5ySjNsbEN6aVo1REdVdkcyTHhTNXg0WnZEUmYxLWlhbEpkUi1HMjg5V21nOFRiWm5HcGhsUFRVNUlaZnpidmQ2VHVaNXpVSWhGclh4eGNvTFBGUG5XYW1Kc01MWWowMk9LbklXa1dyN2dJM3BSejlR?oc=5",
-          "source": "BioSpectrum India",
+          "id": "6c9dbafd74dc209d",
+          "title": "Musician from Silistra becomes the first visitor to Tsarevets Fortress in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbjJWUlU2VTZDa2RpU295M1dBUndyQ2F2cW5sb0NKLThqWlV0NWNXWU5fOVRleG9xYXNjT3NCc1NZT0lFR0VDWXMtZENkWUpFMDB3RVV3VHhfd0hwZU9Db3cwZW1uRjdDRy1FNUtjQll4cHlHbVJSN0t2LUFxRjg3NWxVcnB2cFFFeVV1blZBZ0tncWtFRHVwXy16aXo4cGpQRFFUWkc1YU5yaTVGYWlSZkJGQlZSelczQkZTWTE0ZDE?oc=5",
+          "source": "БНР Новини",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2027-01-01T09:03:14.000Z",
-          "snippet": "2027 Outlook: AI and Digital Health Set to Redefine India's Cardiovascular Care BioSpectrum India",
-          "score": 26.9,
+          "published_at": "2027-01-01T15:37:15.000Z",
+          "snippet": "Musician from Silistra becomes the first visitor to Tsarevets Fortress in 2027 БНР Новини",
+          "score": 26.8,
           "flags": [
             {
               "id": "reit",
@@ -1046,32 +938,32 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "2351942b5edc0d4d",
-          "cluster_id": "40bec04524a0",
+          "content_hash": "ded44984160c8a4a",
+          "cluster_id": "70edd8b0cbd2",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "BioSpectrum India",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUnIzcmNQWTlITHBfTmpLbXFybEhXazJWdERMU1FrMHZkU0thWTdkWUkxQi00OUppQ2JjNlRGZTZoVHEyZ2pHcG53MlVXek5OQkNYTm5WWm9abU5ySjNsbEN6aVo1REdVdkcyTHhTNXg0WnZEUmYxLWlhbEpkUi1HMjg5V21nOFRiWm5HcGhsUFRVNUlaZnpidmQ2VHVaNXpVSWhGclh4eGNvTFBGUG5XYW1Kc01MWWowMk9LbklXa1dyN2dJM3BSejlR?oc=5"
+              "source": "БНР Новини",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbjJWUlU2VTZDa2RpU295M1dBUndyQ2F2cW5sb0NKLThqWlV0NWNXWU5fOVRleG9xYXNjT3NCc1NZT0lFR0VDWXMtZENkWUpFMDB3RVV3VHhfd0hwZU9Db3cwZW1uRjdDRy1FNUtjQll4cHlHbVJSN0t2LUFxRjg3NWxVcnB2cFFFeVV1blZBZ0tncWtFRHVwXy16aXo4cGpQRFFUWkc1YU5yaTVGYWlSZkJGQlZSelczQkZTWTE0ZDE?oc=5"
             }
           ],
-          "summary": "2027 Outlook: AI and Digital Health Set to Redefine India's Cardiovascular Care BioSpectrum India…",
+          "summary": "Musician from Silistra becomes the first visitor to Tsarevets Fortress in 2027 БНР Новини…",
           "status": "ONGOING",
-          "first_seen": "2027-01-01T13:29:52.140Z"
+          "first_seen": "2027-01-01T18:40:52.750Z"
         },
         {
-          "id": "4fbbe5936067faae",
-          "title": "Introducing OpenDots 2: The clip-on earbuds that redefine everyday style",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0RtalBfQWhudUpBZEpVTnhPaUlSWTBQTUpsS0d6YlVfLV9rWktNYk0xMXZjUkV2ZEk3Z1VWb253OE1NZlloZGJLdWZUeW5kcndsZ19mWldudE1BOGpjel9La25aN25FY01TdDV5TEpTMUItMlUxRnlDYUZUTWlsbE5BakhXOTR0cy0zanVvS1RlbGgyZVVKY0g5ZjhiclJON21LWjFQd2Zzc0pJeGc?oc=5",
+          "id": "dabca1819256c4e2",
+          "title": "Redefine your daily rotation",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Yi1LWUtKLWlia19UODhMc1JMRWpqOS1tVUJVeDFnS01sSGYtLWVZVm5ocEh6ZW1CR1djUHZzT21ybWcwMkhXSzk0U1dnUWRfU3hiY1p5N3pFWEZlV3g0WHJ1SDNrWnJPVXgtOUQxUnBvVHc?oc=5",
           "source": "Manila Standard",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2027-01-01T09:04:09.000Z",
-          "snippet": "Introducing OpenDots 2: The clip-on earbuds that redefine everyday style Manila Standard",
-          "score": 26.9,
+          "published_at": "2027-01-01T12:31:25.000Z",
+          "snippet": "Redefine your daily rotation Manila Standard",
+          "score": 26.7,
           "flags": [
             {
               "id": "reit",
@@ -1080,18 +972,53 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "d834becb231da320",
-          "cluster_id": "bbc8f667bbd5",
+          "content_hash": "96acdf4c39fe654e",
+          "cluster_id": "6759b9d36934",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
               "source": "Manila Standard",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0RtalBfQWhudUpBZEpVTnhPaUlSWTBQTUpsS0d6YlVfLV9rWktNYk0xMXZjUkV2ZEk3Z1VWb253OE1NZlloZGJLdWZUeW5kcndsZ19mWldudE1BOGpjel9La25aN25FY01TdDV5TEpTMUItMlUxRnlDYUZUTWlsbE5BakhXOTR0cy0zanVvS1RlbGgyZVVKY0g5ZjhiclJON21LWjFQd2Zzc0pJeGc?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1Yi1LWUtKLWlia19UODhMc1JMRWpqOS1tVUJVeDFnS01sSGYtLWVZVm5ocEh6ZW1CR1djUHZzT21ybWcwMkhXSzk0U1dnUWRfU3hiY1p5N3pFWEZlV3g0WHJ1SDNrWnJPVXgtOUQxUnBvVHc?oc=5"
             }
           ],
-          "summary": "Introducing OpenDots 2: The clip-on earbuds that redefine everyday style Manila Standard…",
-          "status": "NEW"
+          "summary": "Redefine your daily rotation Manila Standard…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T18:40:52.750Z"
+        },
+        {
+          "id": "1697a75a75fc8c1e",
+          "title": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iT1FuTkFac3paaUJ5bGVsLUtmdVlWMXJNcG85RTliMzl1Q2FOSzM3UGlMd0tuQ1licl9ITGNQMEVmajc2QTNPS3lodnJ4ekNjQ2FMVEhDLUFZdlluQVBPX0l1aGt2c0FG?oc=5",
+          "source": "Motor1.com",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T11:51:19.000Z",
+          "snippet": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars Motor1.com",
+          "score": 26.5,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "29190cb7cb9c9d2a",
+          "cluster_id": "7a5b8ef3676a",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Motor1.com",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iT1FuTkFac3paaUJ5bGVsLUtmdVlWMXJNcG85RTliMzl1Q2FOSzM3UGlMd0tuQ1licl9ITGNQMEVmajc2QTNPS3lodnJ4ekNjQ2FMVEhDLUFZdlluQVBPX0l1aGt2c0FG?oc=5"
+            }
+          ],
+          "summary": "I Drove The Lexus LM Luxury Van In Japan—It Redefines Executive Cars Motor1.com…",
+          "status": "ONGOING",
+          "first_seen": "2026-06-03T07:50:52.500Z"
         },
         {
           "id": "ef5b1a336191109f",
@@ -1104,7 +1031,7 @@
           "feedWeight": 8,
           "published_at": "2027-01-01T09:01:03.000Z",
           "snippet": "The Carbotronics Power Frame: Ready to Redefine E-Bike Servicing and Repairability Bike Biz",
-          "score": 26.8,
+          "score": 25.7,
           "flags": [
             {
               "id": "reit",
@@ -1124,21 +1051,21 @@
             }
           ],
           "summary": "The Carbotronics Power Frame: Ready to Redefine E-Bike Servicing and Repairability Bike Biz…",
-          "status": "UPDATED",
+          "status": "ONGOING",
           "first_seen": "2027-01-01T13:29:52.140Z"
         },
         {
-          "id": "5ee1a7e1413a6bc9",
-          "title": "Iran Cracks America's Bunker Buster Code? Tehran's Nuclear Fortress Poses New Pentagon Puzzle",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVDIybk01c3ZubU0yYXBSQV9HS1FaRUlLaXhyWVJCTktmMVU4Y2NrV2FPVGFGcmwya1d2c3VBcWYwQjdnMTc3RWtPcERmM3BhTjc1UEZ3Ykcta3lnN19aaFlzbzFDUGVZQmJNRXJuR1cwaGxnOUFMT1FhSlpvekhFdV9XNExESjBvZ3NyemNXMDBLa1M5cEtlMlVWdktaeXYzZGx2QkJCT21OMmRjSHhGenpfakcxRVczX2RQYl9jNzFzZWZTWlFyQTRuWHpycjV2eV84ZFdmNWtwbU41Uy0zYktwRS1SZms0am0yaFVqYmdUOWts0gH6AUFVX3lxTE9YVVNCVW13ekpJdF91U1NCc2FfVTBEVnM1aEx5dkp4X3c2Nl9vN0l2OXNFTjk0a280cFJZWXZnLTdyLVlKQ05fMTI2YU1vR04wLTJ1Rll0eFhjVWNjMEFJYTliOFNXVnh2ZTRGNmM2MXpQRlZRR1JCOU9NS2tpSW9sUE43dVNBS0EyRzg2d3dmTEhnVnkwWHZLWENTVnVOaXNJSE5MXzVlRTNYYXNfWTlHeUhXMnpTT3NhZ3hYVUhGSUFJb0pZVGNTU3NvQ3pSdFA3UG4zeGktRUFYeDB0VF83R0Jua0JJRWl0R0w2LTBDUElrSXkwejZydlE?oc=5",
-          "source": "The Times of India",
+          "id": "c74c75f1132fed28",
+          "title": "2027 Outlook: AI and Digital Health Set to Redefine India's Cardiovascular Care",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcTYxQ0xpRVF2WmY4SUloRFV6dm52eVk1TmI4dnJjWmFTazZXdjFkLWJpYTdsczF1MnVPR3FLQTZDSVVLaERWeWNtREJudWNTRUFiNWZQYmVDY0tvNTJnYlVfSDNjMkZDMV85SlBUa240R0pVd3VxT19FUThnOUVVNHViY1NYVnZhV3BCOVFDRFl4V3IxaFViRjM3d2NBTHlIYjFLa1ktclhENU1PY2MxN01UN2gzeXB1aHR1bjcxblp5VDJE?oc=5",
+          "source": "BioSpectrum India",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2027-01-01T09:33:01.000Z",
-          "snippet": "Iran Cracks America's Bunker Buster Code? Tehran's Nuclear Fortress Poses New Pentagon Puzzle The Times of India",
-          "score": 26,
+          "published_at": "2027-01-01T09:03:14.000Z",
+          "snippet": "2027 Outlook: AI and Digital Health Set to Redefine India's Cardiovascular Care BioSpectrum India",
+          "score": 25.7,
           "flags": [
             {
               "id": "reit",
@@ -1147,132 +1074,18 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "ce0bbc1b1a99c793",
-          "cluster_id": "aef5af0e12a2",
+          "content_hash": "2351942b5edc0d4d",
+          "cluster_id": "40bec04524a0",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "The Times of India",
-              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVDIybk01c3ZubU0yYXBSQV9HS1FaRUlLaXhyWVJCTktmMVU4Y2NrV2FPVGFGcmwya1d2c3VBcWYwQjdnMTc3RWtPcERmM3BhTjc1UEZ3Ykcta3lnN19aaFlzbzFDUGVZQmJNRXJuR1cwaGxnOUFMT1FhSlpvekhFdV9XNExESjBvZ3NyemNXMDBLa1M5cEtlMlVWdktaeXYzZGx2QkJCT21OMmRjSHhGenpfakcxRVczX2RQYl9jNzFzZWZTWlFyQTRuWHpycjV2eV84ZFdmNWtwbU41Uy0zYktwRS1SZms0am0yaFVqYmdUOWts0gH6AUFVX3lxTE9YVVNCVW13ekpJdF91U1NCc2FfVTBEVnM1aEx5dkp4X3c2Nl9vN0l2OXNFTjk0a280cFJZWXZnLTdyLVlKQ05fMTI2YU1vR04wLTJ1Rll0eFhjVWNjMEFJYTliOFNXVnh2ZTRGNmM2MXpQRlZRR1JCOU9NS2tpSW9sUE43dVNBS0EyRzg2d3dmTEhnVnkwWHZLWENTVnVOaXNJSE5MXzVlRTNYYXNfWTlHeUhXMnpTT3NhZ3hYVUhGSUFJb0pZVGNTU3NvQ3pSdFA3UG4zeGktRUFYeDB0VF83R0Jua0JJRWl0R0w2LTBDUElrSXkwejZydlE?oc=5"
+              "source": "BioSpectrum India",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcTYxQ0xpRVF2WmY4SUloRFV6dm52eVk1TmI4dnJjWmFTazZXdjFkLWJpYTdsczF1MnVPR3FLQTZDSVVLaERWeWNtREJudWNTRUFiNWZQYmVDY0tvNTJnYlVfSDNjMkZDMV85SlBUa240R0pVd3VxT19FUThnOUVVNHViY1NYVnZhV3BCOVFDRFl4V3IxaFViRjM3d2NBTHlIYjFLa1ktclhENU1PY2MxN01UN2gzeXB1aHR1bjcxblp5VDJE?oc=5"
             }
           ],
-          "summary": "Iran Cracks America's Bunker Buster Code?…",
-          "status": "ONGOING",
-          "first_seen": "2027-01-01T13:29:52.140Z"
-        },
-        {
-          "id": "8ba713c4fdd745a5",
-          "title": "Crystal Gazing 2027: Noopur Sharma on why AI discovery & brand desirability will redefine PR",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMENGUHhEZlNVdWVsYWhlc0NNWmFfM1doc0czbEk5YU8tTjRzWU1uTDdFaEtjay1sbXFNX0xZV3AzRXZiYTZhRXZpbnk1QnBQMTM3b2NFQUZ3eTN3dVo2SmwwX0NlZnR1Vm1NRlpza2xLT2pQSThva2JpTFcxbkxFNlE1SGdQb3R2ejg0cDlNWTh4d0RpY2JPaVViRXZud2RDQjBaa2ZlNjRlOVFTcXdDWGlhUHFaY1k1Uk1iRUNFYWZKZw?oc=5",
-          "source": "Adgully",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2027-01-01T06:07:00.000Z",
-          "snippet": "Crystal Gazing 2027: Noopur Sharma on why AI discovery & brand desirability will redefine PR Adgully",
-          "score": 26,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "3fbe3336052e72e3",
-          "cluster_id": "35056545d2b1",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Adgully",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMENGUHhEZlNVdWVsYWhlc0NNWmFfM1doc0czbEk5YU8tTjRzWU1uTDdFaEtjay1sbXFNX0xZV3AzRXZiYTZhRXZpbnk1QnBQMTM3b2NFQUZ3eTN3dVo2SmwwX0NlZnR1Vm1NRlpza2xLT2pQSThva2JpTFcxbkxFNlE1SGdQb3R2ejg0cDlNWTh4d0RpY2JPaVViRXZud2RDQjBaa2ZlNjRlOVFTcXdDWGlhUHFaY1k1Uk1iRUNFYWZKZw?oc=5"
-            }
-          ],
-          "summary": "Crystal Gazing 2027: Noopur Sharma on why AI discovery & brand desirability will redefine PR Adgully…",
-          "status": "ONGOING",
-          "first_seen": "2027-01-01T13:29:52.140Z"
-        },
-        {
-          "id": "c4f1a69085d8242c",
-          "title": "India’s Republic Day invitation to AKD: Proud moment for Sri Lanka and opportunity to redefine our future",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbWloUlV5XzlnUGxnQ0dzR3hwMjZ5SnJteC01MTlIeEowelp1ZDVDbkZXYU5kbjdUdUhlOWxGNktxMzAtZmplR2JNQVNjTzhBWml4OGstOWJuaGNyb1F5M0puNV9XZ1FLUFQ1dU83VzB3aDZVajVkUEJCSkR5emRZcUNaNTI3MnJ6NDd5cmEzRDZ1RVBGWDZISWcxeWltRFg3bUFhNGNMSE5FRDduUHV0b3RnQzFRVDZmcWhiS3VYak1KUXZjZUl6dW5aUkFJSEJMY2JVMHdHQ1M3UUZOUTcwblFBWGJnRU1RRHc?oc=5",
-          "source": "Magzter",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2027-01-01T05:37:43.000Z",
-          "snippet": "India’s Republic Day invitation to AKD: Proud moment for Sri Lanka and opportunity to redefine our future Magzter",
-          "score": 25.8,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "50a12defaa7e7bc3",
-          "cluster_id": "727e0fc03874",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Magzter",
-              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbWloUlV5XzlnUGxnQ0dzR3hwMjZ5SnJteC01MTlIeEowelp1ZDVDbkZXYU5kbjdUdUhlOWxGNktxMzAtZmplR2JNQVNjTzhBWml4OGstOWJuaGNyb1F5M0puNV9XZ1FLUFQ1dU83VzB3aDZVajVkUEJCSkR5emRZcUNaNTI3MnJ6NDd5cmEzRDZ1RVBGWDZISWcxeWltRFg3bUFhNGNMSE5FRDduUHV0b3RnQzFRVDZmcWhiS3VYak1KUXZjZUl6dW5aUkFJSEJMY2JVMHdHQ1M3UUZOUTcwblFBWGJnRU1RRHc?oc=5"
-            }
-          ],
-          "summary": "India’s Republic Day invitation to AKD: Proud moment for Sri Lanka and opportunity to redefine our future Magzter…",
-          "status": "ONGOING",
-          "first_seen": "2027-01-01T13:29:52.140Z"
-        },
-        {
-          "id": "b45aa80359dd54f5",
-          "title": "New Fortress Energy Resumes LNG Production at FLNG 1 Offshore Mexico",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWUzeFAyeUR6dXZpWHc5Tnp0d3c4M2tUVFJRVWVMbVI1X2NWNzlUSVgycVFieU91RGdJcmlHNlFvQTNNNnNnQUtPMUpDekppMmplNWYxZ29hSHg4bnlBVFRWMlVlalFwemJyTkRYaE5ScjZUbnEzZWFLM0xqM2NMOFFPN1c0VGZaT1VEZ1lJTFpQM0dIMTJuZnoxTXk0NXJjNTRaQ3BYNVpXTDRSQWc?oc=5",
-          "source": "Zacks Investment Research",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-31T16:02:12.000Z",
-          "snippet": "New Fortress Energy Resumes LNG Production at FLNG 1 Offshore Mexico Zacks Investment Research",
-          "score": 25.3,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "635410e5c20b22be",
-          "cluster_id": "7eab42ebabba",
-          "duplicate_count": 3,
-          "also_in": [
-            "Yahoo Finance",
-            "TradingView"
-          ],
-          "all_links": [
-            {
-              "source": "Zacks Investment Research",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWUzeFAyeUR6dXZpWHc5Tnp0d3c4M2tUVFJRVWVMbVI1X2NWNzlUSVgycVFieU91RGdJcmlHNlFvQTNNNnNnQUtPMUpDekppMmplNWYxZ29hSHg4bnlBVFRWMlVlalFwemJyTkRYaE5ScjZUbnEzZWFLM0xqM2NMOFFPN1c0VGZaT1VEZ1lJTFpQM0dIMTJuZnoxTXk0NXJjNTRaQ3BYNVpXTDRSQWc?oc=5"
-            },
-            {
-              "source": "Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDB2RnBLbENRZXQ1QmN2dW50ZkVNbHowVnZwT190RHRCRUhmVHFfcE5Dc3pkd3pxdVo2TnJZRi1sZ0NMdXdxVlUyLUtxalJmSC1LSlladThTYlJRbHZzZUp1X1RoM2dJc2xHUjEwUUY1OU52alE4VzlkeVJRVF9oS29pM3k2b05qakJ0aTJULUw1WXpFME53Tzk0dw?oc=5"
-            },
-            {
-              "source": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVW5BZUNNSnR4cHBLa3FjcHZqTVpmTWlyeFNNX1U3NHVrcTNEZ3E1VmZDWkVpN0h4VUZySEt3MUI5bERLdWxFOTh5d3k4MEN4ejNlZjhfYXphRFFYTGYtamdjNjFTUHpyeG9tOXJHcFAzU0FUWnFoSkVPbjNpUDZ4LW9tdFpwMzBSaGNZWjZmV0hkb0N1dWhva3JQZnFMejNGaTFqUFVkTTVaV2t4MXl6cm9XZXhxQ3d2aXlvSzY5RzZ3UQ?oc=5"
-            }
-          ],
-          "summary": "New Fortress Energy Resumes LNG Production at FLNG 1 Offshore Mexico Zacks Investment Research…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-31T22:28:13.241Z"
+          "summary": "2027 Outlook: AI and Digital Health Set to Redefine India's Cardiovascular Care BioSpectrum India…",
+          "status": "NEW"
         },
         {
           "id": "59354260a96857b8",
@@ -1354,6 +1167,187 @@
           "first_seen": "2026-12-30T12:41:07.474Z"
         },
         {
+          "id": "8ba713c4fdd745a5",
+          "title": "Crystal Gazing 2027: Noopur Sharma on why AI discovery & brand desirability will redefine PR",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMENGUHhEZlNVdWVsYWhlc0NNWmFfM1doc0czbEk5YU8tTjRzWU1uTDdFaEtjay1sbXFNX0xZV3AzRXZiYTZhRXZpbnk1QnBQMTM3b2NFQUZ3eTN3dVo2SmwwX0NlZnR1Vm1NRlpza2xLT2pQSThva2JpTFcxbkxFNlE1SGdQb3R2ejg0cDlNWTh4d0RpY2JPaVViRXZud2RDQjBaa2ZlNjRlOVFTcXdDWGlhUHFaY1k1Uk1iRUNFYWZKZw?oc=5",
+          "source": "Adgully",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T06:07:00.000Z",
+          "snippet": "Crystal Gazing 2027: Noopur Sharma on why AI discovery & brand desirability will redefine PR Adgully",
+          "score": 25,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "3fbe3336052e72e3",
+          "cluster_id": "35056545d2b1",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Adgully",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMENGUHhEZlNVdWVsYWhlc0NNWmFfM1doc0czbEk5YU8tTjRzWU1uTDdFaEtjay1sbXFNX0xZV3AzRXZiYTZhRXZpbnk1QnBQMTM3b2NFQUZ3eTN3dVo2SmwwX0NlZnR1Vm1NRlpza2xLT2pQSThva2JpTFcxbkxFNlE1SGdQb3R2ejg0cDlNWTh4d0RpY2JPaVViRXZud2RDQjBaa2ZlNjRlOVFTcXdDWGlhUHFaY1k1Uk1iRUNFYWZKZw?oc=5"
+            }
+          ],
+          "summary": "Crystal Gazing 2027: Noopur Sharma on why AI discovery & brand desirability will redefine PR Adgully…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T13:29:52.140Z"
+        },
+        {
+          "id": "3633bc3dc87e4691",
+          "title": "How widespread economic growth may redefine India's investment landscape",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORFBFR1ktLWRtV25ZeUN6S3lIcHNEVmFPMXBrZExmNEtXeDNNcDJ1bmtaWlBQZElpc0xKeVdOVXV3QkU0dGZYcE5JM1dQY2FkOFhOYWVpZFdhRUx0azBXd200R3hkeFQwajd2NF9FZkJZZ3Y3NHlSVzBxM2l3dm9Wa25NYjJfdVFteTQxMWgxZEloRUJzZDNwc0Fibk1Oblk?oc=5",
+          "source": "FlipItMoney",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-30T05:17:02.000Z",
+          "snippet": "How widespread economic growth may redefine India's investment landscape FlipItMoney",
+          "score": 25,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "positive",
+          "content_hash": "d6907b514b3cb363",
+          "cluster_id": "4969c2b1e9d0",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "FlipItMoney",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORFBFR1ktLWRtV25ZeUN6S3lIcHNEVmFPMXBrZExmNEtXeDNNcDJ1bmtaWlBQZElpc0xKeVdOVXV3QkU0dGZYcE5JM1dQY2FkOFhOYWVpZFdhRUx0azBXd200R3hkeFQwajd2NF9FZkJZZ3Y3NHlSVzBxM2l3dm9Wa25NYjJfdVFteTQxMWgxZEloRUJzZDNwc0Fibk1Oblk?oc=5"
+            }
+          ],
+          "summary": "How widespread economic growth may redefine India's investment landscape FlipItMoney…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-30T12:41:07.474Z"
+        },
+        {
+          "id": "5ee1a7e1413a6bc9",
+          "title": "Iran Cracks America's Bunker Buster Code? Tehran's Nuclear Fortress Poses New Pentagon Puzzle",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVDIybk01c3ZubU0yYXBSQV9HS1FaRUlLaXhyWVJCTktmMVU4Y2NrV2FPVGFGcmwya1d2c3VBcWYwQjdnMTc3RWtPcERmM3BhTjc1UEZ3Ykcta3lnN19aaFlzbzFDUGVZQmJNRXJuR1cwaGxnOUFMT1FhSlpvekhFdV9XNExESjBvZ3NyemNXMDBLa1M5cEtlMlVWdktaeXYzZGx2QkJCT21OMmRjSHhGenpfakcxRVczX2RQYl9jNzFzZWZTWlFyQTRuWHpycjV2eV84ZFdmNWtwbU41Uy0zYktwRS1SZms0am0yaFVqYmdUOWts0gH6AUFVX3lxTE9YVVNCVW13ekpJdF91U1NCc2FfVTBEVnM1aEx5dkp4X3c2Nl9vN0l2OXNFTjk0a280cFJZWXZnLTdyLVlKQ05fMTI2YU1vR04wLTJ1Rll0eFhjVWNjMEFJYTliOFNXVnh2ZTRGNmM2MXpQRlZRR1JCOU9NS2tpSW9sUE43dVNBS0EyRzg2d3dmTEhnVnkwWHZLWENTVnVOaXNJSE5MXzVlRTNYYXNfWTlHeUhXMnpTT3NhZ3hYVUhGSUFJb0pZVGNTU3NvQ3pSdFA3UG4zeGktRUFYeDB0VF83R0Jua0JJRWl0R0w2LTBDUElrSXkwejZydlE?oc=5",
+          "source": "The Times of India",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T09:33:01.000Z",
+          "snippet": "Iran Cracks America's Bunker Buster Code? Tehran's Nuclear Fortress Poses New Pentagon Puzzle The Times of India",
+          "score": 24.9,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "ce0bbc1b1a99c793",
+          "cluster_id": "aef5af0e12a2",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Times of India",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVDIybk01c3ZubU0yYXBSQV9HS1FaRUlLaXhyWVJCTktmMVU4Y2NrV2FPVGFGcmwya1d2c3VBcWYwQjdnMTc3RWtPcERmM3BhTjc1UEZ3Ykcta3lnN19aaFlzbzFDUGVZQmJNRXJuR1cwaGxnOUFMT1FhSlpvekhFdV9XNExESjBvZ3NyemNXMDBLa1M5cEtlMlVWdktaeXYzZGx2QkJCT21OMmRjSHhGenpfakcxRVczX2RQYl9jNzFzZWZTWlFyQTRuWHpycjV2eV84ZFdmNWtwbU41Uy0zYktwRS1SZms0am0yaFVqYmdUOWts0gH6AUFVX3lxTE9YVVNCVW13ekpJdF91U1NCc2FfVTBEVnM1aEx5dkp4X3c2Nl9vN0l2OXNFTjk0a280cFJZWXZnLTdyLVlKQ05fMTI2YU1vR04wLTJ1Rll0eFhjVWNjMEFJYTliOFNXVnh2ZTRGNmM2MXpQRlZRR1JCOU9NS2tpSW9sUE43dVNBS0EyRzg2d3dmTEhnVnkwWHZLWENTVnVOaXNJSE5MXzVlRTNYYXNfWTlHeUhXMnpTT3NhZ3hYVUhGSUFJb0pZVGNTU3NvQ3pSdFA3UG4zeGktRUFYeDB0VF83R0Jua0JJRWl0R0w2LTBDUElrSXkwejZydlE?oc=5"
+            }
+          ],
+          "summary": "Iran Cracks America's Bunker Buster Code?…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T13:29:52.140Z"
+        },
+        {
+          "id": "c4f1a69085d8242c",
+          "title": "India’s Republic Day invitation to AKD: Proud moment for Sri Lanka and opportunity to redefine our future",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbWloUlV5XzlnUGxnQ0dzR3hwMjZ5SnJteC01MTlIeEowelp1ZDVDbkZXYU5kbjdUdUhlOWxGNktxMzAtZmplR2JNQVNjTzhBWml4OGstOWJuaGNyb1F5M0puNV9XZ1FLUFQ1dU83VzB3aDZVajVkUEJCSkR5emRZcUNaNTI3MnJ6NDd5cmEzRDZ1RVBGWDZISWcxeWltRFg3bUFhNGNMSE5FRDduUHV0b3RnQzFRVDZmcWhiS3VYak1KUXZjZUl6dW5aUkFJSEJMY2JVMHdHQ1M3UUZOUTcwblFBWGJnRU1RRHc?oc=5",
+          "source": "Magzter",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T05:37:43.000Z",
+          "snippet": "India’s Republic Day invitation to AKD: Proud moment for Sri Lanka and opportunity to redefine our future Magzter",
+          "score": 24.9,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "50a12defaa7e7bc3",
+          "cluster_id": "727e0fc03874",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Magzter",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbWloUlV5XzlnUGxnQ0dzR3hwMjZ5SnJteC01MTlIeEowelp1ZDVDbkZXYU5kbjdUdUhlOWxGNktxMzAtZmplR2JNQVNjTzhBWml4OGstOWJuaGNyb1F5M0puNV9XZ1FLUFQ1dU83VzB3aDZVajVkUEJCSkR5emRZcUNaNTI3MnJ6NDd5cmEzRDZ1RVBGWDZISWcxeWltRFg3bUFhNGNMSE5FRDduUHV0b3RnQzFRVDZmcWhiS3VYak1KUXZjZUl6dW5aUkFJSEJMY2JVMHdHQ1M3UUZOUTcwblFBWGJnRU1RRHc?oc=5"
+            }
+          ],
+          "summary": "India’s Republic Day invitation to AKD: Proud moment for Sri Lanka and opportunity to redefine our future Magzter…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T13:29:52.140Z"
+        },
+        {
+          "id": "b45aa80359dd54f5",
+          "title": "New Fortress Energy Resumes LNG Production at FLNG 1 Offshore Mexico",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWUzeFAyeUR6dXZpWHc5Tnp0d3c4M2tUVFJRVWVMbVI1X2NWNzlUSVgycVFieU91RGdJcmlHNlFvQTNNNnNnQUtPMUpDekppMmplNWYxZ29hSHg4bnlBVFRWMlVlalFwemJyTkRYaE5ScjZUbnEzZWFLM0xqM2NMOFFPN1c0VGZaT1VEZ1lJTFpQM0dIMTJuZnoxTXk0NXJjNTRaQ3BYNVpXTDRSQWc?oc=5",
+          "source": "Zacks Investment Research",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T16:02:12.000Z",
+          "snippet": "New Fortress Energy Resumes LNG Production at FLNG 1 Offshore Mexico Zacks Investment Research",
+          "score": 24.8,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "635410e5c20b22be",
+          "cluster_id": "7eab42ebabba",
+          "duplicate_count": 3,
+          "also_in": [
+            "Yahoo Finance",
+            "TradingView"
+          ],
+          "all_links": [
+            {
+              "source": "Zacks Investment Research",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWUzeFAyeUR6dXZpWHc5Tnp0d3c4M2tUVFJRVWVMbVI1X2NWNzlUSVgycVFieU91RGdJcmlHNlFvQTNNNnNnQUtPMUpDekppMmplNWYxZ29hSHg4bnlBVFRWMlVlalFwemJyTkRYaE5ScjZUbnEzZWFLM0xqM2NMOFFPN1c0VGZaT1VEZ1lJTFpQM0dIMTJuZnoxTXk0NXJjNTRaQ3BYNVpXTDRSQWc?oc=5"
+            },
+            {
+              "source": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDB2RnBLbENRZXQ1QmN2dW50ZkVNbHowVnZwT190RHRCRUhmVHFfcE5Dc3pkd3pxdVo2TnJZRi1sZ0NMdXdxVlUyLUtxalJmSC1LSlladThTYlJRbHZzZUp1X1RoM2dJc2xHUjEwUUY1OU52alE4VzlkeVJRVF9oS29pM3k2b05qakJ0aTJULUw1WXpFME53Tzk0dw?oc=5"
+            },
+            {
+              "source": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVW5BZUNNSnR4cHBLa3FjcHZqTVpmTWlyeFNNX1U3NHVrcTNEZ3E1VmZDWkVpN0h4VUZySEt3MUI5bERLdWxFOTh5d3k4MEN4ejNlZjhfYXphRFFYTGYtamdjNjFTUHpyeG9tOXJHcFAzU0FUWnFoSkVPbjNpUDZ4LW9tdFpwMzBSaGNZWjZmV0hkb0N1dWhva3JQZnFMejNGaTFqUFVkTTVaV2t4MXl6cm9XZXhxQ3d2aXlvSzY5RzZ3UQ?oc=5"
+            }
+          ],
+          "summary": "New Fortress Energy Resumes LNG Production at FLNG 1 Offshore Mexico Zacks Investment Research…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T22:28:13.241Z"
+        },
+        {
           "id": "de42cdfd84caa79e",
           "title": "Mamitha Baiju's Versatile Performances Redefine Industry Expectations in 2026",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdzBqOGoyZGhPR2pYcVFDMFU0Sk1XaGItX3QtYWVYMEVsdWZNMmhPdEc1Ti1ReFdVcDB5SXJDZ2s2OEkzU3NmWHVsTWNyRlJ1Mk9YbkNmWlh3c2dfNmdZSzMwcFRnRG01VWFTaHlNaThlOTJFNmMzRWtvYTlUeEJlNDY2ajFKaTJ6QzVYSkFnaXE2NFlCOThhUTl2NA?oc=5",
@@ -1364,7 +1358,7 @@
           "feedWeight": 8,
           "published_at": "2027-01-01T02:18:47.000Z",
           "snippet": "Mamitha Baiju's Versatile Performances Redefine Industry Expectations in 2026 Ratopati",
-          "score": 25,
+          "score": 24.3,
           "flags": [
             {
               "id": "reit",
@@ -1394,51 +1388,17 @@
           "first_seen": "2027-01-01T13:29:52.140Z"
         },
         {
-          "id": "1baf9341a5698adc",
-          "title": "Key facts: SEGRO holding fell; Syquant Capital and Glazer Capital, LLC filed disclosures",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcWpzV2NDVjhpNnZvZlhFMU45QTNZdy15NUtsRG5aYWlEeHk0QkFaZGQ5ZUExRDV6VVZaLWRoU0x4ZFdVbVU1OXBRUjl6T084Q2otOFZXUEp4OHZ1RHFlanNLTnRMdDI2WTg4dVB0SVVkRXZTYjdsZURWc0VvSEhfXzd3a2hTS2xXTUxfMEppRXc5bUlSWVhsN2lFNENwcExSQjhsVnR6d2dJLXVoeTloSk1RRzRyVF9Eek9acENMV2FodFR5ZHYwd1k1MXFPQlowRGRoOC1vcXUwS09WcEs2Qw?oc=5",
-          "source": "TradingView",
-          "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2027-01-01T08:00:00.000Z",
-          "snippet": "Key facts: SEGRO holding fell; Syquant Capital and Glazer Capital, LLC filed disclosures TradingView",
-          "score": 24.5,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "f64ea64e13af5824",
-          "cluster_id": "c0f60f6a5eeb",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcWpzV2NDVjhpNnZvZlhFMU45QTNZdy15NUtsRG5aYWlEeHk0QkFaZGQ5ZUExRDV6VVZaLWRoU0x4ZFdVbVU1OXBRUjl6T084Q2otOFZXUEp4OHZ1RHFlanNLTnRMdDI2WTg4dVB0SVVkRXZTYjdsZURWc0VvSEhfXzd3a2hTS2xXTUxfMEppRXc5bUlSWVhsN2lFNENwcExSQjhsVnR6d2dJLXVoeTloSk1RRzRyVF9Eek9acENMV2FodFR5ZHYwd1k1MXFPQlowRGRoOC1vcXUwS09WcEs2Qw?oc=5"
-            }
-          ],
-          "summary": "Key facts: SEGRO holding fell; Syquant Capital and Glazer Capital, LLC filed disclosures TradingView…",
-          "status": "ONGOING",
-          "first_seen": "2027-01-01T13:29:52.140Z"
-        },
-        {
-          "id": "947e07d16a13f4d5",
-          "title": "St. Kitts Restored Its Historic Brimstone Hill Fortress, a UNESCO Site Since 1999",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZVdRR2paVk90U0dvVVhXLV9ITjlCbWFLM0tWcDNYWHIzc0ZfYUMzQV9od1NUS2FOX2tIaDUzMzNNNXBsdDBTSElBejZ0X2dWTkpza19PQjJQcFU2UmJnSDlrVE1RMUs5bHRuYmpZR0RXdWdXVHo5QWNjUXNnWWZTV2pGVllVekNGNHZRbnZyNFcyOV9kS0FKWFp6dlJfRVpCWEFocTRVcHZkLXBWNWlQaV9rT0NleW04WGlTMg?oc=5",
-          "source": "Shockya",
+          "id": "53138fbfd2d87b50",
+          "title": "Fortress Real Estate Investments Ltd (81G.MU) Company Profile & Facts - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fcUdUZS1Hbms3VDhrWnFXQWZEOTdtWVQ3cHA3UHhpZE43T2JpSGZTTGtsZnc5OVg3aHZ3Nm9JNHBtYUFBQVNMUEI4Zm1uQzhKb1k2T05Ca3ZaVmhTV2E0?oc=5",
+          "source": "Yahoo! Finance Canada",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2027-01-01T04:02:29.000Z",
-          "snippet": "St. Kitts Restored Its Historic Brimstone Hill Fortress, a UNESCO Site Since 1999 Shockya",
-          "score": 24.4,
+          "published_at": "2026-12-30T12:01:45.000Z",
+          "snippet": "Fortress Real Estate Investments Ltd (81G.MU) Company Profile & Facts - Yahoo Finance Yahoo! Finance Canada",
+          "score": 24,
           "flags": [
             {
               "id": "reit",
@@ -1447,17 +1407,66 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "45983c9a66de309d",
-          "cluster_id": "f7fa785ea31f",
-          "duplicate_count": 1,
-          "also_in": [],
+          "content_hash": "e62e24a00c5236d5",
+          "cluster_id": "5609d58f05dd",
+          "duplicate_count": 3,
+          "also_in": [
+            "Yahoo! Finance Canada"
+          ],
           "all_links": [
             {
-              "source": "Shockya",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZVdRR2paVk90U0dvVVhXLV9ITjlCbWFLM0tWcDNYWHIzc0ZfYUMzQV9od1NUS2FOX2tIaDUzMzNNNXBsdDBTSElBejZ0X2dWTkpza19PQjJQcFU2UmJnSDlrVE1RMUs5bHRuYmpZR0RXdWdXVHo5QWNjUXNnWWZTV2pGVllVekNGNHZRbnZyNFcyOV9kS0FKWFp6dlJfRVpCWEFocTRVcHZkLXBWNWlQaV9rT0NleW04WGlTMg?oc=5"
+              "source": "Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fcUdUZS1Hbms3VDhrWnFXQWZEOTdtWVQ3cHA3UHhpZE43T2JpSGZTTGtsZnc5OVg3aHZ3Nm9JNHBtYUFBQVNMUEI4Zm1uQzhKb1k2T05Ca3ZaVmhTV2E0?oc=5"
+            },
+            {
+              "source": "Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HRWs3TmM1Y1o1U0pXNWoxUm9yYnJTSTJrUm9rODRRd0ZzbEFsU3FiM3pFMmUtOWE4ZmUyMjFqN1NFNVRuLUNUSGhVdXpRa0FJNVVmemVJSzBVZ00?oc=5"
+            },
+            {
+              "source": "Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OTnpDbndHcXZUQ21XTDh6WVNjN2JtRkRKX0xhajJTVTVEMzI4YVI5MW5CWWNXUVliWFQ3cG9pU2RoSEJ4QWJhRnlaU2NzX3Q4OFZES2xhbHlVLXpXYzM0?oc=5"
             }
           ],
-          "summary": "St. Kitts Restored Its Historic Brimstone Hill Fortress, a UNESCO Site Since 1999 Shockya…",
+          "summary": "Fortress Real Estate Investments Ltd (81G.MU) Company Profile & Facts - Yahoo Finance Yahoo!…",
+          "status": "NEW"
+        },
+        {
+          "id": "c7cd80c80e18bc0f",
+          "title": "Fortress Real Estate Investments Ltd (81G.MU) Stock Price, News, Quote & History",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RNzNNcEpIc3NVTmR3TjhISnVQOTdxV1ZxZzlrdFo4NjZ2NkIxSGc1WVgtb2RVVk1kSmpjSmdkcWZOekZKZVA2UjVjVTNIVU9OQ3YtOA?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-30T12:01:45.000Z",
+          "snippet": "Fortress Real Estate Investments Ltd (81G.MU) Stock Price, News, Quote & History Yahoo! Finance Canada",
+          "score": 24,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "e31448964aea4106",
+          "cluster_id": "60a2eb950a9d",
+          "duplicate_count": 2,
+          "also_in": [
+            "Yahoo! Finance Canada"
+          ],
+          "all_links": [
+            {
+              "source": "Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RNzNNcEpIc3NVTmR3TjhISnVQOTdxV1ZxZzlrdFo4NjZ2NkIxSGc1WVgtb2RVVk1kSmpjSmdkcWZOekZKZVA2UjVjVTNIVU9OQ3YtOA?oc=5"
+            },
+            {
+              "source": "Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pWldkMVNWWWdyNWJyakpyd3p6Y3ZoRG8wdGFKUGR2ZFB5S0NZZnBCdE55cjBQZVZxWWlaRHp3R2RMd0hWSmNYTTdkTWV0MkJMTS1DbnhyNVFHcjd6ZGZwS1FKTHc?oc=5"
+            }
+          ],
+          "summary": "Fortress Real Estate Investments Ltd (81G.MU) Stock Price, News, Quote & History Yahoo!…",
           "status": "ONGOING",
           "first_seen": "2027-01-01T13:29:52.140Z"
         },
@@ -1472,7 +1481,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T22:57:32.000Z",
           "snippet": "AI will redefine vulnerability management and remediation in 2027 SC Media",
-          "score": 24.3,
+          "score": 23.7,
           "flags": [
             {
               "id": "reit",
@@ -1496,6 +1505,40 @@
           "first_seen": "2027-01-01T13:29:52.140Z"
         },
         {
+          "id": "947e07d16a13f4d5",
+          "title": "St. Kitts Restored Its Historic Brimstone Hill Fortress, a UNESCO Site Since 1999",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZVdRR2paVk90U0dvVVhXLV9ITjlCbWFLM0tWcDNYWHIzc0ZfYUMzQV9od1NUS2FOX2tIaDUzMzNNNXBsdDBTSElBejZ0X2dWTkpza19PQjJQcFU2UmJnSDlrVE1RMUs5bHRuYmpZR0RXdWdXVHo5QWNjUXNnWWZTV2pGVllVekNGNHZRbnZyNFcyOV9kS0FKWFp6dlJfRVpCWEFocTRVcHZkLXBWNWlQaV9rT0NleW04WGlTMg?oc=5",
+          "source": "Shockya",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T04:02:29.000Z",
+          "snippet": "St. Kitts Restored Its Historic Brimstone Hill Fortress, a UNESCO Site Since 1999 Shockya",
+          "score": 23.6,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "45983c9a66de309d",
+          "cluster_id": "f7fa785ea31f",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Shockya",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZVdRR2paVk90U0dvVVhXLV9ITjlCbWFLM0tWcDNYWHIzc0ZfYUMzQV9od1NUS2FOX2tIaDUzMzNNNXBsdDBTSElBejZ0X2dWTkpza19PQjJQcFU2UmJnSDlrVE1RMUs5bHRuYmpZR0RXdWdXVHo5QWNjUXNnWWZTV2pGVllVekNGNHZRbnZyNFcyOV9kS0FKWFp6dlJfRVpCWEFocTRVcHZkLXBWNWlQaV9rT0NleW04WGlTMg?oc=5"
+            }
+          ],
+          "summary": "St. Kitts Restored Its Historic Brimstone Hill Fortress, a UNESCO Site Since 1999 Shockya…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T13:29:52.140Z"
+        },
+        {
           "id": "64758aa57265a58c",
           "title": "News | Ottawa office-to-apartment conversion enters receivership as area vacancies rise",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOS0weWhPTGhlX0diRkR5ODAwckpMVGRzaVBRTF9wUFBxSXlBbWRsSGkwUVh0WHJlZWZnQ3ZrWTlzQjkzbjdHdGVTQ3hPMUNFNkQyd3VXSEhEdmNIaFBuLXpvTDR5SU11cWZPQ3JDMGVsNVRILUo4UkNHYmdOVWdnOFNZS0JKeFdSX21WTXhINlRZV2VnSm5NWVVtQXRKa3BraFBfaFdJR1hNbGhXS0E4bzRIXzB6ZkNNOVFXVXJ3?oc=5",
@@ -1506,7 +1549,7 @@
           "feedWeight": 7,
           "published_at": "2026-12-31T21:16:46.000Z",
           "snippet": "News | Ottawa office-to-apartment conversion enters receivership as area vacancies rise CoStar",
-          "score": 24,
+          "score": 23.5,
           "flags": [
             {
               "id": "distress",
@@ -1530,17 +1573,17 @@
           "first_seen": "2026-12-31T22:28:13.241Z"
         },
         {
-          "id": "79f8ce053eaf3cbd",
-          "title": "Fortress Real Estate Investments Ltd (81G.MU) Latest Stock News & Headlines - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GMmFXNE9HWnRtWi1wOGV6X2dYSFRGMTJXdmdEM2J2VHQyTmZwWnk4VG9qUHViMC1QRXc0OFZFckxPQktWSjZGbkdaUGwteDRFV3pPWW5uZnhyMUU?oc=5",
-          "source": "Yahoo! Finance Canada",
+          "id": "1baf9341a5698adc",
+          "title": "Key facts: SEGRO holding fell; Syquant Capital and Glazer Capital, LLC filed disclosures",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcWpzV2NDVjhpNnZvZlhFMU45QTNZdy15NUtsRG5aYWlEeHk0QkFaZGQ5ZUExRDV6VVZaLWRoU0x4ZFdVbVU1OXBRUjl6T084Q2otOFZXUEp4OHZ1RHFlanNLTnRMdDI2WTg4dVB0SVVkRXZTYjdsZURWc0VvSEhfXzd3a2hTS2xXTUxfMEppRXc5bUlSWVhsN2lFNENwcExSQjhsVnR6d2dJLXVoeTloSk1RRzRyVF9Eek9acENMV2FodFR5ZHYwd1k1MXFPQlowRGRoOC1vcXUwS09WcEs2Qw?oc=5",
+          "source": "TradingView",
           "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-30T12:01:45.000Z",
-          "snippet": "Fortress Real Estate Investments Ltd (81G.MU) Latest Stock News & Headlines - Yahoo Finance Yahoo! Finance Canada",
-          "score": 24,
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2027-01-01T08:00:00.000Z",
+          "snippet": "Key facts: SEGRO holding fell; Syquant Capital and Glazer Capital, LLC filed disclosures TradingView",
+          "score": 23.5,
           "flags": [
             {
               "id": "reit",
@@ -1549,112 +1592,32 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "003f7cd0480a6b4d",
-          "cluster_id": "7b7e94215dc6",
-          "duplicate_count": 4,
-          "also_in": [
-            "Yahoo! Finance Canada"
-          ],
-          "all_links": [
-            {
-              "source": "Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GMmFXNE9HWnRtWi1wOGV6X2dYSFRGMTJXdmdEM2J2VHQyTmZwWnk4VG9qUHViMC1QRXc0OFZFckxPQktWSjZGbkdaUGwteDRFV3pPWW5uZnhyMUU?oc=5"
-            },
-            {
-              "source": "Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RNzNNcEpIc3NVTmR3TjhISnVQOTdxV1ZxZzlrdFo4NjZ2NkIxSGc1WVgtb2RVVk1kSmpjSmdkcWZOekZKZVA2UjVjVTNIVU9OQ3YtOA?oc=5"
-            },
-            {
-              "source": "Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iQmR3SVFGYVpVN2x4QUV1UENvTF9DTk9RbE9PMmhVb3UyZ2FRbUpMTVk0SWtMNlA4aml4bkhkRThhRkVPcE5RVHRpQjRucmZ5Ri05MlRRM3Z2RlEz?oc=5"
-            },
-            {
-              "source": "Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wczc4NzlraXRJNHdfMHBkM0dNVFJfZ0R5TnlmaFJSeHlibmMyQl85blc4WjlWNTVyTlNiSzVDQ3dDelRkUHJLWHFuZlVIUUcyQ0hmMHZMVjdsRFdxVmo1SWxB?oc=5"
-            }
-          ],
-          "summary": "Fortress Real Estate Investments Ltd (81G.MU) Latest Stock News & Headlines - Yahoo Finance Yahoo!…",
-          "status": "NEW"
-        },
-        {
-          "id": "38a6117c1406cefb",
-          "title": "Fortress Real Estate Investments Ltd (81G.MU) Options Chain - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OTnpDbndHcXZUQ21XTDh6WVNjN2JtRkRKX0xhajJTVTVEMzI4YVI5MW5CWWNXUVliWFQ3cG9pU2RoSEJ4QWJhRnlaU2NzX3Q4OFZES2xhbHlVLXpXYzM0?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-30T12:01:45.000Z",
-          "snippet": "Fortress Real Estate Investments Ltd (81G.MU) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-          "score": 24,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "e5728270ed647bdc",
-          "cluster_id": "9f02c1b4134c",
+          "content_hash": "f64ea64e13af5824",
+          "cluster_id": "c0f60f6a5eeb",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Yahoo! Finance Canada",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OTnpDbndHcXZUQ21XTDh6WVNjN2JtRkRKX0xhajJTVTVEMzI4YVI5MW5CWWNXUVliWFQ3cG9pU2RoSEJ4QWJhRnlaU2NzX3Q4OFZES2xhbHlVLXpXYzM0?oc=5"
+              "source": "TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcWpzV2NDVjhpNnZvZlhFMU45QTNZdy15NUtsRG5aYWlEeHk0QkFaZGQ5ZUExRDV6VVZaLWRoU0x4ZFdVbVU1OXBRUjl6T084Q2otOFZXUEp4OHZ1RHFlanNLTnRMdDI2WTg4dVB0SVVkRXZTYjdsZURWc0VvSEhfXzd3a2hTS2xXTUxfMEppRXc5bUlSWVhsN2lFNENwcExSQjhsVnR6d2dJLXVoeTloSk1RRzRyVF9Eek9acENMV2FodFR5ZHYwd1k1MXFPQlowRGRoOC1vcXUwS09WcEs2Qw?oc=5"
             }
           ],
-          "summary": "Fortress Real Estate Investments Ltd (81G.MU) Options Chain - Yahoo Finance Yahoo!…",
-          "status": "NEW"
-        },
-        {
-          "id": "d5e4b007f1abb225",
-          "title": "Strategic Value Partners Trims New Fortress Energy (NFE) Stake",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekd0UkpRcnFodVZIeVBldXp0aW95S1NtMHo0Nk80cTRvdlBKbUROQnBick96RmpHQXVFSFhXZmFzUk84dGxFS1BDbjY0NnVFM3BUS2VMNzVHeWd5RHdYMGdQY0pKWGZjcjlLMDNjMHJWMWk2bEhObGlRYUtRTzBnV215VHZ6WFgzUDdPSk4tN2Fud1RJbTM0TmtyeEQ2QmFr?oc=5",
-          "source": "GuruFocus",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2027-01-01T01:05:58.000Z",
-          "snippet": "Strategic Value Partners Trims New Fortress Energy (NFE) Stake GuruFocus",
-          "score": 23.8,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "47f97832a090a907",
-          "cluster_id": "9af8594a2d90",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "GuruFocus",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekd0UkpRcnFodVZIeVBldXp0aW95S1NtMHo0Nk80cTRvdlBKbUROQnBick96RmpHQXVFSFhXZmFzUk84dGxFS1BDbjY0NnVFM3BUS2VMNzVHeWd5RHdYMGdQY0pKWGZjcjlLMDNjMHJWMWk2bEhObGlRYUtRTzBnV215VHZ6WFgzUDdPSk4tN2Fud1RJbTM0TmtyeEQ2QmFr?oc=5"
-            }
-          ],
-          "summary": "Strategic Value Partners Trims New Fortress Energy (NFE) Stake GuruFocus…",
+          "summary": "Key facts: SEGRO holding fell; Syquant Capital and Glazer Capital, LLC filed disclosures TradingView…",
           "status": "ONGOING",
           "first_seen": "2027-01-01T13:29:52.140Z"
         },
         {
-          "id": "e73d3fe0c55c4457",
-          "title": "Golden Knights' Wins and Sins: Another Hart-breaking loss at the Fortress",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWJuQmc4aVZRU3lyMDJiZzRKWUZVT2ZCeFZlaWdnVGJZOF9ycDlUNE84QVZIcjhPLUdVZ1RQc3luS1VhOXpPbVFHeENMaUt5NmF0QlFXWkd1SnV6Nl9hNGl5R0hWREdOS09md0oyTDZVb2RzTFJTNGFiRElaQUw4U1Q1SnZmWjBkVUpyVjNMbU9LUUk2QS0yNDhtY3BGZjFFVXYw?oc=5",
-          "source": "Vegas Hockey Knight",
+          "id": "e356210225786ba8",
+          "title": "New Fortress Energy Inc. (NFEGP) Seasonal Returns Chart - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YMTFqZmFkN0pvZjdiSEJKMUIxX1UtLTJPU2dsWmUxUGVsWGlZLUJOQlFqT003Nl9BWU5fbUw5X0Q4UktMSWhyMGJmRHFONW81VU5Pc2J2aGVuQjZJaE5JYmxETQ?oc=5",
+          "source": "Yahoo! Finance Canada",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2027-01-01T00:26:00.000Z",
-          "snippet": "Golden Knights' Wins and Sins: Another Hart-breaking loss at the Fortress Vegas Hockey Knight",
-          "score": 23.6,
+          "published_at": "2027-01-01T02:55:22.000Z",
+          "snippet": "New Fortress Energy Inc. (NFEGP) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
+          "score": 23.4,
           "flags": [
             {
               "id": "reit",
@@ -1662,18 +1625,18 @@
               "tone": "neutral"
             }
           ],
-          "tone": "negative",
-          "content_hash": "40592f9987b1f989",
-          "cluster_id": "1b8e465f4416",
+          "tone": "neutral",
+          "content_hash": "bd37ad7428e39da4",
+          "cluster_id": "423eaf50f1ca",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Vegas Hockey Knight",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWJuQmc4aVZRU3lyMDJiZzRKWUZVT2ZCeFZlaWdnVGJZOF9ycDlUNE84QVZIcjhPLUdVZ1RQc3luS1VhOXpPbVFHeENMaUt5NmF0QlFXWkd1SnV6Nl9hNGl5R0hWREdOS09md0oyTDZVb2RzTFJTNGFiRElaQUw4U1Q1SnZmWjBkVUpyVjNMbU9LUUk2QS0yNDhtY3BGZjFFVXYw?oc=5"
+              "source": "Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YMTFqZmFkN0pvZjdiSEJKMUIxX1UtLTJPU2dsWmUxUGVsWGlZLUJOQlFqT003Nl9BWU5fbUw5X0Q4UktMSWhyMGJmRHFONW81VU5Pc2J2aGVuQjZJaE5JYmxETQ?oc=5"
             }
           ],
-          "summary": "Golden Knights' Wins and Sins: Another Hart-breaking loss at the Fortress Vegas Hockey Knight…",
+          "summary": "New Fortress Energy Inc. (NFEGP) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada…",
           "status": "ONGOING",
           "first_seen": "2027-01-01T13:29:52.140Z"
         },
@@ -1688,7 +1651,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T18:31:54.000Z",
           "snippet": "9 Massive RPGs Releasing in 2027 That Look Ready to Redefine the Entire Genre DualShockers",
-          "score": 23.6,
+          "score": 23.1,
           "flags": [
             {
               "id": "reit",
@@ -1712,40 +1675,6 @@
           "first_seen": "2026-12-31T22:28:13.241Z"
         },
         {
-          "id": "72d799cc37a9aa39",
-          "title": "Man Utd's three New Year wishes: strengthen defence, keep veterans, make Old Trafford a fortress",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tSFVkaTZoRW02X2xXc3JWblE2TEZKTEJMX1poYjhNbXZhV2JwdEJtYzdMMk9QbFdQWXZuMmgwUHc4NDRjQnk5NFBPcTlkN0duNDZXelBtMA?oc=5",
-          "source": "懂球帝",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2027-01-01T00:16:00.000Z",
-          "snippet": "Man Utd's three New Year wishes: strengthen defence, keep veterans, make Old Trafford a fortress 懂球帝",
-          "score": 23.6,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "50f590c84fa0b72b",
-          "cluster_id": "774b9f4ae668",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "懂球帝",
-              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tSFVkaTZoRW02X2xXc3JWblE2TEZKTEJMX1poYjhNbXZhV2JwdEJtYzdMMk9QbFdQWXZuMmgwUHc4NDRjQnk5NFBPcTlkN0duNDZXelBtMA?oc=5"
-            }
-          ],
-          "summary": "Man Utd's three New Year wishes: strengthen defence, keep veterans, make Old Trafford a fortress 懂球帝…",
-          "status": "ONGOING",
-          "first_seen": "2027-01-01T13:29:52.140Z"
-        },
-        {
           "id": "887f8c0e20ec38e2",
           "title": "How Small Modular Reactors Could Redefine the Canadian North",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNkl5SFJ6ZC1TdUtJSlRQcXBiOUJiZ1JYVTZkQ2NlcFNaWl9vNGZ4eWp5WHlNeV9hbEtmRk1VRUJYbTRicThBVFBrNVZJdnZTNHRVTGFTMkhWOUZ5U2hEZWN3RGhwOC1zb19FR016UVRSdjVGaDBRVTJWV0pfNlM2U3ZIaVprZ3dUcTdtdlVPT1pGR0kzM21Uc2pwbVpZaTJwUFpudkZWTmI?oc=5",
@@ -1756,7 +1685,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T18:36:34.000Z",
           "snippet": "How Small Modular Reactors Could Redefine the Canadian North EnergyNow",
-          "score": 23.6,
+          "score": 23.1,
           "flags": [
             {
               "id": "reit",
@@ -1780,6 +1709,40 @@
           "first_seen": "2026-07-20T13:01:24.571Z"
         },
         {
+          "id": "d5e4b007f1abb225",
+          "title": "Strategic Value Partners Trims New Fortress Energy (NFE) Stake",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekd0UkpRcnFodVZIeVBldXp0aW95S1NtMHo0Nk80cTRvdlBKbUROQnBick96RmpHQXVFSFhXZmFzUk84dGxFS1BDbjY0NnVFM3BUS2VMNzVHeWd5RHdYMGdQY0pKWGZjcjlLMDNjMHJWMWk2bEhObGlRYUtRTzBnV215VHZ6WFgzUDdPSk4tN2Fud1RJbTM0TmtyeEQ2QmFr?oc=5",
+          "source": "GuruFocus",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T01:05:58.000Z",
+          "snippet": "Strategic Value Partners Trims New Fortress Energy (NFE) Stake GuruFocus",
+          "score": 23,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "47f97832a090a907",
+          "cluster_id": "9af8594a2d90",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekd0UkpRcnFodVZIeVBldXp0aW95S1NtMHo0Nk80cTRvdlBKbUROQnBick96RmpHQXVFSFhXZmFzUk84dGxFS1BDbjY0NnVFM3BUS2VMNzVHeWd5RHdYMGdQY0pKWGZjcjlLMDNjMHJWMWk2bEhObGlRYUtRTzBnV215VHZ6WFgzUDdPSk4tN2Fud1RJbTM0TmtyeEQ2QmFr?oc=5"
+            }
+          ],
+          "summary": "Strategic Value Partners Trims New Fortress Energy (NFE) Stake GuruFocus…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T13:29:52.140Z"
+        },
+        {
           "id": "a394ed5c4c4fff7a",
           "title": "How BK Full Circle Solutions is helping to redefine M&E project efficiency",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRlp2aGVPOHI5Zk9ZY3JtSlhDMlhHTmsyYldBbk5FWXMxNjkyMl9EU2Q4RzdNSThlSlNSUnZIclRIVkVNR05SbEwwNXdMVkZFRmE5d3ItLVNPc0hJQmFhY1VRSjVNRjRGdk9ud0REaUhXSnZBaWFVU3lydlFNVGh1emFxODBuX3k2VHZ0Skg1Vng4MUZDYnotekNJeDQ4a1gzS2hfNg?oc=5",
@@ -1790,7 +1753,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T17:23:57.000Z",
           "snippet": "How BK Full Circle Solutions is helping to redefine M&E project efficiency Irish Construction News",
-          "score": 23.5,
+          "score": 23,
           "flags": [
             {
               "id": "reit",
@@ -1814,6 +1777,108 @@
           "first_seen": "2026-12-31T22:28:13.241Z"
         },
         {
+          "id": "e73d3fe0c55c4457",
+          "title": "Golden Knights' Wins and Sins: Another Hart-breaking loss at the Fortress",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWJuQmc4aVZRU3lyMDJiZzRKWUZVT2ZCeFZlaWdnVGJZOF9ycDlUNE84QVZIcjhPLUdVZ1RQc3luS1VhOXpPbVFHeENMaUt5NmF0QlFXWkd1SnV6Nl9hNGl5R0hWREdOS09md0oyTDZVb2RzTFJTNGFiRElaQUw4U1Q1SnZmWjBkVUpyVjNMbU9LUUk2QS0yNDhtY3BGZjFFVXYw?oc=5",
+          "source": "Vegas Hockey Knight",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T00:26:00.000Z",
+          "snippet": "Golden Knights' Wins and Sins: Another Hart-breaking loss at the Fortress Vegas Hockey Knight",
+          "score": 22.9,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "40592f9987b1f989",
+          "cluster_id": "1b8e465f4416",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Vegas Hockey Knight",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWJuQmc4aVZRU3lyMDJiZzRKWUZVT2ZCeFZlaWdnVGJZOF9ycDlUNE84QVZIcjhPLUdVZ1RQc3luS1VhOXpPbVFHeENMaUt5NmF0QlFXWkd1SnV6Nl9hNGl5R0hWREdOS09md0oyTDZVb2RzTFJTNGFiRElaQUw4U1Q1SnZmWjBkVUpyVjNMbU9LUUk2QS0yNDhtY3BGZjFFVXYw?oc=5"
+            }
+          ],
+          "summary": "Golden Knights' Wins and Sins: Another Hart-breaking loss at the Fortress Vegas Hockey Knight…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T13:29:52.140Z"
+        },
+        {
+          "id": "ad3af0d2b5e9dc83",
+          "title": "Redefine your goals this new year | Bloom",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQREpmVXhySHpXTFFoLUMzd1VqLTVqNEpTU3ZjaDVwUTBWaDNaMThmcDRYN3NMM1VJMmt0VGFtb1ZKOWJuMHR3b1dTcDZlSHZ6TS1mbjVDZ21mVGI0S3BodHgtclBucUJVLTRSanp6dmVXRzREQ0JwMzlRT1c0dW91dlFB?oc=5",
+          "source": "WFLA",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T16:18:00.000Z",
+          "snippet": "Redefine your goals this new year | Bloom WFLA",
+          "score": 22.9,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "f015cdda17d0a2ac",
+          "cluster_id": "2a0d0ef693c2",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "WFLA",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQREpmVXhySHpXTFFoLUMzd1VqLTVqNEpTU3ZjaDVwUTBWaDNaMThmcDRYN3NMM1VJMmt0VGFtb1ZKOWJuMHR3b1dTcDZlSHZ6TS1mbjVDZ21mVGI0S3BodHgtclBucUJVLTRSanp6dmVXRzREQ0JwMzlRT1c0dW91dlFB?oc=5"
+            }
+          ],
+          "summary": "Redefine your goals this new year | Bloom WFLA…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T22:28:13.241Z"
+        },
+        {
+          "id": "72d799cc37a9aa39",
+          "title": "Man Utd's three New Year wishes: strengthen defence, keep veterans, make Old Trafford a fortress",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tSFVkaTZoRW02X2xXc3JWblE2TEZKTEJMX1poYjhNbXZhV2JwdEJtYzdMMk9QbFdQWXZuMmgwUHc4NDRjQnk5NFBPcTlkN0duNDZXelBtMA?oc=5",
+          "source": "懂球帝",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T00:16:00.000Z",
+          "snippet": "Man Utd's three New Year wishes: strengthen defence, keep veterans, make Old Trafford a fortress 懂球帝",
+          "score": 22.9,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "50f590c84fa0b72b",
+          "cluster_id": "774b9f4ae668",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "懂球帝",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tSFVkaTZoRW02X2xXc3JWblE2TEZKTEJMX1poYjhNbXZhV2JwdEJtYzdMMk9QbFdQWXZuMmgwUHc4NDRjQnk5NFBPcTlkN0duNDZXelBtMA?oc=5"
+            }
+          ],
+          "summary": "Man Utd's three New Year wishes: strengthen defence, keep veterans, make Old Trafford a fortress 懂球帝…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T13:29:52.140Z"
+        },
+        {
           "id": "27a754b75c8e9b03",
           "title": "Form 13D/A New Fortress Energy Inc. For: 31 December By Investing.com",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcFhpLTJTOTRTSmt6bTEtU0tnSTR1ZERjM1BBVFIxa0lmOTJtNk5RMERkN3FnMEFOVUdfcnhpWmdUMGtTTi02WU54RDNBM2lHY09xZkJXaFRSR3ZGVFY3OEVsSzFod25zRUlxNXp2bjNtRXZJXzE5RDhZdkdNM3hyV1lCZlQyOU1PODAxTC1UQnpRRTYzaGpTWXdEelplVVFXN3dkTkNteVhIbTAyVnZB?oc=5",
@@ -1824,7 +1889,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T22:46:00.000Z",
           "snippet": "Form 13D/A New Fortress Energy Inc. For: 31 December By Investing.com Investing.com UK",
-          "score": 23.3,
+          "score": 22.7,
           "flags": [
             {
               "id": "reit",
@@ -1858,7 +1923,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T22:46:00.000Z",
           "snippet": "Form 4 New Fortress Energy LLC: Strategic Value Partners, L.P. (10% Owner) For: 29 December Investing.com UK",
-          "score": 23.3,
+          "score": 22.7,
           "flags": [
             {
               "id": "reit",
@@ -1882,108 +1947,6 @@
           "first_seen": "2027-01-01T13:29:52.140Z"
         },
         {
-          "id": "ad3af0d2b5e9dc83",
-          "title": "Redefine your goals this new year | Bloom",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQREpmVXhySHpXTFFoLUMzd1VqLTVqNEpTU3ZjaDVwUTBWaDNaMThmcDRYN3NMM1VJMmt0VGFtb1ZKOWJuMHR3b1dTcDZlSHZ6TS1mbjVDZ21mVGI0S3BodHgtclBucUJVLTRSanp6dmVXRzREQ0JwMzlRT1c0dW91dlFB?oc=5",
-          "source": "WFLA",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-31T16:18:00.000Z",
-          "snippet": "Redefine your goals this new year | Bloom WFLA",
-          "score": 23.3,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "f015cdda17d0a2ac",
-          "cluster_id": "2a0d0ef693c2",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "WFLA",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQREpmVXhySHpXTFFoLUMzd1VqLTVqNEpTU3ZjaDVwUTBWaDNaMThmcDRYN3NMM1VJMmt0VGFtb1ZKOWJuMHR3b1dTcDZlSHZ6TS1mbjVDZ21mVGI0S3BodHgtclBucUJVLTRSanp6dmVXRzREQ0JwMzlRT1c0dW91dlFB?oc=5"
-            }
-          ],
-          "summary": "Redefine your goals this new year | Bloom WFLA…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-31T22:28:13.241Z"
-        },
-        {
-          "id": "9f145f79ff2963a3",
-          "title": "New Fortress Energy 10% Owners Sell 28,500 Preferred Shares",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3ZNVlE5SGk4TkVLeVpULWc3OTdocC15SktzTmZhRGVaYllSam4wWmlwT0phTzNXaWlSREx4aXV0b1YwcDJya2ZJQkJZOEs3MGd0WGtyTEZuRzM2Qm4wWDFYdzhFUXBrTlRzX3hfamp3bVRyeS1Fd0FlWjRESkwtaUs4aGQ4T25ya01WZmNBeDBiY0cweG9GZE1qVndmSEFIVWxKUjNqNE9nY2FET0s2RlktYnYwQlE?oc=5",
-          "source": "StockTitan",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-31T22:29:36.000Z",
-          "snippet": "New Fortress Energy 10% Owners Sell 28,500 Preferred Shares StockTitan",
-          "score": 23.3,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "68ce1705e425656c",
-          "cluster_id": "3bf36e6fb29f",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "StockTitan",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3ZNVlE5SGk4TkVLeVpULWc3OTdocC15SktzTmZhRGVaYllSam4wWmlwT0phTzNXaWlSREx4aXV0b1YwcDJya2ZJQkJZOEs3MGd0WGtyTEZuRzM2Qm4wWDFYdzhFUXBrTlRzX3hfamp3bVRyeS1Fd0FlWjRESkwtaUs4aGQ4T25ya01WZmNBeDBiY0cweG9GZE1qVndmSEFIVWxKUjNqNE9nY2FET0s2RlktYnYwQlE?oc=5"
-            }
-          ],
-          "summary": "New Fortress Energy 10% Owners Sell 28,500 Preferred Shares StockTitan…",
-          "status": "ONGOING",
-          "first_seen": "2027-01-01T13:29:52.140Z"
-        },
-        {
-          "id": "0f9d7a0b884727e7",
-          "title": "Mg Road-Brigade Road turns fortress; NY buzz & biz dip",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQzJJdXJ1X1JUWm53V1FrVVNmYzkyTGt6UW8yN1duNldXMUlTazdkMkx3a1NkS3FoeWF5cENsVTZSdzBxbkZCRUh2dVJVUG1PMDFLZ2tKSlVCYWx4Umt0SUxZLUpVNEttTzJGQ0FZVHN3ckx0VUJRSFVuVnVBUmhZVEtMOS0yYndvS3RIVnA1X3ZrbmYwNVJhT2otemtPYjMzNWFGVG9zRjljTzU0Vm5KeVFXZTdpejJlZnpIRElmYmxrXzRSOXJhSXRtWENrOUNfaFhwcUxzRHc2UndNRG9LZEpEYjlOMUlqSHdlSkZTeGJqSldp?oc=5",
-          "source": "Deccan Herald",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-31T21:48:35.000Z",
-          "snippet": "Mg Road-Brigade Road turns fortress; NY buzz & biz dip Deccan Herald",
-          "score": 23.1,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "b0cc6cdfdb756e1c",
-          "cluster_id": "1abcd7ba305a",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Deccan Herald",
-              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQzJJdXJ1X1JUWm53V1FrVVNmYzkyTGt6UW8yN1duNldXMUlTazdkMkx3a1NkS3FoeWF5cENsVTZSdzBxbkZCRUh2dVJVUG1PMDFLZ2tKSlVCYWx4Umt0SUxZLUpVNEttTzJGQ0FZVHN3ckx0VUJRSFVuVnVBUmhZVEtMOS0yYndvS3RIVnA1X3ZrbmYwNVJhT2otemtPYjMzNWFGVG9zRjljTzU0Vm5KeVFXZTdpejJlZnpIRElmYmxrXzRSOXJhSXRtWENrOUNfaFhwcUxzRHc2UndNRG9LZEpEYjlOMUlqSHdlSkZTeGJqSldp?oc=5"
-            }
-          ],
-          "summary": "Mg Road-Brigade Road turns fortress; NY buzz & biz dip Deccan Herald…",
-          "status": "ONGOING",
-          "first_seen": "2027-01-01T13:29:52.140Z"
-        },
-        {
           "id": "bab823b8201a7607",
           "title": "Next-Gen 3 Trillion-Parameter Model Unveiled: Breakthrough Capabilities Redefine Technical Boundaries Across Industries",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Dd3ZsRU1jTUVzQWplcFhLU2h0NldsbFVmXzctRGVjRFh2WGM2Ry01RTFfMmktU3hvMDJ5QzVXUVVWWkxRSjNuUVQ5TDdLaG5CN1J4d3BsWQ?oc=5",
@@ -1994,7 +1957,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T13:56:57.000Z",
           "snippet": "Next-Gen 3 Trillion-Parameter Model Unveiled: Breakthrough Capabilities Redefine Technical Boundaries Across Industries Baidu AI Cloud",
-          "score": 23,
+          "score": 22.6,
           "flags": [
             {
               "id": "reit",
@@ -2018,17 +1981,17 @@
           "first_seen": "2027-01-01T13:29:52.140Z"
         },
         {
-          "id": "a3a41228bd80689f",
-          "title": "Yearender 2026: AI, skills and internships redefine what employers expect from graduates",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPajlRREtOTTRqM2U1MjA4S0wtcjd0OTJ3RzMzQ1N2M2F5TmRrNmhaWUpuUjBNR3NWX01GM05TZno0UHY1X0tNWkV0QnZiV2JPQlRLUjctdHlHNjNYLTRLUlhadUk0NDRDd09KVmRXaGQ5dm1EQU13Y3l2UlRtSHFWc3Z5dGZ1dTZzVm5Vd01SdjczOHlodWR0MmZNd2ZFWEpGdzVsdGI0dkE3WXdxVWNfWWw1ODVLa2hVeW5CeG5rR09OSDFock43SDVMWmxpZkdobWJIb0ZXQWVaOWM4Y0ZnS1B1VdIB6AFBVV95cUxNOXZnY3l3MnJScXdLNVB6bFM5MWpOclNDdjBjTjZrNEhqQzBKWGpmUWRIZUY4d1dXdWpoVGdmUGR1N0NUY3Y0N3huLUxPRmtqX3ptR1RZS2pXU0ZvQjMzTEJzM0FEZ09KUmJENzJTUDBvRDYxbzYycjhaaUhhUjNqNFVLOEpGSFlocEI1RFVPN2IxdDRXRDE5YURJTjdnNXFsYVhPeEoyT0V1aDFFUGZKVjRzcnZpSTJnNnlkMV9UdFo1dXZ1TV81T01FOW1nNGVscG95Yy1jTDNkejdwcHBydE1JcF81SnhQ?oc=5",
-          "source": "Business Today",
+          "id": "9f145f79ff2963a3",
+          "title": "New Fortress Energy 10% Owners Sell 28,500 Preferred Shares",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3ZNVlE5SGk4TkVLeVpULWc3OTdocC15SktzTmZhRGVaYllSam4wWmlwT0phTzNXaWlSREx4aXV0b1YwcDJya2ZJQkJZOEs3MGd0WGtyTEZuRzM2Qm4wWDFYdzhFUXBrTlRzX3hfamp3bVRyeS1Fd0FlWjRESkwtaUs4aGQ4T25ya01WZmNBeDBiY0cweG9GZE1qVndmSEFIVWxKUjNqNE9nY2FET0s2RlktYnYwQlE?oc=5",
+          "source": "StockTitan",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-31T12:31:07.000Z",
-          "snippet": "Yearender 2026: AI, skills and internships redefine what employers expect from graduates Business Today",
-          "score": 22.9,
+          "published_at": "2026-12-31T22:29:36.000Z",
+          "snippet": "New Fortress Energy 10% Owners Sell 28,500 Preferred Shares StockTitan",
+          "score": 22.6,
           "flags": [
             {
               "id": "reit",
@@ -2037,19 +2000,19 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "b4c95c004b1efff1",
-          "cluster_id": "4ed5b9388647",
+          "content_hash": "68ce1705e425656c",
+          "cluster_id": "3bf36e6fb29f",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Business Today",
-              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPajlRREtOTTRqM2U1MjA4S0wtcjd0OTJ3RzMzQ1N2M2F5TmRrNmhaWUpuUjBNR3NWX01GM05TZno0UHY1X0tNWkV0QnZiV2JPQlRLUjctdHlHNjNYLTRLUlhadUk0NDRDd09KVmRXaGQ5dm1EQU13Y3l2UlRtSHFWc3Z5dGZ1dTZzVm5Vd01SdjczOHlodWR0MmZNd2ZFWEpGdzVsdGI0dkE3WXdxVWNfWWw1ODVLa2hVeW5CeG5rR09OSDFock43SDVMWmxpZkdobWJIb0ZXQWVaOWM4Y0ZnS1B1VdIB6AFBVV95cUxNOXZnY3l3MnJScXdLNVB6bFM5MWpOclNDdjBjTjZrNEhqQzBKWGpmUWRIZUY4d1dXdWpoVGdmUGR1N0NUY3Y0N3huLUxPRmtqX3ptR1RZS2pXU0ZvQjMzTEJzM0FEZ09KUmJENzJTUDBvRDYxbzYycjhaaUhhUjNqNFVLOEpGSFlocEI1RFVPN2IxdDRXRDE5YURJTjdnNXFsYVhPeEoyT0V1aDFFUGZKVjRzcnZpSTJnNnlkMV9UdFo1dXZ1TV81T01FOW1nNGVscG95Yy1jTDNkejdwcHBydE1JcF81SnhQ?oc=5"
+              "source": "StockTitan",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3ZNVlE5SGk4TkVLeVpULWc3OTdocC15SktzTmZhRGVaYllSam4wWmlwT0phTzNXaWlSREx4aXV0b1YwcDJya2ZJQkJZOEs3MGd0WGtyTEZuRzM2Qm4wWDFYdzhFUXBrTlRzX3hfamp3bVRyeS1Fd0FlWjRESkwtaUs4aGQ4T25ya01WZmNBeDBiY0cweG9GZE1qVndmSEFIVWxKUjNqNE9nY2FET0s2RlktYnYwQlE?oc=5"
             }
           ],
-          "summary": "Yearender 2026: AI, skills and internships redefine what employers expect from graduates Business Today…",
+          "summary": "New Fortress Energy 10% Owners Sell 28,500 Preferred Shares StockTitan…",
           "status": "ONGOING",
-          "first_seen": "2026-12-31T12:56:55.661Z"
+          "first_seen": "2027-01-01T13:29:52.140Z"
         },
         {
           "id": "f1c462844bdbfcab",
@@ -2062,7 +2025,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T11:51:41.000Z",
           "snippet": "The energy transition will redefine APAC-MENA trade in 2027 Trade Finance Global",
-          "score": 22.8,
+          "score": 22.5,
           "flags": [
             {
               "id": "reit",
@@ -2086,6 +2049,74 @@
           "first_seen": "2026-12-31T12:56:55.661Z"
         },
         {
+          "id": "a3a41228bd80689f",
+          "title": "Yearender 2026: AI, skills and internships redefine what employers expect from graduates",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPajlRREtOTTRqM2U1MjA4S0wtcjd0OTJ3RzMzQ1N2M2F5TmRrNmhaWUpuUjBNR3NWX01GM05TZno0UHY1X0tNWkV0QnZiV2JPQlRLUjctdHlHNjNYLTRLUlhadUk0NDRDd09KVmRXaGQ5dm1EQU13Y3l2UlRtSHFWc3Z5dGZ1dTZzVm5Vd01SdjczOHlodWR0MmZNd2ZFWEpGdzVsdGI0dkE3WXdxVWNfWWw1ODVLa2hVeW5CeG5rR09OSDFock43SDVMWmxpZkdobWJIb0ZXQWVaOWM4Y0ZnS1B1VdIB6AFBVV95cUxNOXZnY3l3MnJScXdLNVB6bFM5MWpOclNDdjBjTjZrNEhqQzBKWGpmUWRIZUY4d1dXdWpoVGdmUGR1N0NUY3Y0N3huLUxPRmtqX3ptR1RZS2pXU0ZvQjMzTEJzM0FEZ09KUmJENzJTUDBvRDYxbzYycjhaaUhhUjNqNFVLOEpGSFlocEI1RFVPN2IxdDRXRDE5YURJTjdnNXFsYVhPeEoyT0V1aDFFUGZKVjRzcnZpSTJnNnlkMV9UdFo1dXZ1TV81T01FOW1nNGVscG95Yy1jTDNkejdwcHBydE1JcF81SnhQ?oc=5",
+          "source": "Business Today",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T12:31:07.000Z",
+          "snippet": "Yearender 2026: AI, skills and internships redefine what employers expect from graduates Business Today",
+          "score": 22.5,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "b4c95c004b1efff1",
+          "cluster_id": "4ed5b9388647",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Business Today",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPajlRREtOTTRqM2U1MjA4S0wtcjd0OTJ3RzMzQ1N2M2F5TmRrNmhaWUpuUjBNR3NWX01GM05TZno0UHY1X0tNWkV0QnZiV2JPQlRLUjctdHlHNjNYLTRLUlhadUk0NDRDd09KVmRXaGQ5dm1EQU13Y3l2UlRtSHFWc3Z5dGZ1dTZzVm5Vd01SdjczOHlodWR0MmZNd2ZFWEpGdzVsdGI0dkE3WXdxVWNfWWw1ODVLa2hVeW5CeG5rR09OSDFock43SDVMWmxpZkdobWJIb0ZXQWVaOWM4Y0ZnS1B1VdIB6AFBVV95cUxNOXZnY3l3MnJScXdLNVB6bFM5MWpOclNDdjBjTjZrNEhqQzBKWGpmUWRIZUY4d1dXdWpoVGdmUGR1N0NUY3Y0N3huLUxPRmtqX3ptR1RZS2pXU0ZvQjMzTEJzM0FEZ09KUmJENzJTUDBvRDYxbzYycjhaaUhhUjNqNFVLOEpGSFlocEI1RFVPN2IxdDRXRDE5YURJTjdnNXFsYVhPeEoyT0V1aDFFUGZKVjRzcnZpSTJnNnlkMV9UdFo1dXZ1TV81T01FOW1nNGVscG95Yy1jTDNkejdwcHBydE1JcF81SnhQ?oc=5"
+            }
+          ],
+          "summary": "Yearender 2026: AI, skills and internships redefine what employers expect from graduates Business Today…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T12:56:55.661Z"
+        },
+        {
+          "id": "0f9d7a0b884727e7",
+          "title": "Mg Road-Brigade Road turns fortress; NY buzz & biz dip",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQzJJdXJ1X1JUWm53V1FrVVNmYzkyTGt6UW8yN1duNldXMUlTazdkMkx3a1NkS3FoeWF5cENsVTZSdzBxbkZCRUh2dVJVUG1PMDFLZ2tKSlVCYWx4Umt0SUxZLUpVNEttTzJGQ0FZVHN3ckx0VUJRSFVuVnVBUmhZVEtMOS0yYndvS3RIVnA1X3ZrbmYwNVJhT2otemtPYjMzNWFGVG9zRjljTzU0Vm5KeVFXZTdpejJlZnpIRElmYmxrXzRSOXJhSXRtWENrOUNfaFhwcUxzRHc2UndNRG9LZEpEYjlOMUlqSHdlSkZTeGJqSldp?oc=5",
+          "source": "Deccan Herald",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T21:48:35.000Z",
+          "snippet": "Mg Road-Brigade Road turns fortress; NY buzz & biz dip Deccan Herald",
+          "score": 22.5,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "b0cc6cdfdb756e1c",
+          "cluster_id": "1abcd7ba305a",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Deccan Herald",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQzJJdXJ1X1JUWm53V1FrVVNmYzkyTGt6UW8yN1duNldXMUlTazdkMkx3a1NkS3FoeWF5cENsVTZSdzBxbkZCRUh2dVJVUG1PMDFLZ2tKSlVCYWx4Umt0SUxZLUpVNEttTzJGQ0FZVHN3ckx0VUJRSFVuVnVBUmhZVEtMOS0yYndvS3RIVnA1X3ZrbmYwNVJhT2otemtPYjMzNWFGVG9zRjljTzU0Vm5KeVFXZTdpejJlZnpIRElmYmxrXzRSOXJhSXRtWENrOUNfaFhwcUxzRHc2UndNRG9LZEpEYjlOMUlqSHdlSkZTeGJqSldp?oc=5"
+            }
+          ],
+          "summary": "Mg Road-Brigade Road turns fortress; NY buzz & biz dip Deccan Herald…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T13:29:52.140Z"
+        },
+        {
           "id": "a4020148215cf1a6",
           "title": "How Spain Became Europe’s Hamas Financial Fortress",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWZnZllFQi1ZWE1ELS1jaGlMRkFhRmRrSVp4WG9IUHhoRG1QZ2lYLTdpcGJpd0ZiOERucnFMeFpsdXJBU0ItUVpUemJpbnRLZ2JvakhuRkYwYU56V1loQ3pGbVBlSVpYdEpsQnN6cHkxWUdzbWxpazNRcTE0T1U5U1dLREFqUkNERmJldw?oc=5",
@@ -2096,7 +2127,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T20:02:53.000Z",
           "snippet": "How Spain Became Europe’s Hamas Financial Fortress Middle East Forum",
-          "score": 22.8,
+          "score": 22.3,
           "flags": [
             {
               "id": "reit",
@@ -2120,74 +2151,6 @@
           "first_seen": "2026-12-31T22:28:13.241Z"
         },
         {
-          "id": "cf389e764f2f941d",
-          "title": "Urban Fraîche and One Camelback redefine residential dining",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekF2dlN5cG9fVDZRRDB4Ukw1TDU2VkpfX2VoLVc2TUhEOFRZRUhPbm90Mmc5UUFPMHBHR2ZRbV9VR3NuVldFYlp2eDg3c0ZUTU12R1JaX3hEdHp5ZGtWSGk0Zy13ZjRLT01sZ2FKWkFELU9hTWsxbURYYThOWHd1Vk11ZnFLNmJLOVIzYUIzem9BbEFpQnQ5dA?oc=5",
-          "source": "AZ Big Media",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-31T11:45:24.000Z",
-          "snippet": "Urban Fraîche and One Camelback redefine residential dining AZ Big Media",
-          "score": 22.8,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "a1e1f3eba1699473",
-          "cluster_id": "6fe704ee1f91",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "AZ Big Media",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekF2dlN5cG9fVDZRRDB4Ukw1TDU2VkpfX2VoLVc2TUhEOFRZRUhPbm90Mmc5UUFPMHBHR2ZRbV9VR3NuVldFYlp2eDg3c0ZUTU12R1JaX3hEdHp5ZGtWSGk0Zy13ZjRLT01sZ2FKWkFELU9hTWsxbURYYThOWHd1Vk11ZnFLNmJLOVIzYUIzem9BbEFpQnQ5dA?oc=5"
-            }
-          ],
-          "summary": "Urban Fraîche and One Camelback redefine residential dining AZ Big Media…",
-          "status": "ONGOING",
-          "first_seen": "2026-11-23T15:49:55.240Z"
-        },
-        {
-          "id": "af7c55c2fcd0c1f4",
-          "title": "New Fortress Energy — Energy company",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhTlIxazY4blc0RG1lM25iNzg4NVE1SDY4aFNCcUVkZ2tiVEJCMGQzWTNPd3dTdGszRWMweGpHR3dqRnFVQjR3cHlaQW1QOS1Gbnc0NmZhR1o0NGd6MGkw?oc=5",
-          "source": "energynews.pro",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-31T18:43:48.000Z",
-          "snippet": "New Fortress Energy — Energy company energynews.pro",
-          "score": 22.6,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "6a5da7506a2726a0",
-          "cluster_id": "c6a57129bc1d",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "energynews.pro",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhTlIxazY4blc0RG1lM25iNzg4NVE1SDY4aFNCcUVkZ2tiVEJCMGQzWTNPd3dTdGszRWMweGpHR3dqRnFVQjR3cHlaQW1QOS1Gbnc0NmZhR1o0NGd6MGkw?oc=5"
-            }
-          ],
-          "summary": "New Fortress Energy — Energy company energynews.pro…",
-          "status": "ONGOING",
-          "first_seen": "2027-01-01T13:29:52.140Z"
-        },
-        {
           "id": "a96e65ab8fb1b071",
           "title": "Everything everywhere not all at once: why scientists are working to redefine the second",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbEpiR0RaOFUxdXpZWGlYRUJNZ2gwTHU5N1Z0ZV9TMFNkbnZBQVRHSERkVnlaa2ZIS3JTYm9mNjhPOWM4ZUJUcEJXU3JGMXR2LVhlVDVVWFpvMm1XcDFNNjJNVVVJRTJXdFV5anVDdzBnSndEd0FnWFZLZHk1Y2IyV0dSWmlSOFBTZjFOc0VJaFVLWUpMcDI1ZklUYjJvaXpPZHM2bTdSV19BUUwyM3ZYNmRrbFJRTjRxUnRtSEVfX2lKSlIzWHRVMWhfX2JyRHNu?oc=5",
@@ -2198,7 +2161,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T08:21:00.000Z",
           "snippet": "Everything everywhere not all at once: why scientists are working to redefine the second The Guardian",
-          "score": 22.5,
+          "score": 22.2,
           "flags": [
             {
               "id": "reit",
@@ -2228,84 +2191,16 @@
           "first_seen": "2026-12-30T18:12:44.022Z"
         },
         {
-          "id": "9744ee811abb69d0",
-          "title": "Jaguars: a season away from their fortress",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZVF1a0hHcXU5ME9aalhOZGJHejl6WGh5cFg0bl9OMmN4aTFEMVpOTTQ4RnVjU0pudTg5UWNoWkRoNVBGSDF4NklUM1l0RHIyTzVaSEZRZVZIQ0pDVVcxWnBtQ3BqSEtCUGpxRWxKY2pxYkVFU3Q5dXlyeXBfLXpfakx4ZmdyUks4aGtCRkhsOXNCczNwMVgyaXNnSFI3ajNUWjRYWS1ZR1RPMlpmVkRDamFXeXVDQy1fR0lTaQ?oc=5",
-          "source": "DAZN",
+          "id": "af7c55c2fcd0c1f4",
+          "title": "New Fortress Energy — Energy company",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhTlIxazY4blc0RG1lM25iNzg4NVE1SDY4aFNCcUVkZ2tiVEJCMGQzWTNPd3dTdGszRWMweGpHR3dqRnFVQjR3cHlaQW1QOS1Gbnc0NmZhR1o0NGd6MGkw?oc=5",
+          "source": "energynews.pro",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-31T15:45:27.000Z",
-          "snippet": "Jaguars: a season away from their fortress DAZN",
-          "score": 22.2,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "7605c73ded243421",
-          "cluster_id": "bd576a84298f",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZVF1a0hHcXU5ME9aalhOZGJHejl6WGh5cFg0bl9OMmN4aTFEMVpOTTQ4RnVjU0pudTg5UWNoWkRoNVBGSDF4NklUM1l0RHIyTzVaSEZRZVZIQ0pDVVcxWnBtQ3BqSEtCUGpxRWxKY2pxYkVFU3Q5dXlyeXBfLXpfakx4ZmdyUks4aGtCRkhsOXNCczNwMVgyaXNnSFI3ajNUWjRYWS1ZR1RPMlpmVkRDamFXeXVDQy1fR0lTaQ?oc=5"
-            }
-          ],
-          "summary": "Jaguars: a season away from their fortress DAZN…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-31T22:28:13.241Z"
-        },
-        {
-          "id": "fc5b4bac8239382b",
-          "title": "Year-ender 2026: From Taj to Lamborghini, branded residences redefine India's luxury housing market; will the trend sustain in 2027? | Real Estate News",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZ2Vob2hXczAyUTVsdW5iSTNRanVScE1kRmowVy1VNnQ2c3EwaW9UQ3lfd1V3RU9PY18tb2pSakF2eEttOGlMSWtod1JzQWRmUm9aWXhxOU5jSTk1Z01oTUQzUjhfdnY1QnFDRkZLekZOek1QdTdsWXZNQUo5eVpkX3U2SVp1dnBmVWpILWZFSEdydnBiQngxMEhSN2VLZVk2amNMQ1pRZEpXcXBGbldzb0EyQXNmcUNtOFhndWkyXy0yOXVpcnU4akZEcWFpb3ZlaGxMcjd1SGYtdGZnc0k4RUJ3Q1ZFUm5pbkg1MEVENmVvN0ZaUGdWUVZoZFMwU3JZN1Q3ZmN5dnd5VlNzSUVZUVp0djg1VzZMTnfSAZ8CQVVfeXFMTlBTeURTZlVKX3Bzc08zODJrRzJtUUxLQkJCbTdNM0tBX2R4MUdXQkdBTVRxdEhvejgzSFh1RklVRmF1SGNZOGhDcjI4WWdjV2FWVE9UaGZEcC1FQXM4SGFpX25jSzNhVW9zN0FONzJRdlMyOGYyczR2dFVVNkU4eG9Ic0xpQVZtNWRCb0FPZ0dac2ZxaWM4X1NlWnp6Zjc3VlNrRVpsdWZoTlhjVkw3eXd3NUVVM19hZVRnM1VGV0ZETFJ0c2dZQ005N3A1ZTBQa3R0amZmNlJzM1UyWlhXM3kxa1VYTnZlVG8zUC1LUks4ZzVkT0FWb0xxRjctWnlQX203SkExcldKUHpTSGoyOXBFS3dRUUNkTUFCckx6UHM?oc=5",
-          "source": "Hindustan Times",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-31T04:26:55.000Z",
-          "snippet": "Year-ender 2026: From Taj to Lamborghini, branded residences redefine India's luxury housing market; will the trend sustain in 2027? | Real Estate News Hindustan Times",
-          "score": 22.2,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "a3a4fe57cd4276d1",
-          "cluster_id": "be773859a08f",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Hindustan Times",
-              "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZ2Vob2hXczAyUTVsdW5iSTNRanVScE1kRmowVy1VNnQ2c3EwaW9UQ3lfd1V3RU9PY18tb2pSakF2eEttOGlMSWtod1JzQWRmUm9aWXhxOU5jSTk1Z01oTUQzUjhfdnY1QnFDRkZLekZOek1QdTdsWXZNQUo5eVpkX3U2SVp1dnBmVWpILWZFSEdydnBiQngxMEhSN2VLZVk2amNMQ1pRZEpXcXBGbldzb0EyQXNmcUNtOFhndWkyXy0yOXVpcnU4akZEcWFpb3ZlaGxMcjd1SGYtdGZnc0k4RUJ3Q1ZFUm5pbkg1MEVENmVvN0ZaUGdWUVZoZFMwU3JZN1Q3ZmN5dnd5VlNzSUVZUVp0djg1VzZMTnfSAZ8CQVVfeXFMTlBTeURTZlVKX3Bzc08zODJrRzJtUUxLQkJCbTdNM0tBX2R4MUdXQkdBTVRxdEhvejgzSFh1RklVRmF1SGNZOGhDcjI4WWdjV2FWVE9UaGZEcC1FQXM4SGFpX25jSzNhVW9zN0FONzJRdlMyOGYyczR2dFVVNkU4eG9Ic0xpQVZtNWRCb0FPZ0dac2ZxaWM4X1NlWnp6Zjc3VlNrRVpsdWZoTlhjVkw3eXd3NUVVM19hZVRnM1VGV0ZETFJ0c2dZQ005N3A1ZTBQa3R0amZmNlJzM1UyWlhXM3kxa1VYTnZlVG8zUC1LUks4ZzVkT0FWb0xxRjctWnlQX203SkExcldKUHpTSGoyOXBFS3dRUUNkTUFCckx6UHM?oc=5"
-            }
-          ],
-          "summary": "Year-ender 2026: From Taj to Lamborghini, branded residences redefine India's luxury housing market; will the trend sustain in 2027?…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-30T12:41:07.474Z"
-        },
-        {
-          "id": "26ed4253002f0a36",
-          "title": "Haiti’s Citadelle Laferrière Stands as a Mountain Fortress Built After Independence",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzhfN1ZoTkFBbXJmOFU0UTdRUDUwZ3VmTU9xY0V4dFFzM04yRkpWVHBlVEpTSEZ5VWIzNVYwSGtReHl4R1g5SV96Z2djTXRVTVFRM25kLS1iUG5HZFF4VVJabldJcjF5M3BncmRwcDVTTmpsTWFCamo0YUZNUjNrOFRMREwtU3pwQjI5b25qRU1tZDdDLVp5RUFldzdkQkdlTGh0aml3SFFUcVcwN3EwU3A5RWZ4YkxGU1dlbEE3bWg?oc=5",
-          "source": "Shockya",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-31T14:39:40.000Z",
-          "snippet": "Haiti’s Citadelle Laferrière Stands as a Mountain Fortress Built After Independence Shockya",
+          "published_at": "2026-12-31T18:43:48.000Z",
+          "snippet": "New Fortress Energy — Energy company energynews.pro",
           "score": 22.1,
           "flags": [
             {
@@ -2315,19 +2210,19 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "a6de36c8fcbf3a89",
-          "cluster_id": "1e80d033fffc",
+          "content_hash": "6a5da7506a2726a0",
+          "cluster_id": "c6a57129bc1d",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Shockya",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzhfN1ZoTkFBbXJmOFU0UTdRUDUwZ3VmTU9xY0V4dFFzM04yRkpWVHBlVEpTSEZ5VWIzNVYwSGtReHl4R1g5SV96Z2djTXRVTVFRM25kLS1iUG5HZFF4VVJabldJcjF5M3BncmRwcDVTTmpsTWFCamo0YUZNUjNrOFRMREwtU3pwQjI5b25qRU1tZDdDLVp5RUFldzdkQkdlTGh0aml3SFFUcVcwN3EwU3A5RWZ4YkxGU1dlbEE3bWg?oc=5"
+              "source": "energynews.pro",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhTlIxazY4blc0RG1lM25iNzg4NVE1SDY4aFNCcUVkZ2tiVEJCMGQzWTNPd3dTdGszRWMweGpHR3dqRnFVQjR3cHlaQW1QOS1Gbnc0NmZhR1o0NGd6MGkw?oc=5"
             }
           ],
-          "summary": "Haiti’s Citadelle Laferrière Stands as a Mountain Fortress Built After Independence Shockya…",
+          "summary": "New Fortress Energy — Energy company energynews.pro…",
           "status": "ONGOING",
-          "first_seen": "2026-12-31T22:28:13.241Z"
+          "first_seen": "2027-01-01T13:29:52.140Z"
         },
         {
           "id": "d4c0e9ad83c57602",
@@ -2432,40 +2327,6 @@
           "first_seen": "2026-12-30T12:41:07.474Z"
         },
         {
-          "id": "d76e741fd005b1df",
-          "title": "How AI Cloud Architects Redefine the CCOE",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zY0F3eFljWU1KS2VJXzI5Z2g5SmJrVEhBLUh0RTlOUkhhQnYtWmxlN1hZeTBBWEhVVGdOd3hZank1ZUwyWGs3TlFNM296aGdTVWZSNnVKZnBLQVpYY1BIc052cUJVN2MycXpBM29scWxBUURJY0c4T1FB?oc=5",
-          "source": "Gartner",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-29T18:51:10.000Z",
-          "snippet": "How AI Cloud Architects Redefine the CCOE Gartner",
-          "score": 22,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "029b9c0eda8ee20f",
-          "cluster_id": "acab2e1b5707",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Gartner",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zY0F3eFljWU1KS2VJXzI5Z2g5SmJrVEhBLUh0RTlOUkhhQnYtWmxlN1hZeTBBWEhVVGdOd3hZank1ZUwyWGs3TlFNM296aGdTVWZSNnVKZnBLQVpYY1BIc052cUJVN2MycXpBM29scWxBUURJY0c4T1FB?oc=5"
-            }
-          ],
-          "summary": "How AI Cloud Architects Redefine the CCOE Gartner…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-29T22:34:26.986Z"
-        },
-        {
           "id": "a8022d5d0e167759",
           "title": "Will AI Replace Property Brokers or Redefine Their Role?",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeEczaENHamRENUhJdVFDcXpuaEl2RGtFVjY1dTBTN0M5cUd6emR3RnlhVXZTb1J1NUJteVcwUTZCd2J6a2s4VGJWdXFIRGp3UFpacFFCbmwzWEdXVGRrVUVUWWpWRGphZ2plaFNXb0Jfa2lndFpSLVJ2SXBJX05DaGxfQ2E0aU1wR0ZsRmZDWnB3eDVvRmlfdzVGeFZqUWhRTnhFMWZhWlJINWM?oc=5",
@@ -2534,16 +2395,16 @@
           "first_seen": "2026-12-30T12:41:07.474Z"
         },
         {
-          "id": "410cd655af36ddc9",
-          "title": "Fascinating Finds That Redefine Our Understanding of the Past",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcFdrSzhic21VR1c4dzJmb2J2LVhvdHpVdmRUeko4Rlk2dG5yS1cwUDJweXFqT0p1cjFBcEtiYmRnclUxZ2s2eTdySWNnaWRkNkRDTEQ4MmE3a1RmSmVwaGZIQ2R5SXVBRFN4SllibmVkVzZFdUtPUWVxVjZYcGJ5RmlmSVZ3eFJrZmwtaGtPMXV1M2ctM0h0R09tRC1aVmVV?oc=5",
-          "source": "Yahoo",
+          "id": "fc5b4bac8239382b",
+          "title": "Year-ender 2026: From Taj to Lamborghini, branded residences redefine India's luxury housing market; will the trend sustain in 2027? | Real Estate News",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZ2Vob2hXczAyUTVsdW5iSTNRanVScE1kRmowVy1VNnQ2c3EwaW9UQ3lfd1V3RU9PY18tb2pSakF2eEttOGlMSWtod1JzQWRmUm9aWXhxOU5jSTk1Z01oTUQzUjhfdnY1QnFDRkZLekZOek1QdTdsWXZNQUo5eVpkX3U2SVp1dnBmVWpILWZFSEdydnBiQngxMEhSN2VLZVk2amNMQ1pRZEpXcXBGbldzb0EyQXNmcUNtOFhndWkyXy0yOXVpcnU4akZEcWFpb3ZlaGxMcjd1SGYtdGZnc0k4RUJ3Q1ZFUm5pbkg1MEVENmVvN0ZaUGdWUVZoZFMwU3JZN1Q3ZmN5dnd5VlNzSUVZUVp0djg1VzZMTnfSAZ8CQVVfeXFMTlBTeURTZlVKX3Bzc08zODJrRzJtUUxLQkJCbTdNM0tBX2R4MUdXQkdBTVRxdEhvejgzSFh1RklVRmF1SGNZOGhDcjI4WWdjV2FWVE9UaGZEcC1FQXM4SGFpX25jSzNhVW9zN0FONzJRdlMyOGYyczR2dFVVNkU4eG9Ic0xpQVZtNWRCb0FPZ0dac2ZxaWM4X1NlWnp6Zjc3VlNrRVpsdWZoTlhjVkw3eXd3NUVVM19hZVRnM1VGV0ZETFJ0c2dZQ005N3A1ZTBQa3R0amZmNlJzM1UyWlhXM3kxa1VYTnZlVG8zUC1LUks4ZzVkT0FWb0xxRjctWnlQX203SkExcldKUHpTSGoyOXBFS3dRUUNkTUFCckx6UHM?oc=5",
+          "source": "Hindustan Times",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-29T21:00:00.000Z",
-          "snippet": "Fascinating Finds That Redefine Our Understanding of the Past Yahoo",
+          "published_at": "2026-12-31T04:26:55.000Z",
+          "snippet": "Year-ender 2026: From Taj to Lamborghini, branded residences redefine India's luxury housing market; will the trend sustain in 2027? | Real Estate News Hindustan Times",
           "score": 22,
           "flags": [
             {
@@ -2553,19 +2414,53 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "8116b7729e49425f",
-          "cluster_id": "a4e7be2d3573",
+          "content_hash": "a3a4fe57cd4276d1",
+          "cluster_id": "be773859a08f",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "Yahoo",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcFdrSzhic21VR1c4dzJmb2J2LVhvdHpVdmRUeko4Rlk2dG5yS1cwUDJweXFqT0p1cjFBcEtiYmRnclUxZ2s2eTdySWNnaWRkNkRDTEQ4MmE3a1RmSmVwaGZIQ2R5SXVBRFN4SllibmVkVzZFdUtPUWVxVjZYcGJ5RmlmSVZ3eFJrZmwtaGtPMXV1M2ctM0h0R09tRC1aVmVV?oc=5"
+              "source": "Hindustan Times",
+              "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZ2Vob2hXczAyUTVsdW5iSTNRanVScE1kRmowVy1VNnQ2c3EwaW9UQ3lfd1V3RU9PY18tb2pSakF2eEttOGlMSWtod1JzQWRmUm9aWXhxOU5jSTk1Z01oTUQzUjhfdnY1QnFDRkZLekZOek1QdTdsWXZNQUo5eVpkX3U2SVp1dnBmVWpILWZFSEdydnBiQngxMEhSN2VLZVk2amNMQ1pRZEpXcXBGbldzb0EyQXNmcUNtOFhndWkyXy0yOXVpcnU4akZEcWFpb3ZlaGxMcjd1SGYtdGZnc0k4RUJ3Q1ZFUm5pbkg1MEVENmVvN0ZaUGdWUVZoZFMwU3JZN1Q3ZmN5dnd5VlNzSUVZUVp0djg1VzZMTnfSAZ8CQVVfeXFMTlBTeURTZlVKX3Bzc08zODJrRzJtUUxLQkJCbTdNM0tBX2R4MUdXQkdBTVRxdEhvejgzSFh1RklVRmF1SGNZOGhDcjI4WWdjV2FWVE9UaGZEcC1FQXM4SGFpX25jSzNhVW9zN0FONzJRdlMyOGYyczR2dFVVNkU4eG9Ic0xpQVZtNWRCb0FPZ0dac2ZxaWM4X1NlWnp6Zjc3VlNrRVpsdWZoTlhjVkw3eXd3NUVVM19hZVRnM1VGV0ZETFJ0c2dZQ005N3A1ZTBQa3R0amZmNlJzM1UyWlhXM3kxa1VYTnZlVG8zUC1LUks4ZzVkT0FWb0xxRjctWnlQX203SkExcldKUHpTSGoyOXBFS3dRUUNkTUFCckx6UHM?oc=5"
             }
           ],
-          "summary": "Fascinating Finds That Redefine Our Understanding of the Past Yahoo…",
+          "summary": "Year-ender 2026: From Taj to Lamborghini, branded residences redefine India's luxury housing market; will the trend sustain in 2027?…",
           "status": "ONGOING",
-          "first_seen": "2026-12-29T22:34:26.986Z"
+          "first_seen": "2026-12-30T12:41:07.474Z"
+        },
+        {
+          "id": "cf389e764f2f941d",
+          "title": "Urban Fraîche and One Camelback redefine residential dining",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekF2dlN5cG9fVDZRRDB4Ukw1TDU2VkpfX2VoLVc2TUhEOFRZRUhPbm90Mmc5UUFPMHBHR2ZRbV9VR3NuVldFYlp2eDg3c0ZUTU12R1JaX3hEdHp5ZGtWSGk0Zy13ZjRLT01sZ2FKWkFELU9hTWsxbURYYThOWHd1Vk11ZnFLNmJLOVIzYUIzem9BbEFpQnQ5dA?oc=5",
+          "source": "AZ Big Media",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-30T18:14:21.000Z",
+          "snippet": "Urban Fraîche and One Camelback redefine residential dining AZ Big Media",
+          "score": 22,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "a1e1f3eba1699473",
+          "cluster_id": "6fe704ee1f91",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "AZ Big Media",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQekF2dlN5cG9fVDZRRDB4Ukw1TDU2VkpfX2VoLVc2TUhEOFRZRUhPbm90Mmc5UUFPMHBHR2ZRbV9VR3NuVldFYlp2eDg3c0ZUTU12R1JaX3hEdHp5ZGtWSGk0Zy13ZjRLT01sZ2FKWkFELU9hTWsxbURYYThOWHd1Vk11ZnFLNmJLOVIzYUIzem9BbEFpQnQ5dA?oc=5"
+            }
+          ],
+          "summary": "Urban Fraîche and One Camelback redefine residential dining AZ Big Media…",
+          "status": "ONGOING",
+          "first_seen": "2026-11-23T15:49:55.240Z"
         },
         {
           "id": "27a68236ead388ab",
@@ -2604,7 +2499,108 @@
             }
           ],
           "summary": "Kenyan chocolatiers using local flavours to redefine luxury chocolate www.standardmedia.co.ke…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T18:40:52.750Z"
+        },
+        {
+          "id": "8cf1f520d14aecf5",
+          "title": "Travelport, MGH aim to redefine Bangladesh's travel future with ethical innovation",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeFkwTTYtTUtzbWZRRFpzeG1GQkgyNEJMZE9YUXpFR3VVRkFFSDhIbTRGUl9aWEtoOEtMVnV1ZkZpbTJLWDJ6SXVVWFJQNkN5SXdLQ2w0SHpwYjhodTIzakhQamNZNEVQNFpMZDNNWnJFTU5QbkZITmZaemFhNll5X0tKUW55enptRmZma3RQOWZ0NU1UWmlGY2p2eERPLTNINXY5S2N4M1lDU1ZLLUF3M2tOYjZfQQ?oc=5",
+          "source": "The Bangladesh Monitor",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-30T18:55:36.000Z",
+          "snippet": "Travelport, MGH aim to redefine Bangladesh's travel future with ethical innovation The Bangladesh Monitor",
+          "score": 22,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "65762a79a22785a6",
+          "cluster_id": "66b6d9f3ca9e",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Bangladesh Monitor",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeFkwTTYtTUtzbWZRRFpzeG1GQkgyNEJMZE9YUXpFR3VVRkFFSDhIbTRGUl9aWEtoOEtMVnV1ZkZpbTJLWDJ6SXVVWFJQNkN5SXdLQ2w0SHpwYjhodTIzakhQamNZNEVQNFpMZDNNWnJFTU5QbkZITmZaemFhNll5X0tKUW55enptRmZma3RQOWZ0NU1UWmlGY2p2eERPLTNINXY5S2N4M1lDU1ZLLUF3M2tOYjZfQQ?oc=5"
+            }
+          ],
+          "summary": "Travelport, MGH aim to redefine Bangladesh's travel future with ethical innovation The Bangladesh Monitor…",
           "status": "NEW"
+        },
+        {
+          "id": "ce61764411e5504b",
+          "title": "Jaguars: a season away from their fortress",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDljeElwVmxDbUpGZmxtRms2Z2g4b2NuX3NieHBaSEs1ZjhvbEFxWU1RX0diWDJaNTBoRHhnaVE4T1UtclhpT19mTjhKZVB1WldCQTJIVWNQamdtNlg3aUZobms3SGYzNmNzejRCMkU1VnZBemxzNGluRm4zSGtKZFBmdDRkMUhXSS1haFlhM0NxSmpPaHNBMllwQlBqZS1DaVZkNzNKSHVkcG5iLW5tdTdQdXl4LVVYMXlUaQ?oc=5",
+          "source": "DAZN",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T15:45:27.000Z",
+          "snippet": "Jaguars: a season away from their fortress DAZN",
+          "score": 21.8,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "7605c73ded243421",
+          "cluster_id": "bd576a84298f",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "DAZN",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDljeElwVmxDbUpGZmxtRms2Z2g4b2NuX3NieHBaSEs1ZjhvbEFxWU1RX0diWDJaNTBoRHhnaVE4T1UtclhpT19mTjhKZVB1WldCQTJIVWNQamdtNlg3aUZobms3SGYzNmNzejRCMkU1VnZBemxzNGluRm4zSGtKZFBmdDRkMUhXSS1haFlhM0NxSmpPaHNBMllwQlBqZS1DaVZkNzNKSHVkcG5iLW5tdTdQdXl4LVVYMXlUaQ?oc=5"
+            }
+          ],
+          "summary": "Jaguars: a season away from their fortress DAZN…",
+          "status": "NEW"
+        },
+        {
+          "id": "26ed4253002f0a36",
+          "title": "Haiti’s Citadelle Laferrière Stands as a Mountain Fortress Built After Independence",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzhfN1ZoTkFBbXJmOFU0UTdRUDUwZ3VmTU9xY0V4dFFzM04yRkpWVHBlVEpTSEZ5VWIzNVYwSGtReHl4R1g5SV96Z2djTXRVTVFRM25kLS1iUG5HZFF4VVJabldJcjF5M3BncmRwcDVTTmpsTWFCamo0YUZNUjNrOFRMREwtU3pwQjI5b25qRU1tZDdDLVp5RUFldzdkQkdlTGh0aml3SFFUcVcwN3EwU3A5RWZ4YkxGU1dlbEE3bWg?oc=5",
+          "source": "Shockya",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T14:39:40.000Z",
+          "snippet": "Haiti’s Citadelle Laferrière Stands as a Mountain Fortress Built After Independence Shockya",
+          "score": 21.7,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "a6de36c8fcbf3a89",
+          "cluster_id": "1e80d033fffc",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Shockya",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQzhfN1ZoTkFBbXJmOFU0UTdRUDUwZ3VmTU9xY0V4dFFzM04yRkpWVHBlVEpTSEZ5VWIzNVYwSGtReHl4R1g5SV96Z2djTXRVTVFRM25kLS1iUG5HZFF4VVJabldJcjF5M3BncmRwcDVTTmpsTWFCamo0YUZNUjNrOFRMREwtU3pwQjI5b25qRU1tZDdDLVp5RUFldzdkQkdlTGh0aml3SFFUcVcwN3EwU3A5RWZ4YkxGU1dlbEE3bWg?oc=5"
+            }
+          ],
+          "summary": "Haiti’s Citadelle Laferrière Stands as a Mountain Fortress Built After Independence Shockya…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T22:28:13.241Z"
         },
         {
           "id": "3408dc5ba8725822",
@@ -2617,7 +2613,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T11:57:10.000Z",
           "snippet": "‘Fortress Europe’ creates hostile trading conditions for UK business Financial Times",
-          "score": 21.8,
+          "score": 21.5,
           "flags": [
             {
               "id": "reit",
@@ -2651,7 +2647,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T10:52:10.000Z",
           "snippet": "Fire at the Niš fortress at the SNS meeting: Head of the police department under investigation vreme.com",
-          "score": 21.7,
+          "score": 21.4,
           "flags": [
             {
               "id": "reit",
@@ -2685,7 +2681,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T09:21:00.000Z",
           "snippet": "DIY Rover Explores a Collapsed 1914 Tunnel at the Kraków Fortress Technology Org",
-          "score": 21.6,
+          "score": 21.3,
           "flags": [
             {
               "id": "reit",
@@ -2719,7 +2715,7 @@
           "feedWeight": 8,
           "published_at": "2026-12-31T08:04:23.000Z",
           "snippet": "Microsoft Is A Fortress Worth Owning (NASDAQ:MSFT) Seeking Alpha",
-          "score": 21.5,
+          "score": 21.2,
           "flags": [
             {
               "id": "reit",
@@ -2743,117 +2739,16 @@
           "first_seen": "2026-12-31T12:56:55.661Z"
         },
         {
-          "id": "c9a8d3df65662931",
-          "title": "British Land Co. slides Thursday, underperforms market",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeF9LLUdBSmdHUHlheTJKR05RZllsT0IwQjVQcGJIeTV4TEw5OHRQWVBTRE51Q01EZ1cyNzVVdmlsSFBabDJuemx0bDhSclhQSXN2NGthUnpWblFPZ0tJc2JrV2lxQXNXcEpvdXl2d1BfZlNXS0dsR05CajZYdDE0Nk1hdjNybmtXQzNpRER3bFViWUNBN19jazMtRXIxeTVnaThndlcwY0Q1MC1BWDZrbzB6WnplWmN2U1RsakluVnBDcmk4TjgycTdn?oc=5",
-          "source": "MarketWatch",
-          "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-31T17:05:00.000Z",
-          "snippet": "British Land Co. slides Thursday, underperforms market MarketWatch",
-          "score": 21.4,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "7148a5693ab7a53c",
-          "cluster_id": "1124a44a7344",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeF9LLUdBSmdHUHlheTJKR05RZllsT0IwQjVQcGJIeTV4TEw5OHRQWVBTRE51Q01EZ1cyNzVVdmlsSFBabDJuemx0bDhSclhQSXN2NGthUnpWblFPZ0tJc2JrV2lxQXNXcEpvdXl2d1BfZlNXS0dsR05CajZYdDE0Nk1hdjNybmtXQzNpRER3bFViWUNBN19jazMtRXIxeTVnaThndlcwY0Q1MC1BWDZrbzB6WnplWmN2U1RsakluVnBDcmk4TjgycTdn?oc=5"
-            }
-          ],
-          "summary": "British Land Co. slides Thursday, underperforms market MarketWatch…",
-          "status": "ONGOING",
-          "first_seen": "2027-01-01T13:29:52.140Z"
-        },
-        {
-          "id": "7e974297ad6ca873",
-          "title": "SEGRO falls Thursday, underperforms market",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG9tNkF5aldyVmk3M3V5VjdlZWhFT0xlTGVuZ1RONk9JV3ZjSGFETG9UdFkyaXFUdVZFQzQ3ME5TemVPYnk1b3h5TnBKeF9kWnlWSVM2M294cHk0UTZDVXdIUHh0ZE5MQUNfVV9kSTB1V25xTzJ0akVBelgxZ1A5dzBlVnNlc1ZCLXpxN0ZIUjlnSDV1Y2xkYnRtX2NwQXRuU1lxMXdLNFJlYmVhbl95SjladEpNZEJQTWtr?oc=5",
-          "source": "MarketWatch",
-          "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-31T17:08:00.000Z",
-          "snippet": "SEGRO falls Thursday, underperforms market MarketWatch",
-          "score": 21.4,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "negative",
-          "content_hash": "14792b7f8d205a1b",
-          "cluster_id": "23a646f9fcd9",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "MarketWatch",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG9tNkF5aldyVmk3M3V5VjdlZWhFT0xlTGVuZ1RONk9JV3ZjSGFETG9UdFkyaXFUdVZFQzQ3ME5TemVPYnk1b3h5TnBKeF9kWnlWSVM2M294cHk0UTZDVXdIUHh0ZE5MQUNfVV9kSTB1V25xTzJ0akVBelgxZ1A5dzBlVnNlc1ZCLXpxN0ZIUjlnSDV1Y2xkYnRtX2NwQXRuU1lxMXdLNFJlYmVhbl95SjladEpNZEJQTWtr?oc=5"
-            }
-          ],
-          "summary": "SEGRO falls Thursday, underperforms market MarketWatch…",
-          "status": "NEW"
-        },
-        {
-          "id": "12a402ba76ea0008",
-          "title": "The Tartars did not storm the Bastiani Fortress of pensions",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTU2MFRiTE1xakxZSFUzU0ZXb2FBQjJEWjBjb1pPQVZDbHYyaVI5MzR1WEI1WWdIWXRnVEMtRlYySlFIQ011T3FQSy1GWHBqSTlMVnhtM1ZmUW5za3U4ZjFscXBxN3l3MHRxclNGdnR1THNadWtBVWFPVjU4RTNmNFQ3SXZYaEtaNkZFeTVXNkEtSWE1VTZhOVh0Y1BOb0ZUbEZOWVF3MVZZU3U4T2E0cW5YN0NLM244bDNpT2JTd0R0dw?oc=5",
-          "source": "Il Foglio",
+          "id": "0389dce30d3b6bc8",
+          "title": "Jinju Mayor Cho Gyuil Inspects Restoration Site of Jinju Fortress's Old Moat, \"Dae-saji\"",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uajNNRGpWLW9KWW5kQnBKeHBmenJFb05aUmpjQkcyVGJjSkdpTi1LX05wcW4xU1VWY1gxN0NLLTljNG9mb2RPaFl5cl9Vak0xcEEzVVVLY0lTT0t6VUN0UlRUS04?oc=5",
+          "source": "아시아경제",
           "section": "realestate",
           "subsection": "sa-listed",
           "geo": "sa",
           "feedWeight": 8,
-          "published_at": "2026-12-31T05:00:00.000Z",
-          "snippet": "The Tartars did not storm the Bastiani Fortress of pensions Il Foglio",
-          "score": 21.2,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "1b3c2c2b471f38d4",
-          "cluster_id": "fabaace880f5",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Il Foglio",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNTU2MFRiTE1xakxZSFUzU0ZXb2FBQjJEWjBjb1pPQVZDbHYyaVI5MzR1WEI1WWdIWXRnVEMtRlYySlFIQ011T3FQSy1GWHBqSTlMVnhtM1ZmUW5za3U4ZjFscXBxN3l3MHRxclNGdnR1THNadWtBVWFPVjU4RTNmNFQ3SXZYaEtaNkZFeTVXNkEtSWE1VTZhOVh0Y1BOb0ZUbEZOWVF3MVZZU3U4T2E0cW5YN0NLM244bDNpT2JTd0R0dw?oc=5"
-            }
-          ],
-          "summary": "The Tartars did not storm the Bastiani Fortress of pensions Il Foglio…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-31T12:56:55.661Z"
-        },
-        {
-          "id": "ebf936d59407983d",
-          "title": "The Vanguard Group, Inc. Discloses 5.75% Stake in SEGRO",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNDNNUmczb01NZjl0WktNQy1RamJ3QzAzd2hHOWxoNXdkUzhVQTVJYUFWQVJQTTFubGRmdmhyZ09hZzVlN1FWM1k4ZC1DZjlET0hOamxMdUswYlRUcGgxR000eV9jZnZ2N1RrVy1Gd3dwNGROakxNZWQzSlVZTzlMd0FqNDBlLVAyRk9aOU5JU1pUNXpwcDRDMDNsSXlPS1NDcTZXanhiZU5kb1VLMzItVzdDS2U?oc=5",
-          "source": "TradingView",
-          "section": "realestate",
-          "subsection": "uk-debt",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-31T14:15:44.000Z",
-          "snippet": "The Vanguard Group, Inc. Discloses 5.75% Stake in SEGRO TradingView",
+          "published_at": "2026-12-31T07:22:55.000Z",
+          "snippet": "Jinju Mayor Cho Gyuil Inspects Restoration Site of Jinju Fortress's Old Moat, \"Dae-saji\" 아시아경제",
           "score": 21.1,
           "flags": [
             {
@@ -2863,115 +2758,19 @@
             }
           ],
           "tone": "neutral",
-          "content_hash": "72af5dd9723fa775",
-          "cluster_id": "366a13f14f75",
+          "content_hash": "171e5f9a9401f505",
+          "cluster_id": "e620f4c24056",
           "duplicate_count": 1,
           "also_in": [],
           "all_links": [
             {
-              "source": "TradingView",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNDNNUmczb01NZjl0WktNQy1RamJ3QzAzd2hHOWxoNXdkUzhVQTVJYUFWQVJQTTFubGRmdmhyZ09hZzVlN1FWM1k4ZC1DZjlET0hOamxMdUswYlRUcGgxR000eV9jZnZ2N1RrVy1Gd3dwNGROakxNZWQzSlVZTzlMd0FqNDBlLVAyRk9aOU5JU1pUNXpwcDRDMDNsSXlPS1NDcTZXanhiZU5kb1VLMzItVzdDS2U?oc=5"
+              "source": "아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uajNNRGpWLW9KWW5kQnBKeHBmenJFb05aUmpjQkcyVGJjSkdpTi1LX05wcW4xU1VWY1gxN0NLLTljNG9mb2RPaFl5cl9Vak0xcEEzVVVLY0lTT0t6VUN0UlRUS04?oc=5"
             }
           ],
-          "summary": "The Vanguard Group, Inc. Discloses 5.75% Stake in SEGRO TradingView…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-31T18:20:56.815Z"
-        },
-        {
-          "id": "d96dbd7803a975a3",
-          "title": "Fortress St Andrew's appears to have been built on shaky ground",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3ctMkZyWUNVd0JndTlfVEZSRHdlRXZOYklfZjhfUnRJYVJYZUNNNjZ2OTgxRC00bVZhOVBCcm9oeFRuX3FLOEk5QkRZbGxvYUlNemkzLTFjRkh3OWtPYU94UXRGa3JQcDYwTVRET0JlQjYzaklDbWdYWHYxOTVNc01DZ2dManJlREN1RWJUck5CbGtLWFJvRW94el80OGdxUmV6YkVrSHZaWGljYlRQUUVXZWM1bHRhMkJoUQ?oc=5",
-          "source": "Magzter",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-31T02:55:34.000Z",
-          "snippet": "Fortress St Andrew's appears to have been built on shaky ground Magzter",
-          "score": 21.1,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "neutral",
-          "content_hash": "8a0bfacba9a9e5bd",
-          "cluster_id": "e847e46198c4",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Magzter",
-              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3ctMkZyWUNVd0JndTlfVEZSRHdlRXZOYklfZjhfUnRJYVJYZUNNNjZ2OTgxRC00bVZhOVBCcm9oeFRuX3FLOEk5QkRZbGxvYUlNemkzLTFjRkh3OWtPYU94UXRGa3JQcDYwTVRET0JlQjYzaklDbWdYWHYxOTVNc01DZ2dManJlREN1RWJUck5CbGtLWFJvRW94el80OGdxUmV6YkVrSHZaWGljYlRQUUVXZWM1bHRhMkJoUQ?oc=5"
-            }
-          ],
-          "summary": "Fortress St Andrew's appears to have been built on shaky ground Magzter…",
+          "summary": "Jinju Mayor Cho Gyuil Inspects Restoration Site of Jinju Fortress's Old Moat, \"Dae-saji\" 아시아경제…",
           "status": "ONGOING",
           "first_seen": "2026-12-31T12:56:55.661Z"
-        },
-        {
-          "id": "895c0c3f52d85a28",
-          "title": "New Fortress Energy: New Capital Structure, Old Problems - Hold (Rating Upgrade)",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSlcwM0FEZDdsYjVIbVBGVkVPUXBnSzF3M3pXZ1loa3ZtT0MxMWl4UWMyQ3dtTUZwZUlZNlBvRk1OSE1OOW5pRmE3NGpXRGVYdnR6b0VYZTExMWFIbWlVU0NRX0taQk5uYlVkam8ya2VCMW5oSklpYnlTV3lBdkxTd3cwck8xbUU1MVRoTW5ObTJobm9GTTVoUmpLdERpNkxyZEE?oc=5",
-          "source": "Seeking Alpha",
-          "section": "realestate",
-          "subsection": "sa-listed",
-          "geo": "sa",
-          "feedWeight": 8,
-          "published_at": "2026-12-31T03:15:22.000Z",
-          "snippet": "New Fortress Energy: New Capital Structure, Old Problems - Hold (Rating Upgrade) Seeking Alpha",
-          "score": 21.1,
-          "flags": [
-            {
-              "id": "reit",
-              "label": "REIT UPDATE",
-              "tone": "neutral"
-            }
-          ],
-          "tone": "positive",
-          "content_hash": "32ecdfc93a07f741",
-          "cluster_id": "91363dd06e3c",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "Seeking Alpha",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSlcwM0FEZDdsYjVIbVBGVkVPUXBnSzF3M3pXZ1loa3ZtT0MxMWl4UWMyQ3dtTUZwZUlZNlBvRk1OSE1OOW5pRmE3NGpXRGVYdnR6b0VYZTExMWFIbWlVU0NRX0taQk5uYlVkam8ya2VCMW5oSklpYnlTV3lBdkxTd3cwck8xbUU1MVRoTW5ObTJobm9GTTVoUmpLdERpNkxyZEE?oc=5"
-            }
-          ],
-          "summary": "New Fortress Energy: New Capital Structure, Old Problems - Hold (Rating Upgrade) Seeking Alpha…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-31T12:56:55.661Z"
-        },
-        {
-          "id": "8938bba2f1a2506f",
-          "title": "London office shortage threatens AI growth in the capital, report warns",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBONEFxaWdjQVRZZUlRYnVzdFhfV2w4WWthMko3ODNyMTlKelJpdWhGaWRaRm1lczRjWVJYV2o0bVYxRm8yYWZYcUpyN3VlTmYxR1NZWXFCeXJWbFVPS3hTVXdIZHI?oc=5",
-          "source": "BE News",
-          "section": "realestate",
-          "subsection": "uk-leasing",
-          "geo": "uk",
-          "feedWeight": 7,
-          "published_at": "2026-12-30T20:21:53.000Z",
-          "snippet": "London office shortage threatens AI growth in the capital, report warns BE News",
-          "score": 21,
-          "flags": [],
-          "tone": "positive",
-          "content_hash": "d251fe5f8fca5cce",
-          "cluster_id": "c75fe893a7c9",
-          "duplicate_count": 1,
-          "also_in": [],
-          "all_links": [
-            {
-              "source": "BE News",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBONEFxaWdjQVRZZUlRYnVzdFhfV2w4WWthMko3ODNyMTlKelJpdWhGaWRaRm1lczRjWVJYV2o0bVYxRm8yYWZYcUpyN3VlTmYxR1NZWXFCeXJWbFVPS3hTVXdIZHI?oc=5"
-            }
-          ],
-          "summary": "London office shortage threatens AI growth in the capital, report warns BE News…",
-          "status": "ONGOING",
-          "first_seen": "2026-12-16T00:59:50.006Z"
         },
         {
           "id": "af87ff4d1326572b",
@@ -3006,6 +2805,40 @@
           "summary": "Alternative Income REIT PLC (LSE:AIRE): What Could Shift the Story in the Next Market Chapter kalkine.co.uk…",
           "status": "ONGOING",
           "first_seen": "2026-12-30T12:41:07.474Z"
+        },
+        {
+          "id": "7e974297ad6ca873",
+          "title": "SEGRO falls Thursday, underperforms market",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG9tNkF5aldyVmk3M3V5VjdlZWhFT0xlTGVuZ1RONk9JV3ZjSGFETG9UdFkyaXFUdVZFQzQ3ME5TemVPYnk1b3h5TnBKeF9kWnlWSVM2M294cHk0UTZDVXdIUHh0ZE5MQUNfVV9kSTB1V25xTzJ0akVBelgxZ1A5dzBlVnNlc1ZCLXpxN0ZIUjlnSDV1Y2xkYnRtX2NwQXRuU1lxMXdLNFJlYmVhbl95SjladEpNZEJQTWtr?oc=5",
+          "source": "MarketWatch",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-31T17:08:00.000Z",
+          "snippet": "SEGRO falls Thursday, underperforms market MarketWatch",
+          "score": 21,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "14792b7f8d205a1b",
+          "cluster_id": "23a646f9fcd9",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "MarketWatch",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdG9tNkF5aldyVmk3M3V5VjdlZWhFT0xlTGVuZ1RONk9JV3ZjSGFETG9UdFkyaXFUdVZFQzQ3ME5TemVPYnk1b3h5TnBKeF9kWnlWSVM2M294cHk0UTZDVXdIUHh0ZE5MQUNfVV9kSTB1V25xTzJ0akVBelgxZ1A5dzBlVnNlc1ZCLXpxN0ZIUjlnSDV1Y2xkYnRtX2NwQXRuU1lxMXdLNFJlYmVhbl95SjladEpNZEJQTWtr?oc=5"
+            }
+          ],
+          "summary": "SEGRO falls Thursday, underperforms market MarketWatch…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T18:40:52.750Z"
         },
         {
           "id": "c5e030c47c825e31",
@@ -3098,6 +2931,40 @@
           "first_seen": "2026-12-30T22:39:52.166Z"
         },
         {
+          "id": "d96dbd7803a975a3",
+          "title": "Fortress St Andrew's appears to have been built on shaky ground",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3ctMkZyWUNVd0JndTlfVEZSRHdlRXZOYklfZjhfUnRJYVJYZUNNNjZ2OTgxRC00bVZhOVBCcm9oeFRuX3FLOEk5QkRZbGxvYUlNemkzLTFjRkh3OWtPYU94UXRGa3JQcDYwTVRET0JlQjYzaklDbWdYWHYxOTVNc01DZ2dManJlREN1RWJUck5CbGtLWFJvRW94el80OGdxUmV6YkVrSHZaWGljYlRQUUVXZWM1bHRhMkJoUQ?oc=5",
+          "source": "Magzter",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T02:55:34.000Z",
+          "snippet": "Fortress St Andrew's appears to have been built on shaky ground Magzter",
+          "score": 21,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "8a0bfacba9a9e5bd",
+          "cluster_id": "e847e46198c4",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Magzter",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3ctMkZyWUNVd0JndTlfVEZSRHdlRXZOYklfZjhfUnRJYVJYZUNNNjZ2OTgxRC00bVZhOVBCcm9oeFRuX3FLOEk5QkRZbGxvYUlNemkzLTFjRkh3OWtPYU94UXRGa3JQcDYwTVRET0JlQjYzaklDbWdYWHYxOTVNc01DZ2dManJlREN1RWJUck5CbGtLWFJvRW94el80OGdxUmV6YkVrSHZaWGljYlRQUUVXZWM1bHRhMkJoUQ?oc=5"
+            }
+          ],
+          "summary": "Fortress St Andrew's appears to have been built on shaky ground Magzter…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T12:56:55.661Z"
+        },
+        {
           "id": "0ebbd71ca4208833",
           "title": "Newcastle's fortress crumbles again to surrender two-goal lead in Forest draw",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMzM1dTd4WFUwcTE4RXBNU3BGR0ZYa3JsVzhvY1F5SzVFbUZBNXJ1bkZFOWEzdkNVSjdaODRHdGZNMXZSQVRfaGR1c2JJXzhJcm5FeGE3VTJSYkpPTlFCQ2p4QUVocFNVNHJEM1kyNUY2eG5ybDhvdHZBdWtuZDQ5UVJrZXNQSVZGekowazhpOTlSWlhUd3h4enVmdWVaSHlqQnNPSFJtRWp0WHJENVBSdUVJcW5oLTZmcnp5SGlR?oc=5",
@@ -3166,6 +3033,73 @@
           "first_seen": "2026-12-30T22:39:52.166Z"
         },
         {
+          "id": "a1e71c9f5cf55fca",
+          "title": "Mods for Team Fortress 2, Team Fortress 2 Classic and models for Source Filmmaker. (Biggest Update with Lizzie Hearts and Rick May Soldier voice actor)",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pZkhsTUMzNEFCaXF6SUtKWVN2MzY1T25ld3A0aTMzNXp2eVpVTjJzb0dYSWtvejh3WE4xSjAxc0t0NUJIdF9qY3pFdTRKekVlUTdzaDZuVE5tSmNXTEJpQl92YzlxdEUyckk0QURMNnNkOWs?oc=5",
+          "source": "IMDb",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-30T18:53:05.000Z",
+          "snippet": "Mods for Team Fortress 2, Team Fortress 2 Classic and models for Source Filmmaker. (Biggest Update with Lizzie Hearts and Rick May Soldier voice actor) IMDb",
+          "score": 21,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "fbff195a9978bcce",
+          "cluster_id": "c139df146dc1",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "IMDb",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pZkhsTUMzNEFCaXF6SUtKWVN2MzY1T25ld3A0aTMzNXp2eVpVTjJzb0dYSWtvejh3WE4xSjAxc0t0NUJIdF9qY3pFdTRKekVlUTdzaDZuVE5tSmNXTEJpQl92YzlxdEUyckk0QURMNnNkOWs?oc=5"
+            }
+          ],
+          "summary": "Mods for Team Fortress 2, Team Fortress 2 Classic and models for Source Filmmaker.",
+          "status": "NEW"
+        },
+        {
+          "id": "895c0c3f52d85a28",
+          "title": "New Fortress Energy: New Capital Structure, Old Problems - Hold (Rating Upgrade)",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSlcwM0FEZDdsYjVIbVBGVkVPUXBnSzF3M3pXZ1loa3ZtT0MxMWl4UWMyQ3dtTUZwZUlZNlBvRk1OSE1OOW5pRmE3NGpXRGVYdnR6b0VYZTExMWFIbWlVU0NRX0taQk5uYlVkam8ya2VCMW5oSklpYnlTV3lBdkxTd3cwck8xbUU1MVRoTW5ObTJobm9GTTVoUmpLdERpNkxyZEE?oc=5",
+          "source": "Seeking Alpha",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T03:15:22.000Z",
+          "snippet": "New Fortress Energy: New Capital Structure, Old Problems - Hold (Rating Upgrade) Seeking Alpha",
+          "score": 21,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "positive",
+          "content_hash": "32ecdfc93a07f741",
+          "cluster_id": "91363dd06e3c",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSlcwM0FEZDdsYjVIbVBGVkVPUXBnSzF3M3pXZ1loa3ZtT0MxMWl4UWMyQ3dtTUZwZUlZNlBvRk1OSE1OOW5pRmE3NGpXRGVYdnR6b0VYZTExMWFIbWlVU0NRX0taQk5uYlVkam8ya2VCMW5oSklpYnlTV3lBdkxTd3cwck8xbUU1MVRoTW5ObTJobm9GTTVoUmpLdERpNkxyZEE?oc=5"
+            }
+          ],
+          "summary": "New Fortress Energy: New Capital Structure, Old Problems - Hold (Rating Upgrade) Seeking Alpha…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T12:56:55.661Z"
+        },
+        {
           "id": "8211f96298093548",
           "title": "Sanctuary Fortress Upgrade Run",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOekowZDBDMlFVLWJ5TkphU2V4MkctRDkyQURKMEpTa2ZXbWNZNnJMUE1lNHQ5eko5R2RTN1dZWmRtY3RnLWlVck5GdEdxU0VDVlVQdEh6V3FHVkdNZktqalQ4QnhVcTl0ZjRpUTdjeG1yMkVrZWVLdUhLRFcydzh0MG1YakMtdw?oc=5",
@@ -3198,6 +3132,74 @@
           "summary": "Sanctuary Fortress Upgrade Run IGN…",
           "status": "ONGOING",
           "first_seen": "2026-12-30T22:39:52.166Z"
+        },
+        {
+          "id": "e7da77f90cabcab7",
+          "title": "What Is Pulling New Fortress Energy (NASDAQ:NFE) Down 15% Following a 27% Restart Surge?",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFh5UUVkSldNZHc2VnJmQlAydDVjQ3gwcHhCV0NWRDh6ZFNtRVN6WTVSaS1YaUExZFBrWWY1b1lrOUF1T05zVElfcXl1QnpoekNtREd1NElHS0w0bl9PS2w0TDh0QU9FNW1DR3p0SGpvMG0yMklOSXd0TThXU1VTSEZkSENudW1HbGNkcEZZR2oyTzlCVTk4WjNJQ0ZRLTU4Wm1mQmZlMG1vWmtqb1VGb0V4MA?oc=5",
+          "source": "kalkine.ca",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-30T17:44:38.000Z",
+          "snippet": "What Is Pulling New Fortress Energy (NASDAQ:NFE) Down 15% Following a 27% Restart Surge? kalkine.ca",
+          "score": 21,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "positive",
+          "content_hash": "a40afeae2a8ac1c4",
+          "cluster_id": "5f931bf8c897",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFh5UUVkSldNZHc2VnJmQlAydDVjQ3gwcHhCV0NWRDh6ZFNtRVN6WTVSaS1YaUExZFBrWWY1b1lrOUF1T05zVElfcXl1QnpoekNtREd1NElHS0w0bl9PS2w0TDh0QU9FNW1DR3p0SGpvMG0yMklOSXd0TThXU1VTSEZkSENudW1HbGNkcEZZR2oyTzlCVTk4WjNJQ0ZRLTU4Wm1mQmZlMG1vWmtqb1VGb0V4MA?oc=5"
+            }
+          ],
+          "summary": "What Is Pulling New Fortress Energy (NASDAQ:NFE) Down 15% Following a 27% Restart Surge?…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-30T18:12:44.022Z"
+        },
+        {
+          "id": "499c12d0b2c43b16",
+          "title": "Has the New Fortress Energy (NASDAQ:NFE) Restart Rally Stalled, With a 15% Drop After a 27% Jump?",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdWF2V3hWNThJakpBLVhvVDJodF9JaUVaLVo4NnlqYjlqdEJ3R0FLMmpVb1FVZjVIOEQ3elJ3bGNmaG1mZFdHSHoyMWRLX1RJTHAxckxicTZMNEZzM2pnOE5NdU5yMFptSDVGckMxSzdhTlFrMjZ4UlM4ZzM5c1N5SnpodzhfSjgwdElnWVhUOE5TYlVuQXBaaUNxRF9jMHNWdGJ4NFpBbGc4UHJKWUhzQzRfZG9EY3Zxb3dsMEhJTW5FSXc?oc=5",
+          "source": "Kalkine",
+          "section": "realestate",
+          "subsection": "sa-listed",
+          "geo": "sa",
+          "feedWeight": 8,
+          "published_at": "2026-12-30T17:31:54.000Z",
+          "snippet": "Has the New Fortress Energy (NASDAQ:NFE) Restart Rally Stalled, With a 15% Drop After a 27% Jump? Kalkine",
+          "score": 21,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "d05147b58843a861",
+          "cluster_id": "4faf63595e65",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Kalkine",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdWF2V3hWNThJakpBLVhvVDJodF9JaUVaLVo4NnlqYjlqdEJ3R0FLMmpVb1FVZjVIOEQ3elJ3bGNmaG1mZFdHSHoyMWRLX1RJTHAxckxicTZMNEZzM2pnOE5NdU5yMFptSDVGckMxSzdhTlFrMjZ4UlM4ZzM5c1N5SnpodzhfSjgwdElnWVhUOE5TYlVuQXBaaUNxRF9jMHNWdGJ4NFpBbGc4UHJKWUhzQzRfZG9EY3Zxb3dsMEhJTW5FSXc?oc=5"
+            }
+          ],
+          "summary": "Has the New Fortress Energy (NASDAQ:NFE) Restart Rally Stalled, With a 15% Drop After a 27% Jump?…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-30T18:12:44.022Z"
         }
       ]
     }
@@ -3309,12 +3311,12 @@
       "label": "GBP/USD",
       "symbol": "GBPUSD=X",
       "group": "fx",
-      "price": 1.2667,
+      "price": 1.2677,
       "prevClose": 1.2786,
-      "change": -0.011900000000000022,
-      "pct": -0.93,
+      "change": -0.01089999999999991,
+      "pct": -0.85,
       "currency": "USD",
-      "asof": "2027-01-01T04:30:45.000Z",
+      "asof": "2027-01-01T22:29:43.000Z",
       "ok": true
     },
     {
@@ -3322,12 +3324,12 @@
       "label": "GBP/ZAR",
       "symbol": "GBPZAR=X",
       "group": "fx",
-      "price": 22.8096,
+      "price": 22.8345,
       "prevClose": 22.6562,
-      "change": 0.1534000000000013,
-      "pct": 0.68,
+      "change": 0.17830000000000013,
+      "pct": 0.79,
       "currency": "ZAR",
-      "asof": "2026-12-31T22:31:44.000Z",
+      "asof": "2027-01-01T22:28:43.000Z",
       "ok": true
     },
     {
@@ -3335,12 +3337,12 @@
       "label": "USD/ZAR",
       "symbol": "USDZAR=X",
       "group": "fx",
-      "price": 18.0255,
+      "price": 18.0398,
       "prevClose": 17.7089,
-      "change": 0.3166000000000011,
-      "pct": 1.79,
+      "change": 0.33089999999999975,
+      "pct": 1.87,
       "currency": "ZAR",
-      "asof": "2026-12-31T23:18:56.000Z",
+      "asof": "2027-01-01T21:59:37.000Z",
       "ok": true
     },
     {
@@ -3353,7 +3355,7 @@
       "change": -0.005199999999999982,
       "pct": -0.62,
       "currency": "GBP",
-      "asof": "2027-01-01T04:29:45.000Z",
+      "asof": "2027-01-01T22:29:43.000Z",
       "ok": true
     },
     {
@@ -3387,38 +3389,35 @@
       "label": "Bitcoin",
       "symbol": "BTC-USD",
       "group": "crypto",
-      "price": 49024.95,
+      "price": 47689.94,
       "prevClose": 48965.03,
-      "change": 59.919999999998254,
-      "pct": 0.12,
+      "change": -1275.0899999999965,
+      "pct": -2.6,
       "currency": "USD",
-      "asof": "2027-01-01T18:40:51.000Z",
+      "asof": "2027-01-01T22:31:56.000Z",
       "ok": true
     }
   ],
   "whatMattersToMe": {
     "top5": [
       {
-        "title": "Prime Bank customers to get Fortress Developments benefits",
-        "summary": "Prime Bank customers to get Fortress Developments benefits New Age BD…",
-        "source": "New Age BD",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1R4VnNVcmdHQVZyMi01enpkekdnLUtwR1hqT0xELXB6ZDRpemJTWEVpaWgwUHdYXzBtU21nY29tX0RteEQ2M3Vrd25RbFQtc0xpc2h1eUprYmVsZ3B6RzhieDhQX0hZTjZTZ1JaTzZWX1h5R1NlLWVTNXgtckRNcUVSRV9YTkNSRTJJaE5yU2JfM2dUY1lNS3FBRU9tb3NaYkI1UnNn?oc=5",
+        "title": "Icade’s Property Income Faces Refinancing and Portfolio-Value Tests",
+        "summary": "Icade’s Property Income Faces Refinancing and Portfolio-Value Tests kalkine.co.uk…",
+        "source": "kalkine.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1FJUXlTX2Jqd05KTlZzbWdRUDcwMnl0YXAzUUNyS2JYXzREdlhmbEdZbDZweTlKcjRjRU42dGM5RzhhNHUtalk4NGluclp0QXFPTF9DR2pTYkxETUFTb1AwcWNPazRDaVlEekR6RlRGRmpzZHlmdVdnQ1NLa3VQbExDRDNLUkpoVVFVWFRzWUZRSjUwY1l1TS1Nd2JnQ2NpRWczRVhvZVZkczhGaEE?oc=5",
         "tone": "neutral",
         "flags": [
           {
-            "id": "reit",
-            "label": "REIT UPDATE",
+            "id": "refi",
+            "label": "REFINANCING",
             "tone": "neutral"
           }
         ],
         "status": "NEW",
         "section": "realestate",
-        "published_at": "2027-01-01T17:00:33.000Z",
-        "score": 37,
-        "also_in": [
-          "The Financial Express",
-          "The Business Standard"
-        ]
+        "published_at": "2027-01-01T04:56:00.000Z",
+        "score": 39.8,
+        "also_in": []
       },
       {
         "title": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure",
@@ -3438,28 +3437,6 @@
         "published_at": "2026-12-30T13:58:00.000Z",
         "score": 36,
         "also_in": []
-      },
-      {
-        "title": "Chinese court declares Evergrande onshore unit bankrupt",
-        "summary": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy…",
-        "source": "Financial Times",
-        "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
-        "tone": "negative",
-        "flags": [
-          {
-            "id": "distress",
-            "label": "DISTRESS",
-            "tone": "negative"
-          }
-        ],
-        "status": "ONGOING",
-        "section": "uk",
-        "published_at": "2027-01-01T08:16:17.000Z",
-        "score": 35.6,
-        "also_in": [
-          "Bloomberg",
-          "Reuters"
-        ]
       },
       {
         "title": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings",
@@ -3477,30 +3454,9 @@
         "status": "ONGOING",
         "section": "realestate",
         "published_at": "2026-12-31T16:55:00.000Z",
-        "score": 35.4,
+        "score": 34.9,
         "also_in": []
       },
-      {
-        "title": "FTSE 250 Stock Derwent London (LSE:DLN) Edges Lower As Focus Turns To Central London Office Property",
-        "summary": "FTSE 250 Stock Derwent London (LSE:DLN) Edges Lower As Focus Turns To Central London Office Property Kalkine Media…",
-        "source": "Kalkine Media",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQR0JDSEV0UUZ2R3gzS0U3NjZELVJIWl9vdmIwbXlZLUlEaTRPRVVEX09fVG9jRzcxNF9MYlRJUFhuLUo5UEQtMkJveFpiclZvNFRBTkJBcDdUdVBmVDNZVnR5Qy1rZC14ZXhDU185aVVRdlFnUGY3N2RtT0lyQ3ZPclZfb1Jnbk05Qjl5OU1yaFkxUDFicHhHa1pXUWNSRC1BaEx3SmZxRTBuZFUtUXlHZ2MwQm1CRllHbkZmRzFlY2MtRkp3RGR4UXZjYVJhdm52SndXM0kwOEJlUjNVQjVVVHR0RjBaTjhVX2ZQenRDNDdUZjJOSXc?oc=5",
-        "tone": "neutral",
-        "flags": [
-          {
-            "id": "reit",
-            "label": "REIT UPDATE",
-            "tone": "neutral"
-          }
-        ],
-        "status": "ONGOING",
-        "section": "realestate",
-        "published_at": "2026-12-31T16:55:00.000Z",
-        "score": 34.4,
-        "also_in": []
-      }
-    ],
-    "creTop3": [
       {
         "title": "Prime Bank customers to get Fortress Developments benefits",
         "summary": "Prime Bank customers to get Fortress Developments benefits New Age BD…",
@@ -3514,14 +3470,56 @@
             "tone": "neutral"
           }
         ],
-        "status": "NEW",
+        "status": "ONGOING",
         "section": "realestate",
-        "published_at": "2027-01-01T17:00:33.000Z",
-        "score": 37,
+        "published_at": "2027-01-01T18:00:00.000Z",
+        "score": 34.8,
         "also_in": [
           "The Financial Express",
           "The Business Standard"
         ]
+      },
+      {
+        "title": "Chinese court declares Evergrande onshore unit bankrupt",
+        "summary": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy…",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+        "tone": "negative",
+        "flags": [
+          {
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
+          }
+        ],
+        "status": "ONGOING",
+        "section": "uk",
+        "published_at": "2027-01-01T08:16:17.000Z",
+        "score": 34.5,
+        "also_in": [
+          "Reuters"
+        ]
+      }
+    ],
+    "creTop3": [
+      {
+        "title": "Icade’s Property Income Faces Refinancing and Portfolio-Value Tests",
+        "summary": "Icade’s Property Income Faces Refinancing and Portfolio-Value Tests kalkine.co.uk…",
+        "source": "kalkine.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1FJUXlTX2Jqd05KTlZzbWdRUDcwMnl0YXAzUUNyS2JYXzREdlhmbEdZbDZweTlKcjRjRU42dGM5RzhhNHUtalk4NGluclp0QXFPTF9DR2pTYkxETUFTb1AwcWNPazRDaVlEekR6RlRGRmpzZHlmdVdnQ1NLa3VQbExDRDNLUkpoVVFVWFRzWUZRSjUwY1l1TS1Nd2JnQ2NpRWczRVhvZVZkczhGaEE?oc=5",
+        "tone": "neutral",
+        "flags": [
+          {
+            "id": "refi",
+            "label": "REFINANCING",
+            "tone": "neutral"
+          }
+        ],
+        "status": "NEW",
+        "section": "realestate",
+        "published_at": "2027-01-01T04:56:00.000Z",
+        "score": 39.8,
+        "also_in": []
       },
       {
         "title": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure",
@@ -3543,58 +3541,55 @@
         "also_in": []
       },
       {
-        "title": "Chinese court declares Evergrande onshore unit bankrupt",
-        "summary": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy…",
-        "source": "Financial Times",
-        "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
-        "tone": "negative",
-        "flags": [
-          {
-            "id": "distress",
-            "label": "DISTRESS",
-            "tone": "negative"
-          }
-        ],
-        "status": "ONGOING",
-        "section": "uk",
-        "published_at": "2027-01-01T08:16:17.000Z",
-        "score": 35.6,
-        "also_in": [
-          "Bloomberg",
-          "Reuters"
-        ]
-      }
-    ],
-    "implications": [
-      "US 10y treasury at 5.2 sets the global rate backdrop influencing cross-border capital into London offices.",
-      "10 refinancing/distress item(s) flagged today — watch for read-across to debt availability and office valuations.",
-      "2 sizeable transaction(s) flagged (£20m+) — pricing evidence for the investment market.",
-      "FTSE 100 up 1.46% — broad risk sentiment proxy for listed property.",
-      "GBP/USD at 1.2667 affects overseas-buyer appetite for London assets."
-    ],
-    "oneLiner": "Rates and refinancing remain the dominant swing factors for UK office values and debt availability."
-  },
-  "changes": {
-    "previousId": "2027-01-01-midday",
-    "addedCount": 19,
-    "carriedCount": 71,
-    "newHeadlines": [
-      {
-        "title": "Prime Bank customers to get Fortress Developments benefits",
-        "source": "New Age BD",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1R4VnNVcmdHQVZyMi01enpkekdnLUtwR1hqT0xELXB6ZDRpemJTWEVpaWgwUHdYXzBtU21nY29tX0RteEQ2M3Vrd25RbFQtc0xpc2h1eUprYmVsZ3B6RzhieDhQX0hZTjZTZ1JaTzZWX1h5R1NlLWVTNXgtckRNcUVSRV9YTkNSRTJJaE5yU2JfM2dUY1lNS3FBRU9tb3NaYkI1UnNn?oc=5",
+        "title": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings",
+        "summary": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings Kalkine Media…",
+        "source": "Kalkine Media",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOURxSGFRbUVnZDNPRmZkSWxqZnZKNm1NVHJCWlpuV1hCZ1ZzZG9odm9MSHpmdWVydWUwMi0zaGtxaGlyckcyU0JMQ3dyWG85WmI5T1JYNGM1dmFEaU14NWl5aEZUbDR2Z1dnRDU5SUxmWHFQbE9mRndTNHgtcFBLWjZLMFRpemxubndDZE55X3ZZOTRrSzJsVTAwcGxEdm4xaG9tTGQ5b2F0bTNsR1RBZGp6QmFybmtFQVQ3OXM4d3RNaDBVcUtjWDEweGhFdjJaRzlTV2ZQMlIxRHNBOVVXdWlVMmNOcGpXN1ZaRTJyZS1BLWpNWmN5YjcxemttajE3dV9UMnFMMHVyQQ?oc=5",
+        "tone": "neutral",
         "flags": [
           {
             "id": "reit",
             "label": "REIT UPDATE",
             "tone": "neutral"
           }
+        ],
+        "status": "ONGOING",
+        "section": "realestate",
+        "published_at": "2026-12-31T16:55:00.000Z",
+        "score": 34.9,
+        "also_in": []
+      }
+    ],
+    "implications": [
+      "US 10y treasury at 5.2 sets the global rate backdrop influencing cross-border capital into London offices.",
+      "9 refinancing/distress item(s) flagged today — watch for read-across to debt availability and office valuations.",
+      "2 sizeable transaction(s) flagged (£20m+) — pricing evidence for the investment market.",
+      "FTSE 100 up 1.46% — broad risk sentiment proxy for listed property.",
+      "GBP/USD at 1.2677 affects overseas-buyer appetite for London assets."
+    ],
+    "oneLiner": "Rates and refinancing remain the dominant swing factors for UK office values and debt availability."
+  },
+  "changes": {
+    "previousId": "2027-01-01-midday",
+    "addedCount": 26,
+    "carriedCount": 64,
+    "newHeadlines": [
+      {
+        "title": "Icade’s Property Income Faces Refinancing and Portfolio-Value Tests",
+        "source": "kalkine.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1FJUXlTX2Jqd05KTlZzbWdRUDcwMnl0YXAzUUNyS2JYXzREdlhmbEdZbDZweTlKcjRjRU42dGM5RzhhNHUtalk4NGluclp0QXFPTF9DR2pTYkxETUFTb1AwcWNPazRDaVlEekR6RlRGRmpzZHlmdVdnQ1NLa3VQbExDRDNLUkpoVVFVWFRzWUZRSjUwY1l1TS1Nd2JnQ2NpRWczRVhvZVZkczhGaEE?oc=5",
+        "flags": [
+          {
+            "id": "refi",
+            "label": "REFINANCING",
+            "tone": "neutral"
+          }
         ]
       },
       {
-        "title": "Fortress Value Acquisition Corp. V (FVAV) Seasonal Returns Chart - Yahoo Finance",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vSkEtMWFYM1V5QVplQm0xblBaUGNyazBpZXVGWml3Wm1DSTRsYUZ5WXo2VFRvVEhzTE5na1RNa1EwN2lfVWkzc3lpaUtxU1Q1bC1PV0xxYlRXdzlwY0U2YURB?oc=5",
+        "title": "Prime Bank customers to get Fortress Developments benefits",
+        "source": "New Age BD",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1R4VnNVcmdHQVZyMi01enpkekdnLUtwR1hqT0xELXB6ZDRpemJTWEVpaWgwUHdYXzBtU21nY29tX0RteEQ2M3Vrd25RbFQtc0xpc2h1eUprYmVsZ3B6RzhieDhQX0hZTjZTZ1JaTzZWX1h5R1NlLWVTNXgtckRNcUVSRV9YTkNSRTJJaE5yU2JfM2dUY1lNS3FBRU9tb3NaYkI1UnNn?oc=5",
         "flags": [
           {
             "id": "reit",
@@ -3628,6 +3623,18 @@
         ]
       },
       {
+        "title": "iGA Istanbul Airport and Unifree launch UNIGA Duty Free to redefine the airport retail experience",
+        "source": "Apex Future Travel Experience",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVBqakdHeVdtakhaMUpJMzZWdTFKNVkxaEtOU2tBUGx3dk1KakN5cnJ2aW9SX0dLYWdDRmQwZ01GTVdla05DeEVCQjAzZkxoWFdxLWdvZmc5cXdyZ0NUSGRsTFc4bzY3MFEyUFM5S0hwSWRaWVRZblA2QmtsUHczVE5TY0NnVVZDVnJGa2VrbzFmaTZvMTFGVlR2eWZyX1N2TjBlUXQyaEF4TDIxS0JfVkluMXZHSzZZdTA3MWlYaVR1aE9MYWJmZzdONWhDejUwQ1MycGV1WUFXbEQ3WGc?oc=5",
+        "flags": [
+          {
+            "id": "reit",
+            "label": "REIT UPDATE",
+            "tone": "neutral"
+          }
+        ]
+      },
+      {
         "title": "Musician from Silistra becomes the first visitor to Tsarevets Fortress in 2027",
         "source": "БНР Новини",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbjJWUlU2VTZDa2RpU295M1dBUndyQ2F2cW5sb0NKLThqWlV0NWNXWU5fOVRleG9xYXNjT3NCc1NZT0lFR0VDWXMtZENkWUpFMDB3RVV3VHhfd0hwZU9Db3cwZW1uRjdDRy1FNUtjQll4cHlHbVJSN0t2LUFxRjg3NWxVcnB2cFFFeVV1blZBZ0tncWtFRHVwXy16aXo4cGpQRFFUWkc1YU5yaTVGYWlSZkJGQlZSelczQkZTWTE0ZDE?oc=5",
@@ -3652,9 +3659,9 @@
         ]
       },
       {
-        "title": "Introducing OpenDots 2: The clip-on earbuds that redefine everyday style",
-        "source": "Manila Standard",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0RtalBfQWhudUpBZEpVTnhPaUlSWTBQTUpsS0d6YlVfLV9rWktNYk0xMXZjUkV2ZEk3Z1VWb253OE1NZlloZGJLdWZUeW5kcndsZ19mWldudE1BOGpjel9La25aN25FY01TdDV5TEpTMUItMlUxRnlDYUZUTWlsbE5BakhXOTR0cy0zanVvS1RlbGgyZVVKY0g5ZjhiclJON21LWjFQd2Zzc0pJeGc?oc=5",
+        "title": "2027 Outlook: AI and Digital Health Set to Redefine India's Cardiovascular Care",
+        "source": "BioSpectrum India",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcTYxQ0xpRVF2WmY4SUloRFV6dm52eVk1TmI4dnJjWmFTazZXdjFkLWJpYTdsczF1MnVPR3FLQTZDSVVLaERWeWNtREJudWNTRUFiNWZQYmVDY0tvNTJnYlVfSDNjMkZDMV85SlBUa240R0pVd3VxT19FUThnOUVVNHViY1NYVnZhV3BCOVFDRFl4V3IxaFViRjM3d2NBTHlIYjFLa1ktclhENU1PY2MxN01UN2gzeXB1aHR1bjcxblp5VDJE?oc=5",
         "flags": [
           {
             "id": "reit",
@@ -3662,72 +3669,64 @@
             "tone": "neutral"
           }
         ]
-      },
-      {
-        "title": "U.S. Fed Minutes Reveal Strong Support for Further Interest Rate Hikes as Inflation Concerns Persist",
-        "source": "Tekedia",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbU8xOGlhdXRjbTR2aUVQRzhuekdlYl85NzBCaUw4LVI3dXZZTWdRY0EtSEdQYjY2dVVvTHVTNWlFNERnUVhpQmhGeGhZYzIxUUJUSlZaRW11YnZqQ3Z6b2I0S2xEa2xWT3RCWTkwNkFIZ2lHbWxuRGk0RmN4dEZKWV9xOFVKUklsbWpNenFWSDU2ZFhzbWg1d0d4c1RwZ3UyLWRicFlmRjBhSjBVeHFLVjJxTEpPRkxkdkZLdkFzcU55Zw?oc=5",
-        "flags": []
       }
     ]
   },
   "allStoryIds": [
-    "1b5649368d7f7cbc",
+    "c1ccc59aa65913f7",
     "2067f3899d3df708",
-    "9af213c80bcc0ec6",
     "bf6172ed26f69d84",
+    "1b5649368d7f7cbc",
+    "9af213c80bcc0ec6",
     "2c3f601ba843449a",
-    "51de619c3f032478",
     "92cde17e51d39527",
     "0b41231c582f330b",
     "588acdec197ce77f",
     "7111253051f51d37",
+    "5497c200e11b53e5",
+    "f60173e91b2a3cc8",
     "6c9dbafd74dc209d",
     "dabca1819256c4e2",
     "1697a75a75fc8c1e",
-    "f60173e91b2a3cc8",
-    "d8a6a44bf49b1081",
-    "4fbbe5936067faae",
     "ef5b1a336191109f",
+    "c74c75f1132fed28",
     "6ef8df64311af4ea",
-    "5ee1a7e1413a6bc9",
-    "8ba713c4fdd745a5",
-    "c4f1a69085d8242c",
-    "0225229293475e42",
-    "b45aa80359dd54f5",
-    "e6ebcff036c473da",
     "59354260a96857b8",
     "48c9c46e0f7c6df0",
+    "8ba713c4fdd745a5",
+    "3633bc3dc87e4691",
+    "56d16dfc274b14a2",
+    "5ee1a7e1413a6bc9",
+    "c4f1a69085d8242c",
+    "b45aa80359dd54f5",
     "de42cdfd84caa79e",
-    "1baf9341a5698adc",
-    "947e07d16a13f4d5",
-    "69da84dd2e8e5d40",
     "8dadbad7b7308e15",
+    "53138fbfd2d87b50",
+    "c7cd80c80e18bc0f",
+    "69da84dd2e8e5d40",
+    "947e07d16a13f4d5",
     "64758aa57265a58c",
-    "79f8ce053eaf3cbd",
-    "38a6117c1406cefb",
-    "d5e4b007f1abb225",
-    "e73d3fe0c55c4457",
+    "1baf9341a5698adc",
+    "e356210225786ba8",
+    "c1cd827762a6fc50",
     "2c13e6e43a87c755",
-    "72d799cc37a9aa39",
     "887f8c0e20ec38e2",
+    "acb23f855a4374da",
+    "d5e4b007f1abb225",
     "a394ed5c4c4fff7a",
+    "e73d3fe0c55c4457",
+    "ad3af0d2b5e9dc83",
+    "72d799cc37a9aa39",
     "27a754b75c8e9b03",
     "90630b868dcc24c5",
-    "ad3af0d2b5e9dc83",
-    "9f145f79ff2963a3",
-    "0f9d7a0b884727e7",
-    "acb23f855a4374da",
     "bab823b8201a7607",
-    "a3a41228bd80689f",
+    "9f145f79ff2963a3",
     "f1c462844bdbfcab",
+    "a3a41228bd80689f",
+    "0f9d7a0b884727e7",
     "a4020148215cf1a6",
-    "cf389e764f2f941d",
-    "af7c55c2fcd0c1f4",
     "a96e65ab8fb1b071",
-    "9744ee811abb69d0",
-    "fc5b4bac8239382b",
-    "26ed4253002f0a36",
+    "af7c55c2fcd0c1f4",
     "af428ae3a004d95a",
     "6b9b56d5bfa385b8",
     "86408fa66cc1e467",
@@ -3738,29 +3737,31 @@
     "d4c0e9ad83c57602",
     "201c8b1a9ab3f5be",
     "3ce28baff6891acd",
-    "d76e741fd005b1df",
     "a8022d5d0e167759",
     "8f6c5404e7dac6b3",
-    "410cd655af36ddc9",
+    "fc5b4bac8239382b",
+    "cf389e764f2f941d",
     "27a68236ead388ab",
+    "8cf1f520d14aecf5",
+    "ce61764411e5504b",
+    "26ed4253002f0a36",
     "3408dc5ba8725822",
     "1f2250baca0adc84",
     "b498d531f1915626",
     "764c61c1ed164fb0",
     "fb6c42c7de9f1b39",
-    "c9a8d3df65662931",
-    "7e974297ad6ca873",
-    "12a402ba76ea0008",
-    "ebf936d59407983d",
-    "d96dbd7803a975a3",
-    "895c0c3f52d85a28",
-    "1d59c02f5b459a5b",
-    "8938bba2f1a2506f",
+    "0389dce30d3b6bc8",
     "af87ff4d1326572b",
+    "7e974297ad6ca873",
     "c5e030c47c825e31",
     "4fc740160d4b4d12",
+    "d96dbd7803a975a3",
     "0ebbd71ca4208833",
     "0430c90bf142e2a2",
-    "8211f96298093548"
+    "a1e71c9f5cf55fca",
+    "895c0c3f52d85a28",
+    "8211f96298093548",
+    "e7da77f90cabcab7",
+    "499c12d0b2c43b16"
   ]
 }
