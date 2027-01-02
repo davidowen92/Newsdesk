@@ -1,8 +1,8 @@
 {
-  "edition": "2027-01-01-evening",
-  "generated_at": "2027-01-01T22:32:03.566Z",
+  "edition": "2027-01-02-midday",
+  "generated_at": "2027-01-02T12:01:26.616Z",
   "feeds": 32,
-  "items": 1049,
+  "items": 982,
   "stories": 90,
   "markets_ok": 14,
   "markets_total": 15,
@@ -12,14 +12,30 @@
       "error": "Status code 403"
     },
     {
-      "feed": "gn-bloomberg-markets",
+      "feed": "gn-times-uk",
       "error": "Status code 429"
     },
     {
-      "feed": "gn-uk-cre-leasing",
+      "feed": "gn-news24-sa",
+      "error": "Status code 429"
+    },
+    {
+      "feed": "gn-bisnow-uk",
+      "error": "Status code 429"
+    },
+    {
+      "feed": "gn-sa-listed-prop",
+      "error": "Status code 429"
+    },
+    {
+      "feed": "gn-uk-reits",
+      "error": "Status code 429"
+    },
+    {
+      "feed": "gn-propertyweek",
       "error": "Status code 429"
     }
   ],
   "summariser": "extractive",
-  "duration_ms": 4718
+  "duration_ms": 4651
 }

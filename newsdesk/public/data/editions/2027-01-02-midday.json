@@ -1,0 +1,3290 @@
+{
+  "id": "2027-01-02-midday",
+  "label": "Midday",
+  "created_at": "2027-01-02T12:01:21.968Z",
+  "ukDate": "2027-01-02",
+  "story_count": 90,
+  "executiveSummary": [
+    {
+      "title": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure",
+      "source": "kalkine.ca",
+      "tone": "neutral",
+      "flags": [
+        {
+          "id": "refi",
+          "label": "REFINANCING",
+          "tone": "neutral"
+        }
+      ],
+      "status": "ONGOING",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVR2Y2NpYTJDNC1JMmhBVURkWmp1MWt3ZTBocUdwX3FDUkNkVFZBT1BzOTRnaTJfc29jU3RwcXNPZHYyT3dSa2xia0w0R2ZTMW9FVU1XOUJRZHZhanBSLXlrbXU0TEw0YTEzbEFoX0ZTckF4VkREdG4tMUFPRlJmb19VRXBnYkMzbGdzSmhsUUVfZkx0VHNheFczREV1c3diaEhqMFVCd1I5LU11T0FvZVZmUm5McnJBWUpCNU1LaWQ4dw?oc=5"
+    },
+    {
+      "title": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings",
+      "source": "Kalkine Media",
+      "tone": "neutral",
+      "flags": [
+        {
+          "id": "reit",
+          "label": "REIT UPDATE",
+          "tone": "neutral"
+        }
+      ],
+      "status": "ONGOING",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOURxSGFRbUVnZDNPRmZkSWxqZnZKNm1NVHJCWlpuV1hCZ1ZzZG9odm9MSHpmdWVydWUwMi0zaGtxaGlyckcyU0JMQ3dyWG85WmI5T1JYNGM1dmFEaU14NWl5aEZUbDR2Z1dnRDU5SUxmWHFQbE9mRndTNHgtcFBLWjZLMFRpemxubndDZE55X3ZZOTRrSzJsVTAwcGxEdm4xaG9tTGQ5b2F0bTNsR1RBZGp6QmFybmtFQVQ3OXM4d3RNaDBVcUtjWDEweGhFdjJaRzlTV2ZQMlIxRHNBOVVXdWlVMmNOcGpXN1ZaRTJyZS1BLWpNWmN5YjcxemttajE3dV9UMnFMMHVyQQ?oc=5"
+    },
+    {
+      "title": "Chinese court declares Evergrande onshore unit bankrupt",
+      "source": "Financial Times",
+      "tone": "negative",
+      "flags": [
+        {
+          "id": "distress",
+          "label": "DISTRESS",
+          "tone": "negative"
+        }
+      ],
+      "status": "ONGOING",
+      "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Regional REIT’s Reduced Distribution Puts Debt Repair Ahead of Yield",
+      "source": "kalkine.co.uk",
+      "tone": "neutral",
+      "flags": [
+        {
+          "id": "reit",
+          "label": "REIT UPDATE",
+          "tone": "neutral"
+        }
+      ],
+      "status": "NEW",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTl9DN3FlelY4MW93ZlhkejNKZWFRN1l3MmF6S3B1TERxcVlFdURLb0JDUjNPdF92MjFSR05pb3FRY2dQbmRIX3U2dkI2WTBPMk1rRUtTSWlrNFdrR2pjdmE4TWNiTVZwcWFZRU5iTDRubjM3U05fQzk4eW9Wbk82NlVZSkxxdFdNQ2pIeTlRR05HVXJGTmJ2SGk2OTF6Rm90TW1pbkE3UmNyVnVIOHBv?oc=5"
+    },
+    {
+      "title": "News | London & Regional offloads £25 million London offices",
+      "source": "CoStar",
+      "tone": "neutral",
+      "flags": [
+        {
+          "id": "big-deal",
+          "label": "£20m+ DEAL",
+          "tone": "neutral"
+        }
+      ],
+      "status": "ONGOING",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWWxBVVV4Z3E4dmFVODFScFBjVy1nRnZEVHJXWnJ5NE9VQmlpSTFXdDJNOVlMclQ2U2R0dEhLeVotNzg2cUdabFc3Z0x2S0xYV0sxSDAxZ0tra19VNGh2T0N6cjZYbUpKWTN2S0M5N2prS2xuMmZRTlc4czdOZkVwWUx6NzFxbi01RE5yT2piQ2RwdnZIOTR3?oc=5"
+    },
+    {
+      "title": "Medical Properties Trust Stock In Focus After Debt Refinance Extends Maturities To 2029",
+      "source": "Simply Wall St",
+      "tone": "neutral",
+      "flags": [
+        {
+          "id": "refi",
+          "label": "REFINANCING",
+          "tone": "neutral"
+        }
+      ],
+      "status": "ONGOING",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTVVbkluRGZDQ0xyZlJiY181Y21jc0ZWV3BVYmt5aHNKWGRqWE1oVEdGT3pEYkM5VFV1NHgzcGtxaXBuVml0a0NxamFLYnU2X0l5Z1pwYTNUTXpid0pTYTRNMHdZZ0c2WE14eDQ2ZzJBeXFYYXZBSjdRdjFNRVl2VGE5ZFFKYWNNbW5oTWVoSDVqNUlNV1daMjNPdEg3WU8tbElRdC1QTG5wX1RaQzQ5YldELU1kWHFpNzR2MEt5Z0R5QmVNdXpHa2dyWFd3Z00tTGlteFN6RHZPMXPSAeABQVVfeXFMT3ptdTFpX1ZKUmVibXRuZllVRERvWHNOLXZMcXNBdGFycjAyNWM4Q0dsYjkwVFRMYjd6OElTa29HelRnaVZFNWh4WnRYcmU0MUU2R2FHNEI3ODQtM2lfT1VDTFFpdzJra0xMM2ZPUTVBXzZZSko5WkhtVDhwOEUzMDVGWU45UnZOLW1jbVVPcnh0WWpXM2ZXd2lPOUs3VElZS0R3MmJSQ3ZFZVF6X3NWTkY0N2UxMFdycjNGMWxMWFdYRHdaazJwV3pGblJlbEN3eDNXV0xqTHg2YlZiVEdSa0o?oc=5"
+    }
+  ],
+  "sections": {
+    "uk": {
+      "title": "United Kingdom",
+      "stories": [
+        {
+          "id": "9af213c80bcc0ec6",
+          "title": "Chinese court declares Evergrande onshore unit bankrupt",
+          "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T08:16:17.000Z",
+          "snippet": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
+          "score": 32.1,
+          "flags": [
+            {
+              "id": "distress",
+              "label": "DISTRESS",
+              "tone": "negative"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "148ac85277681002",
+          "cluster_id": "9edebe1c7209",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1"
+            }
+          ],
+          "summary": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T13:29:52.140Z"
+        },
+        {
+          "id": "acb23f855a4374da",
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "section": "uk",
+          "subsection": "economy",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-12-24T15:28:06.000Z",
+          "snippet": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "score": 23,
+          "flags": [
+            {
+              "id": "big-deal",
+              "label": "£20m+ DEAL",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "02a30f7022174fa8",
+          "cluster_id": "0705901efa60",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-24T12:15:49.800Z"
+        },
+        {
+          "id": "af428ae3a004d95a",
+          "title": "Discount retailer Poundstretcher on brink of administration",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "section": "uk",
+          "subsection": "economy",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-12-29T16:18:28.000Z",
+          "snippet": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+          "score": 22,
+          "flags": [
+            {
+              "id": "distress",
+              "label": "DISTRESS",
+              "tone": "negative"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "a60ca8ec0f379fa1",
+          "cluster_id": "084d9a74da15",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-29T13:25:19.278Z"
+        },
+        {
+          "id": "6b9b56d5bfa385b8",
+          "title": "We're optimistic about the new Spanish government",
+          "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "section": "uk",
+          "subsection": "economy",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-12-21T00:27:51.000Z",
+          "snippet": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+          "score": 22,
+          "flags": [
+            {
+              "id": "distress",
+              "label": "DISTRESS",
+              "tone": "negative"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "4e0baae8b7c45dfa",
+          "cluster_id": "4301cd26deb4",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-21T12:49:46.343Z"
+        },
+        {
+          "id": "86408fa66cc1e467",
+          "title": "Bank of England keeps interest rates on hold",
+          "url": "https://www.telegraph.co.uk/business/2026/12/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets/",
+          "source": "The Telegraph",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-12-17T15:34:40.000Z",
+          "snippet": "Bank of England keeps interest rates on hold",
+          "score": 22,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "5902bd48d98394e1",
+          "cluster_id": "51123fc30443",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/12/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets/"
+            }
+          ],
+          "summary": "Bank of England keeps interest rates on hold…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-17T17:01:26.172Z"
+        },
+        {
+          "id": "65370b326e233c71",
+          "title": "Bank of England raises interest rates for first time in three years",
+          "url": "https://www.telegraph.co.uk/business/2026/11/05/interest-rates-bank-of-england-pound-dollar-bailey-ftse-100/",
+          "source": "The Telegraph",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-11-05T16:19:08.000Z",
+          "snippet": "Bank of England raises interest rates for first time in three years",
+          "score": 22,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "8c97295827d980b1",
+          "cluster_id": "319680465f4f",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/11/05/interest-rates-bank-of-england-pound-dollar-bailey-ftse-100/"
+            }
+          ],
+          "summary": "Bank of England raises interest rates for first time in three years…",
+          "status": "ONGOING",
+          "first_seen": "2026-11-05T18:27:00.423Z"
+        },
+        {
+          "id": "789b6a39262070a4",
+          "title": "Interest rate increase ‘likely’, warns Bank of England",
+          "url": "https://www.telegraph.co.uk/business/2026/09/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets/",
+          "source": "The Telegraph",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-09-17T15:12:36.000Z",
+          "snippet": "Interest rate increase ‘likely’, warns Bank of England",
+          "score": 22,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "362d95d7fac9b9cb",
+          "cluster_id": "1a23ef5b3951",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/09/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets/"
+            }
+          ],
+          "summary": "Interest rate increase ‘likely’, warns Bank of England…",
+          "status": "ONGOING",
+          "first_seen": "2026-09-17T15:57:24.673Z"
+        },
+        {
+          "id": "50c4336563f5bffc",
+          "title": "Bank of England must raise interest rates, says chief economist",
+          "url": "https://www.telegraph.co.uk/business/2026/09/03/bond-sell-off-uk-gilts-burnham-budget-ftse-100-markets/",
+          "source": "The Telegraph",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-09-03T16:59:46.000Z",
+          "snippet": "Bank of England must raise interest rates, says chief economist",
+          "score": 22,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "b0dc7bf6b8a372ec",
+          "cluster_id": "0b5e57ca9e5e",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/09/03/bond-sell-off-uk-gilts-burnham-budget-ftse-100-markets/"
+            }
+          ],
+          "summary": "Bank of England must raise interest rates, says chief economist…",
+          "status": "ONGOING",
+          "first_seen": "2026-09-03T20:50:34.152Z"
+        },
+        {
+          "id": "3707615aee6a0281",
+          "title": "Inflation could hit 6pc, warns Bank of England",
+          "url": "https://www.telegraph.co.uk/business/2026/04/30/interest-rates-uk-bank-of-england-oil-prices-iran-war-ftse/",
+          "source": "The Telegraph",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-04-30T17:22:17.000Z",
+          "snippet": "Inflation could hit 6pc, warns Bank of England",
+          "score": 20,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "625382d89c496335",
+          "cluster_id": "7b15a4523a7a",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/04/30/interest-rates-uk-bank-of-england-oil-prices-iran-war-ftse/"
+            }
+          ],
+          "summary": "Inflation could hit 6pc, warns Bank of England…",
+          "status": "ONGOING",
+          "first_seen": "2026-07-05T12:10:51.398Z"
+        },
+        {
+          "id": "8e10909475f99426",
+          "title": "Bank of England ‘flying blind’ on inflation",
+          "url": "https://www.telegraph.co.uk/business/2026/04/22/inflation-uk-iran-war-fuel-prices-trump-ftse-100-markets/",
+          "source": "The Telegraph",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-04-22T11:57:01.000Z",
+          "snippet": "Bank of England ‘flying blind’ on inflation",
+          "score": 20,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "9001e9b9f1d67540",
+          "cluster_id": "69a3f3f0a830",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/04/22/inflation-uk-iran-war-fuel-prices-trump-ftse-100-markets/"
+            }
+          ],
+          "summary": "Bank of England ‘flying blind’ on inflation…",
+          "status": "ONGOING",
+          "first_seen": "2026-07-05T12:10:51.398Z"
+        },
+        {
+          "id": "f4f3d9554476faee",
+          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "section": "uk",
+          "subsection": "politics",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-12-27T18:22:24.000Z",
+          "snippet": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+          "score": 19,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "620fecdd27c24e27",
+          "cluster_id": "c54190011300",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-27T21:14:36.303Z"
+        },
+        {
+          "id": "5a1f54b5109e083c",
+          "title": "Trump calls for interest rate cut as energy prices climb",
+          "url": "https://www.telegraph.co.uk/business/2026/03/12/oil-price-iran-us-strait-of-hormuz-trump-ftse-100-markets/",
+          "source": "The Telegraph",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-03-12T19:52:47.000Z",
+          "snippet": "Trump calls for interest rate cut as energy prices climb",
+          "score": 19,
+          "flags": [],
+          "tone": "negative",
+          "content_hash": "5ca04c75aaec8c69",
+          "cluster_id": "6a1770859ace",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/03/12/oil-price-iran-us-strait-of-hormuz-trump-ftse-100-markets/"
+            }
+          ],
+          "summary": "Trump calls for interest rate cut as energy prices climb…",
+          "status": "ONGOING",
+          "first_seen": "2026-07-07T08:30:04.633Z"
+        },
+        {
+          "id": "2153aea51e96b6a0",
+          "title": "Germans finally move away from cash payments",
+          "url": "https://www.ft.com/content/26b6e707-b1c4-4f87-8996-730161467ab1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2027-01-02T05:00:21.000Z",
+          "snippet": "Long wary of digital transactions due to privacy concerns, more are now using smartphones to pay",
+          "score": 18.8,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "ee842689aed291a9",
+          "cluster_id": "afb3abc299ae",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/26b6e707-b1c4-4f87-8996-730161467ab1"
+            }
+          ],
+          "summary": "Long wary of digital transactions due to privacy concerns, more are now using smartphones to pay…",
+          "status": "NEW"
+        },
+        {
+          "id": "6a7acf6dbc51dd0d",
+          "title": "Attacks severely disrupt Gulf air travel",
+          "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2027-01-02T11:06:48.000Z",
+          "snippet": "Emirates and other carriers cancel dozens of flights at height of holiday season",
+          "score": 18,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "33ef41b821787613",
+          "cluster_id": "c7eb012abc6f",
+          "duplicate_count": 2,
+          "also_in": [
+            "Financial Times"
+          ],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1"
+            }
+          ],
+          "summary": "Emirates and other carriers cancel dozens of flights at height of holiday season…",
+          "status": "NEW"
+        },
+        {
+          "id": "72ea05b3045998cc",
+          "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2027-01-02T09:38:19.000Z",
+          "snippet": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
+          "score": 18,
+          "flags": [],
+          "tone": "positive",
+          "content_hash": "64b1d4d9f1acea63",
+          "cluster_id": "e174a0dfcca1",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1"
+            }
+          ],
+          "summary": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted…",
+          "status": "NEW"
+        },
+        {
+          "id": "46e6efb3c1ab0134",
+          "title": "Bet365 boss gets £276m payout but profits fall",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "section": "uk",
+          "subsection": "economy",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-12-31T08:11:04.000Z",
+          "snippet": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+          "score": 17,
+          "flags": [
+            {
+              "id": "big-deal",
+              "label": "£20m+ DEAL",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "20fb5f6a0d924dcf",
+          "cluster_id": "b6eeb2a535a5",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T12:56:55.661Z"
+        },
+        {
+          "id": "56ebddea64dc82a0",
+          "title": "£125m fund to reopen empty shops and buildings",
+          "url": "https://www.bbc.co.uk/news/articles/cqy889lv3pd8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "section": "uk",
+          "subsection": "politics",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-12-23T15:51:18.000Z",
+          "snippet": "Sixty English councils will be given government cash to reuse empty high street buildings.",
+          "score": 17,
+          "flags": [
+            {
+              "id": "big-deal",
+              "label": "£20m+ DEAL",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "5385e7ee7bc45a74",
+          "cluster_id": "0cc9821c0f90",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqy889lv3pd8o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "summary": "Sixty English councils will be given government cash to reuse empty high street buildings.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-23T18:07:17.345Z"
+        },
+        {
+          "id": "d7bdb738a6a4258c",
+          "title": "Reeves reaps £30bn windfall from wealth taxes",
+          "url": "https://www.telegraph.co.uk/business/2026/04/23/treasury-borrowing-reeves-iran-war-ftse-100-markets/",
+          "source": "The Telegraph",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-04-23T15:43:44.000Z",
+          "snippet": "Reeves reaps £30bn windfall from wealth taxes",
+          "score": 17,
+          "flags": [
+            {
+              "id": "big-deal",
+              "label": "£20m+ DEAL",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "505484c950a0ba16",
+          "cluster_id": "f644b7ccf4ad",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/04/23/treasury-borrowing-reeves-iran-war-ftse-100-markets/"
+            }
+          ],
+          "summary": "Reeves reaps £30bn windfall from wealth taxes…",
+          "status": "ONGOING",
+          "first_seen": "2026-07-08T18:16:02.140Z"
+        },
+        {
+          "id": "72ffd718b676db7d",
+          "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+          "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T21:57:45.000Z",
+          "snippet": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+          "score": 16.6,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "bc55e78cf0267914",
+          "cluster_id": "27feb6c39728",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1"
+            }
+          ],
+          "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T18:40:52.750Z"
+        },
+        {
+          "id": "4bbeb86f0a535106",
+          "title": "Middle East conflict could tip world closer to recession, economist warns",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "section": "uk",
+          "subsection": "economy",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2027-01-02T10:51:56.000Z",
+          "snippet": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+          "score": 16,
+          "flags": [],
+          "tone": "negative",
+          "content_hash": "65706b51c0e36272",
+          "cluster_id": "726cc3806309",
+          "duplicate_count": 2,
+          "also_in": [
+            "BBC"
+          ],
+          "all_links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "source": "BBC",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lQXhFYXh5elJ0dHNyaXhoX3kwRUtNZG9RYW1rRDlnd2lYaTFUN3FNd1M1dkczRWJoZmlFaGhaVEd4ejBwcWxGeGp6UHdNOHJHYWZkVWJVMXB2MEJWZkE?oc=5"
+            }
+          ],
+          "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+          "status": "NEW"
+        },
+        {
+          "id": "c61786dbb891ab5c",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "section": "uk",
+          "subsection": "politics",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2027-01-02T11:58:49.000Z",
+          "snippet": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+          "score": 16,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "d9c2eb07d5a86b25",
+          "cluster_id": "e0d324fdf60c",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+          "status": "NEW"
+        },
+        {
+          "id": "8719dfe63616ad47",
+          "title": "Inflation jumps in run-up to Healey’s maiden Budget",
+          "url": "https://www.telegraph.co.uk/business/2026/10/21/inflation-uk-cpi-healey-budget-public-finances-debt-markets/",
+          "source": "The Telegraph",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-10-21T09:32:59.000Z",
+          "snippet": "Inflation jumps in run-up to Healey’s maiden Budget",
+          "score": 16,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "03de688cce2cfd5a",
+          "cluster_id": "86a75b2373c1",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/10/21/inflation-uk-cpi-healey-budget-public-finances-debt-markets/"
+            }
+          ],
+          "summary": "Inflation jumps in run-up to Healey’s maiden Budget…",
+          "status": "ONGOING",
+          "first_seen": "2026-10-21T09:59:29.125Z"
+        },
+        {
+          "id": "9aae9c72a89e1b0a",
+          "title": "UK economy to flatline, warns Bank of England",
+          "url": "https://www.telegraph.co.uk/business/2026/07/30/uk-interest-rates-bank-of-england-ftse-100-markets/",
+          "source": "The Telegraph",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 6,
+          "published_at": "2026-07-30T16:22:41.000Z",
+          "snippet": "UK economy to flatline, warns Bank of England",
+          "score": 16,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "b6b90ebc9ed68111",
+          "cluster_id": "0e6f01152a95",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/business/2026/07/30/uk-interest-rates-bank-of-england-ftse-100-markets/"
+            }
+          ],
+          "summary": "UK economy to flatline, warns Bank of England…",
+          "status": "ONGOING",
+          "first_seen": "2026-07-30T19:39:01.659Z"
+        },
+        {
+          "id": "2df1699503066ba7",
+          "title": "Trump gambles against battle-hardened Iran",
+          "url": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+          "source": "Financial Times",
+          "section": "uk",
+          "subsection": "business",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2027-01-02T06:19:12.000Z",
+          "snippet": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+          "score": 15.3,
+          "flags": [],
+          "tone": "positive",
+          "content_hash": "aeb45d0099bdbe2d",
+          "cluster_id": "5b7d51637c95",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1"
+            }
+          ],
+          "summary": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader…",
+          "status": "NEW"
+        }
+      ]
+    },
+    "sa": {
+      "title": "South Africa",
+      "stories": [
+        {
+          "id": "8dadbad7b7308e15",
+          "title": "South African Airways is running out of runway",
+          "url": "https://www.dailymaverick.co.za/opinionista/2026-12-21-south-african-airways-is-running-out-of-runway/",
+          "source": "Daily Maverick",
+          "section": "sa",
+          "subsection": "politics",
+          "geo": "sa",
+          "feedWeight": 6,
+          "published_at": "2026-12-21T11:16:47.000Z",
+          "snippet": "Escalating financial and operational distress at South African Airways is threatening 3,400 jobs and risking the airline’s further deterioration. What is needed is greater transparency on the carrier’s cash position, guaranteed delays and a move away from historic colossal state bailouts.",
+          "score": 24,
+          "flags": [
+            {
+              "id": "distress",
+              "label": "DISTRESS",
+              "tone": "negative"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "8c1f39f4280c30e6",
+          "cluster_id": "bd8847c10aab",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Daily Maverick",
+              "url": "https://www.dailymaverick.co.za/opinionista/2026-12-21-south-african-airways-is-running-out-of-runway/"
+            }
+          ],
+          "summary": "Escalating financial and operational distress at South African Airways is threatening 3,400 jobs and risking the airline’s further deterioration.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-21T12:49:46.343Z"
+        },
+        {
+          "id": "b498d531f1915626",
+          "title": "Gold set for worst year since 2013 as war and rate hikes bite",
+          "url": "https://www.moneyweb.co.za/news/markets/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/",
+          "source": "Moneyweb",
+          "section": "sa",
+          "subsection": "economy",
+          "geo": "sa",
+          "feedWeight": 7,
+          "published_at": "2026-12-31T09:18:00.000Z",
+          "snippet": "Spot gold is down nearly 18% since January; the dollar, bond yields and inflation-fighting policy have reversed forces behind its multiyear rally.",
+          "score": 21,
+          "flags": [],
+          "tone": "positive",
+          "content_hash": "1ff8a881b7056029",
+          "cluster_id": "c43f7c86644c",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Moneyweb",
+              "url": "https://www.moneyweb.co.za/news/markets/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/"
+            }
+          ],
+          "summary": "Spot gold is down nearly 18% since January; the dollar, bond yields and inflation-fighting policy have reversed forces behind its multiyear rally.",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T12:56:55.661Z"
+        },
+        {
+          "id": "00085588fa98a796",
+          "title": "Dubai, Abu Dhabi partially close airspace as US-Iran conflict flares up",
+          "url": "https://www.moneyweb.co.za/news-fast-news/dubai-abu-dhabi-partially-close-airspace-as-us-iran-conflict-flares-up/",
+          "source": "Moneyweb",
+          "section": "sa",
+          "subsection": "economy",
+          "geo": "sa",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T11:15:00.000Z",
+          "snippet": "The United Arab Emirates partially closed its airspace for the first time in several months after renewed US and Israel strikes across Iran prompted retaliatory attacks by the Islamic republic, risking renewed disruption to one of the most-used air corridors on the planet. Flights heading into Dubai International Airport, the world’s busiest for global air travel, were forced to",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "53de36fc76a80926",
+          "cluster_id": "1317c4ba089a",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Moneyweb",
+              "url": "https://www.moneyweb.co.za/news-fast-news/dubai-abu-dhabi-partially-close-airspace-as-us-iran-conflict-flares-up/"
+            }
+          ],
+          "summary": "The United Arab Emirates partially closed its airspace for the first time in several months after renewed US and Israel strikes across Iran prompted retaliatory attacks by the Islamic republic, risking renewed disruption…",
+          "status": "NEW"
+        },
+        {
+          "id": "b254ffdf25a648a8",
+          "title": "Winning isn’t everything: Beyond the ESG scorecard",
+          "url": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/winning-isnt-everything-beyond-the-esg-scorecard/",
+          "source": "Moneyweb",
+          "section": "sa",
+          "subsection": "economy",
+          "geo": "sa",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T02:01:39.000Z",
+          "snippet": "PPS Investments CIO David Crosoer argues that investors sell themselves short if they judge asset managers and companies on returns alone.",
+          "score": 15.7,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "afb477b298027e06",
+          "cluster_id": "07258f8dc18e",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Moneyweb",
+              "url": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/winning-isnt-everything-beyond-the-esg-scorecard/"
+            }
+          ],
+          "summary": "PPS Investments CIO David Crosoer argues that investors sell themselves short if they judge asset managers and companies on returns alone.",
+          "status": "NEW"
+        }
+      ]
+    },
+    "global": {
+      "title": "Global News",
+      "stories": [
+        {
+          "id": "d15e3f459eb0ba47",
+          "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDdJOE0wdGVfTXpTUnR1OVRZMnRMaElZLUVMUW1SajNiYk1wV1J3Mm5XcUJIeWNHWWdvRE5ZR3B5VlpydXg4WXVXU3ZlTWZCYUNURFVMZE5ocDR6ZmlOOG93NVExVVNGNWVPNHl3ZDVRaFRHbXJqYUM1NDRqR2FidGJ5MFlJaUZ4RWowTHA0TjVjUENZOWlpX2NMTTlLMHhwR2xxdGRaOXFCY0pnSFZ5VmZHN3jSAboBQVVfeXFMTV9YTzk0SVlLYXhDRmE3M1B2VFQ2RG9rS2pIXzNtdUdaTmVEMXNON3JEYVpPT3ExbUNsSllsc3drdVBxWEp0Wm9SSE16eVY3ZkpuSkd4VkI0UzRhTHVFWkpmWmhWTkVEdUJBT0hPdElGaWpyeTk0ZFFVTU80THBJMDl2NTd2cmhZenpteFJzVWFkNnBTLUV3eno1N3FLV2NjMnVLaFRhWExxOVFGOTV6UFBEMlNfQ01wc0J3?oc=5",
+          "source": "Google News",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T09:48:55.000Z",
+          "snippet": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight ABC News - Breaking News, Latest News and Videos",
+          "score": 24,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "1572cfcd54ee0db4",
+          "cluster_id": "5928e624a774",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Google News",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDdJOE0wdGVfTXpTUnR1OVRZMnRMaElZLUVMUW1SajNiYk1wV1J3Mm5XcUJIeWNHWWdvRE5ZR3B5VlpydXg4WXVXU3ZlTWZCYUNURFVMZE5ocDR6ZmlOOG93NVExVVNGNWVPNHl3ZDVRaFRHbXJqYUM1NDRqR2FidGJ5MFlJaUZ4RWowTHA0TjVjUENZOWlpX2NMTTlLMHhwR2xxdGRaOXFCY0pnSFZ5VmZHN3jSAboBQVVfeXFMTV9YTzk0SVlLYXhDRmE3M1B2VFQ2RG9rS2pIXzNtdUdaTmVEMXNON3JEYVpPT3ExbUNsSllsc3drdVBxWEp0Wm9SSE16eVY3ZkpuSkd4VkI0UzRhTHVFWkpmWmhWTkVEdUJBT0hPdElGaWpyeTk0ZFFVTU80THBJMDl2NTd2cmhZenpteFJzVWFkNnBTLUV3eno1N3FLV2NjMnVLaFRhWExxOVFGOTV6UFBEMlNfQ01wc0J3?oc=5"
+            }
+          ],
+          "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight ABC News - Breaking News, Latest News and Videos…",
+          "status": "NEW"
+        },
+        {
+          "id": "7111253051f51d37",
+          "title": "Ramaphosa Administration Turns to China, India, Europe and African Markets as Trump Administration Terminates AGOA Benefits",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVl1QktWZkQtdUNiWE9yZHRDcldCX1doRjl4T01yeDBNYW1KYy1lanExRXplSFF6V0kwSlpJV0x3MjJxRGRXaGlTbDdnVHkzU19BME9NdG5ZYXlhOWduQ2lDXzJ5VmVXVmZiMlBPMlpmeDVnZnJJazQ2LS1PSmJtZzFwTGN3bzh1Y096Q1phSy1RUFFOQmhrVDc1bFVnaTdGbGxkc3I5OVMzRWZXSTgyVlVNNmdyUDE0Q0dTY2hLMlR5Y21WN0pVWm5VRkY5NWhoMXFJRjZ4M01UMmVHZFE1S1NB?oc=5",
+          "source": "Free State Central News",
+          "section": "global",
+          "subsection": "china",
+          "geo": "china",
+          "feedWeight": 5,
+          "published_at": "2027-01-01T17:14:09.000Z",
+          "snippet": "Ramaphosa Administration Turns to China, India, Europe and African Markets as Trump Administration Terminates AGOA Benefits Free State Central News",
+          "score": 23.5,
+          "flags": [
+            {
+              "id": "distress",
+              "label": "DISTRESS",
+              "tone": "negative"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "af1e18bf4d89e463",
+          "cluster_id": "4658b4a9c836",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Free State Central News",
+              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLVl1QktWZkQtdUNiWE9yZHRDcldCX1doRjl4T01yeDBNYW1KYy1lanExRXplSFF6V0kwSlpJV0x3MjJxRGRXaGlTbDdnVHkzU19BME9NdG5ZYXlhOWduQ2lDXzJ5VmVXVmZiMlBPMlpmeDVnZnJJazQ2LS1PSmJtZzFwTGN3bzh1Y096Q1phSy1RUFFOQmhrVDc1bFVnaTdGbGxkc3I5OVMzRWZXSTgyVlVNNmdyUDE0Q0dTY2hLMlR5Y21WN0pVWm5VRkY5NWhoMXFJRjZ4M01UMmVHZFE1S1NB?oc=5"
+            }
+          ],
+          "summary": "Ramaphosa Administration Turns to China, India, Europe and African Markets as Trump Administration Terminates AGOA Benefits Free State Central News…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T18:40:52.750Z"
+        },
+        {
+          "id": "8faf73bb1eeffd4f",
+          "title": "US Board Of Governors Of The Federal Reserve System Issues Guidance On Examinations Of Insured Depository Institutions Prior To Membership As, Or Merger Resulting In, A State Member Bank",
+          "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPeEZRS1VNTFA1MzN5TktpZE9jTFhYVFo3cWs0aTlFVEs4amVCUVR6RzFpUE1IVjFNcmNDLWxrNWVicmFudUQwR2hEOTdBblFSenM2bzdCXzJzUkpqZFhNcTFqeTVsNUQya3ZSZm9semtuQjNWTHlZTTBZa3p6MlQ1NTFGWEhqM2dTOVhFX3pnTG14QURERXVqcVRhYnBMRnBrWnV4ZnJSaG1weXd2Tk5NZ0VtLXhHWGtpMVhiSlR3RXVOU25ydjhpTEpCU0E3V1JwYkYyMVZYaFR5OWdSUFVwaFJnV0JIQmlvc0lEa2prS1d3dUpzdVppQmZiYnVhU3JIRWRzOUlGRk5KS2NJS0FSZkk0LW12ODZvVktKZUxUU1dhR0EyRG1wLXZPNzhWYjJNQTlDNUxtcE1BbXh6UEhERVk1Z19qVmR1ajF2Y1R6LWVCNnBNdk5vMU9DdlY4N3RBYUluekl6cnJpek85RXNNelJn?oc=5",
+          "source": "Legal 500",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-01T20:55:57.000Z",
+          "snippet": "US Board Of Governors Of The Federal Reserve System Issues Guidance On Examinations Of Insured Depository Institutions Prior To Membership As, Or Merger Resulting In, A State Member Bank Legal 500",
+          "score": 22.3,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "80e4040af72b7067",
+          "cluster_id": "e2c96c0efba6",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Legal 500",
+              "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPeEZRS1VNTFA1MzN5TktpZE9jTFhYVFo3cWs0aTlFVEs4amVCUVR6RzFpUE1IVjFNcmNDLWxrNWVicmFudUQwR2hEOTdBblFSenM2bzdCXzJzUkpqZFhNcTFqeTVsNUQya3ZSZm9semtuQjNWTHlZTTBZa3p6MlQ1NTFGWEhqM2dTOVhFX3pnTG14QURERXVqcVRhYnBMRnBrWnV4ZnJSaG1weXd2Tk5NZ0VtLXhHWGtpMVhiSlR3RXVOU25ydjhpTEpCU0E3V1JwYkYyMVZYaFR5OWdSUFVwaFJnV0JIQmlvc0lEa2prS1d3dUpzdVppQmZiYnVhU3JIRWRzOUlGRk5KS2NJS0FSZkk0LW12ODZvVktKZUxUU1dhR0EyRG1wLXZPNzhWYjJNQTlDNUxtcE1BbXh6UEhERVk1Z19qVmR1ajF2Y1R6LWVCNnBNdk5vMU9DdlY4N3RBYUluekl6cnJpek85RXNNelJn?oc=5"
+            }
+          ],
+          "summary": "US Board Of Governors Of The Federal Reserve System Issues Guidance On Examinations Of Insured Depository Institutions Prior To Membership As, Or Merger Resulting In, A State Member Bank Legal 500…",
+          "status": "NEW"
+        },
+        {
+          "id": "5764976aab02d377",
+          "title": "China's banks put more new money into bonds than loans as returns shrink",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmZCVGwzQXB1RlVIYm90S1REelZQcEdudTZqM3pjWGN5aG8xSnM2MnZiMzYxRVpvSE5Lakt0SV9PbXZIZWgxazhMV0ZOVnBJSTFxLXoteXo0TTJlRVVlN1RSbk93VkdsaUhmZkxUVDhpY2dVUDlOWjRKVEN3bmgxbnlERURVTms0QWhIVnhPR1d4ME50ZGhF?oc=5",
+          "source": "Yahoo Finance",
+          "section": "global",
+          "subsection": "china",
+          "geo": "china",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T03:06:00.000Z",
+          "snippet": "China's banks put more new money into bonds than loans as returns shrink Yahoo Finance",
+          "score": 21.1,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "267390080a7ee812",
+          "cluster_id": "f695f0caf94a",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmZCVGwzQXB1RlVIYm90S1REelZQcEdudTZqM3pjWGN5aG8xSnM2MnZiMzYxRVpvSE5Lakt0SV9PbXZIZWgxazhMV0ZOVnBJSTFxLXoteXo0TTJlRVVlN1RSbk93VkdsaUhmZkxUVDhpY2dVUDlOWjRKVEN3bmgxbnlERURVTms0QWhIVnhPR1d4ME50ZGhF?oc=5"
+            }
+          ],
+          "summary": "China's banks put more new money into bonds than loans as returns shrink Yahoo Finance…",
+          "status": "NEW"
+        },
+        {
+          "id": "da6fff138b206a28",
+          "title": "One killed, 12 injured by debris from air defence interception in Dubai, media office says",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T08:24:32.000Z",
+          "snippet": "One killed, 12 injured by debris from air defence interception in Dubai, media office says Reuters",
+          "score": 20.2,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "86e7ba1553e8da7e",
+          "cluster_id": "583086a2307c",
+          "duplicate_count": 2,
+          "also_in": [
+            "Middle East Eye"
+          ],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5"
+            },
+            {
+              "source": "Middle East Eye",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZU4wRllyUktIZW12d2pGR0RURzVlMFJqMVl3ZHRSU2VMdXNOUHl0ZUlJZzEwemdHbFJFUHk5cDdfYTRwRS0yTzRYZmJpRjJ3SUhOZHl4clpSem1jb3ZCSW8zY1JTR3Q0T0xIYlU4WElCcDFHYUJJeVpZZk92bjM3Ykl4b1VpQjdHYnczajlxekRQQlFCUEFObFk3T1BLNGhfWVNIZk9hb280Sm9BTnVBeXJLSVdnd0RianVMVQ?oc=5"
+            }
+          ],
+          "summary": "One killed, 12 injured by debris from air defence interception in Dubai, media office says Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "3b414aaaea14e43d",
+          "title": "$40 Trillion in Debt: CBO Chief Says U.S. Fiscal Path \"Not Sustainable\"",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEMxUHlTVm84VDhhQWdZMEhpeFdrQ29FX1l5MnBXRHRVYnlLdEhRTFJxVjlpWGYxNEJPN1h2SnVtNlRGQTF3TnVwa1lYcEhtbllNc2NWa0oybzNaVG0xYm56ay1rZDcwU3dadVo0UXdxZHptVWRPN01kaXVONFJadUd4Vzk0cms5ZmF0Y2l3?oc=5",
+          "source": "조선일보",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T11:34:55.000Z",
+          "snippet": "$40 Trillion in Debt: CBO Chief Says U.S. Fiscal Path \"Not Sustainable\" 조선일보",
+          "score": 20,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "1846af8f9c84214a",
+          "cluster_id": "fbc88839fe2d",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "조선일보",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSEMxUHlTVm84VDhhQWdZMEhpeFdrQ29FX1l5MnBXRHRVYnlLdEhRTFJxVjlpWGYxNEJPN1h2SnVtNlRGQTF3TnVwa1lYcEhtbllNc2NWa0oybzNaVG0xYm56ay1rZDcwU3dadVo0UXdxZHptVWRPN01kaXVONFJadUd4Vzk0cms5ZmF0Y2l3?oc=5"
+            }
+          ],
+          "summary": "$40 Trillion in Debt: CBO Chief Says U.S.",
+          "status": "NEW"
+        },
+        {
+          "id": "e005c6e2c4506291",
+          "title": "Foreign Office issues warning over Middle East travel amid renewed Iran strikes",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWEt4aTBlV2lCNHJNNnpmMzFDbkZDam56VWJzRS1hakFIUGoxZmhZVEhiTXJVd1pORGZaTmF4ZmdXQnczQk14Rkozc1RHdkpIS0RoMGQ1TU9XN3puTzlPUjJtdGxOd1poX3Y1RlJjOHNSalQzX09YX2R0clZPWW5VMFZESTdLeUxjM1hYVHNmOEx1N1RHYjZN0gGcAUFVX3lxTE1rbVlMYWVhZ3ZJcHlyRHZRckVJTUpiN3BybFZna19BZlJ6T2dpTXRhNEdfNzh5NEFQdEZYN3dMQTdiTEU2M19ka2pXTUxwZlYweWZUVExLMURDVkFyZUtMSEZvUzMzVVZ2ZUllNmdSbVIybGxneUVmTl9waTZfZXZhR21QRVBrb00xajk3T3EtRHVFa2RzaFl6SHNNRA?oc=5",
+          "source": "Belfast Live",
+          "section": "global",
+          "subsection": "middleeast",
+          "geo": "middleeast",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T09:32:00.000Z",
+          "snippet": "Foreign Office issues warning over Middle East travel amid renewed Iran strikes Belfast Live",
+          "score": 20,
+          "flags": [],
+          "tone": "negative",
+          "content_hash": "1b150be7a2c66e91",
+          "cluster_id": "4c3fee6d119e",
+          "duplicate_count": 2,
+          "also_in": [
+            "Home"
+          ],
+          "all_links": [
+            {
+              "source": "Belfast Live",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWEt4aTBlV2lCNHJNNnpmMzFDbkZDam56VWJzRS1hakFIUGoxZmhZVEhiTXJVd1pORGZaTmF4ZmdXQnczQk14Rkozc1RHdkpIS0RoMGQ1TU9XN3puTzlPUjJtdGxOd1poX3Y1RlJjOHNSalQzX09YX2R0clZPWW5VMFZESTdLeUxjM1hYVHNmOEx1N1RHYjZN0gGcAUFVX3lxTE1rbVlMYWVhZ3ZJcHlyRHZRckVJTUpiN3BybFZna19BZlJ6T2dpTXRhNEdfNzh5NEFQdEZYN3dMQTdiTEU2M19ka2pXTUxwZlYweWZUVExLMURDVkFyZUtMSEZvUzMzVVZ2ZUllNmdSbVIybGxneUVmTl9waTZfZXZhR21QRVBrb00xajk3T3EtRHVFa2RzaFl6SHNNRA?oc=5"
+            },
+            {
+              "source": "Home",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMDh4ME15MlNlYXFqbGJXallhQWh0S2NMZWtsZ3dtbnZSZGh5S0dnejlzenRicWN1ZE9yTjJlUTF3b01OeW9lSmxGRkFwS2U3MXBrc3hzclg1ZEVGc1hDMENBb2puZWotV043SlBLVm82dkk5eEFuNXBfVEYwNjJCanZjdmZFd2pXdl8ybk95dTZfSGlHVE9pY2tEc2VLTl9D?oc=5"
+            }
+          ],
+          "summary": "Foreign Office issues warning over Middle East travel amid renewed Iran strikes Belfast Live…",
+          "status": "NEW"
+        },
+        {
+          "id": "8c3091046919605e",
+          "title": "US intelligence chiefs say Iran accelerating chemical weapons development",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T07:55:38.000Z",
+          "snippet": "US intelligence chiefs say Iran accelerating chemical weapons development Reuters",
+          "score": 19,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "14e6bd62d3513782",
+          "cluster_id": "d2ab0248dabb",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5"
+            }
+          ],
+          "summary": "US intelligence chiefs say Iran accelerating chemical weapons development Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "c1cd827762a6fc50",
+          "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR0lYY1FsQnlKQ1ZSaEZFdHVzdzVlbG81ZkJPT0lhV3RBcHFJdFl5RWFPRVZUcjJDYlpOSm1ERk5TNXRoSVl2UjRIWXR4MkNxYXdGTlpsSzhwRmZJYVJlUjVrYjFLdi1yUDI3cmlSY2tOTVA3ajV3R1A2YmFWWkhsRE9BR1NNSXBYUE5jVGt1WXlDNXdhOE5aSVB0MWpYMkVES2ZBcFdvaW13dzZuYkxFSmlReU5sU3hJdHU2RmY4WGxBUnc?oc=5",
+          "source": "Jamaica Gleaner",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-01T18:39:07.000Z",
+          "snippet": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern Jamaica Gleaner",
+          "score": 18.8,
+          "flags": [],
+          "tone": "positive",
+          "content_hash": "0da291dc1f6691c1",
+          "cluster_id": "603d67c32729",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Jamaica Gleaner",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR0lYY1FsQnlKQ1ZSaEZFdHVzdzVlbG81ZkJPT0lhV3RBcHFJdFl5RWFPRVZUcjJDYlpOSm1ERk5TNXRoSVl2UjRIWXR4MkNxYXdGTlpsSzhwRmZJYVJlUjVrYjFLdi1yUDI3cmlSY2tOTVA3ajV3R1A2YmFWWkhsRE9BR1NNSXBYUE5jVGt1WXlDNXdhOE5aSVB0MWpYMkVES2ZBcFdvaW13dzZuYkxFSmlReU5sU3hJdHU2RmY4WGxBUnc?oc=5"
+            }
+          ],
+          "summary": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern Jamaica Gleaner…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T22:31:58.850Z"
+        },
+        {
+          "id": "46949ed4d4ca9d97",
+          "title": "Air France suspends Middle East flights after Iran strikes",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHZYT1VNVWRYWEJ4Z2Vqd1lmTGRHUVN3eEduSUV4a0cyTy0wTy1vMDNPeF9GWkJsMVFKY3loVHhyNTZUeHlhemZUTkl1NlZBM3ZrbmZKd3NrR3dLVXVBcEJERzhfelJHa3MzcWNqeldfSk0tUWtCOUJ1N1NmZkNFSGFtYkZGaTJqQmZJMzJRbGR2bTFJbVY0YlRCX18?oc=5",
+          "source": "Global Banking & Finance Review",
+          "section": "global",
+          "subsection": "middleeast",
+          "geo": "middleeast",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T10:46:41.000Z",
+          "snippet": "Air France suspends Middle East flights after Iran strikes Global Banking & Finance Review",
+          "score": 18,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "4a881a63fda6e8d7",
+          "cluster_id": "bb64d098d2c6",
+          "duplicate_count": 2,
+          "also_in": [
+            "Reuters"
+          ],
+          "all_links": [
+            {
+              "source": "Global Banking & Finance Review",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHZYT1VNVWRYWEJ4Z2Vqd1lmTGRHUVN3eEduSUV4a0cyTy0wTy1vMDNPeF9GWkJsMVFKY3loVHhyNTZUeHlhemZUTkl1NlZBM3ZrbmZKd3NrR3dLVXVBcEJERzhfelJHa3MzcWNqeldfSk0tUWtCOUJ1N1NmZkNFSGFtYkZGaTJqQmZJMzJRbGR2bTFJbVY0YlRCX18?oc=5"
+            },
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2k0cGhNQWNITVA4UlhoQTZOa3l0YmpmdnNrWmJqZzJkaHNHNXZVdUR4Ykhqd3JtMXlHb3pxa21MYXVSUUdtNTVibWJhaDJsRDJtdWdrMEFhUjFLRUJEVlpEbXpDTEJvSVl3alA2OXlLOHJTRGl6TTBzV3Q1ZEswTHpaOGZZMHo4dWE5djdoRUxXaUFNMUVZXzhLejhJSjRKOWpGR3ZMd0N4RDBiWWdfbWtzOTQ3TG5v?oc=5"
+            }
+          ],
+          "summary": "Air France suspends Middle East flights after Iran strikes Global Banking & Finance Review…",
+          "status": "NEW"
+        },
+        {
+          "id": "c27768402fb5c9b4",
+          "title": "Federal Reserve Plans FedNow Expansion for International Payments",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jTW52SVJhWDZDSGNZaWR1SzRwbUtWdnBiV29XSWY1TnlsUmxVUDRwSVJiaWJDa1RZYjNYNVF4S2dHRW5sYko4UFRPcjB1S3JxRFl3MFMyV0Z1NVE?oc=5",
+          "source": "TOKENPOST",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T07:02:25.000Z",
+          "snippet": "Federal Reserve Plans FedNow Expansion for International Payments TOKENPOST",
+          "score": 17.6,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "56c0c78a3d634c24",
+          "cluster_id": "6c743da69ee6",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "TOKENPOST",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jTW52SVJhWDZDSGNZaWR1SzRwbUtWdnBiV29XSWY1TnlsUmxVUDRwSVJiaWJDa1RZYjNYNVF4S2dHRW5sYko4UFRPcjB1S3JxRFl3MFMyV0Z1NVE?oc=5"
+            }
+          ],
+          "summary": "Federal Reserve Plans FedNow Expansion for International Payments TOKENPOST…",
+          "status": "NEW"
+        },
+        {
+          "id": "a9cea5503be570c7",
+          "title": "President Of The US Federal Reserve Bank Of New York Delivers Speech On Regulation And Liquidity Provision",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONlVHMmlNRWVfbDd2OGppVmpiMjZyZlVCdWdDZEI0Qi16SHdGbUxES1BhU2ZSenpuSGNUUzk4R2IxMkFHdTlFUUpjZENJbk91U2JpQ3BiYmlnbUU3Zk5UNUVHQXhxdVNjcUNxZ09MWV9Vd3FHZG56V3ZhRGNSNXFsT3BORkM3VnJ6eGJsejFLUDBfbXlsdDRSa3g4UEczbGQ1U2x0VXFPUDZwck9xNC1NZFk5QWo0dHFySGcxNVBZYkM3UjVPd2gtVmZqSUFYOVl3UmduZXVTcFcwbTBqZmhzamhabXRBdERTbHFGMkJUT1YzRFVLcWE5WFpLM3h3bW5EVmpReFo5MjZiZw?oc=5",
+          "source": "Legal 500",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-01T21:42:43.000Z",
+          "snippet": "President Of The US Federal Reserve Bank Of New York Delivers Speech On Regulation And Liquidity Provision Legal 500",
+          "score": 17.5,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "a328c2bce5fdd695",
+          "cluster_id": "79fa738a13c7",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Legal 500",
+              "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONlVHMmlNRWVfbDd2OGppVmpiMjZyZlVCdWdDZEI0Qi16SHdGbUxES1BhU2ZSenpuSGNUUzk4R2IxMkFHdTlFUUpjZENJbk91U2JpQ3BiYmlnbUU3Zk5UNUVHQXhxdVNjcUNxZ09MWV9Vd3FHZG56V3ZhRGNSNXFsT3BORkM3VnJ6eGJsejFLUDBfbXlsdDRSa3g4UEczbGQ1U2x0VXFPUDZwck9xNC1NZFk5QWo0dHFySGcxNVBZYkM3UjVPd2gtVmZqSUFYOVl3UmduZXVTcFcwbTBqZmhzamhabXRBdERTbHFGMkJUT1YzRFVLcWE5WFpLM3h3bW5EVmpReFo5MjZiZw?oc=5"
+            }
+          ],
+          "summary": "President Of The US Federal Reserve Bank Of New York Delivers Speech On Regulation And Liquidity Provision Legal 500…",
+          "status": "NEW"
+        },
+        {
+          "id": "201dc8e0b08d8149",
+          "title": "Arthur Hayes Exits Entire Crypto Portfolio for T-Bills as US-Iran Tensions Escalate",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WYTJqajlDaEFHLVZUQmF6Y21IQ2gwbnJtUGQ5T3RVZzNWblRkWGtqT1JVTXZqNW5tMjk5bXBvOW1WQzAzVzZHc3VuV1k5ZFBKMW9pck96TEdwcllTNDVwdThSUE1HUy1QWTBpTjVtSGtnX3RyOWc?oc=5",
+          "source": "BigGo Finance",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T08:25:00.000Z",
+          "snippet": "Arthur Hayes Exits Entire Crypto Portfolio for T-Bills as US-Iran Tensions Escalate BigGo Finance",
+          "score": 17.2,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "97c542733eb58f41",
+          "cluster_id": "b6d9e0e0ba5f",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WYTJqajlDaEFHLVZUQmF6Y21IQ2gwbnJtUGQ5T3RVZzNWblRkWGtqT1JVTXZqNW5tMjk5bXBvOW1WQzAzVzZHc3VuV1k5ZFBKMW9pck96TEdwcllTNDVwdThSUE1HUy1QWTBpTjVtSGtnX3RyOWc?oc=5"
+            }
+          ],
+          "summary": "Arthur Hayes Exits Entire Crypto Portfolio for T-Bills as US-Iran Tensions Escalate BigGo Finance…",
+          "status": "NEW"
+        },
+        {
+          "id": "8ffc6649a5eb3b39",
+          "title": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPelZEMW02TzdsZ2E1dy0yWlZCdHI1d0U2WC1wYnF4Y0w3WTNGT3RQdWFfb3lBX1BMU1g0N3BYWDBkX1U5RnBwQzVEZFNlb2JneGVOVkQwVVpZRU4xMWtEcEduQ3MzMEFFNW5TY3FhdExLUzR6VDRVUXUxOFFsclQwOU1qWWpFTXBvUE1CQ0Q3bGl4aE9ZeXd3cEh4VXdra19YLWF2N0sxYWZCQVJBS0Q0eUg3SEJ3Zw?oc=5",
+          "source": "Bloomberg.com",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T09:28:11.000Z",
+          "snippet": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes Bloomberg.com",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "6a36ec734e5bb984",
+          "cluster_id": "bf666c0baeb8",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPelZEMW02TzdsZ2E1dy0yWlZCdHI1d0U2WC1wYnF4Y0w3WTNGT3RQdWFfb3lBX1BMU1g0N3BYWDBkX1U5RnBwQzVEZFNlb2JneGVOVkQwVVpZRU4xMWtEcEduQ3MzMEFFNW5TY3FhdExLUzR6VDRVUXUxOFFsclQwOU1qWWpFTXBvUE1CQ0Q3bGl4aE9ZeXd3cEh4VXdra19YLWF2N0sxYWZCQVJBS0Q0eUg3SEJ3Zw?oc=5"
+            }
+          ],
+          "summary": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "23f5819a0a9144cf",
+          "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
+          "source": "Bloomberg.com",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T10:31:07.000Z",
+          "snippet": "US Suspends Hormuz Transit Support as Iran Conflict Reignites Bloomberg.com",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "cf8b5a17c2c9cf9a",
+          "cluster_id": "2a657687cec4",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5"
+            }
+          ],
+          "summary": "US Suspends Hormuz Transit Support as Iran Conflict Reignites Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "ba971f516a83c7d3",
+          "title": "US Launches Missile and Drone Strikes in Iran, Trump Says",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5",
+          "source": "Bloomberg.com",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T10:18:37.000Z",
+          "snippet": "US Launches Missile and Drone Strikes in Iran, Trump Says Bloomberg.com",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "7902c034b6a6dc74",
+          "cluster_id": "26d74c202702",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5"
+            }
+          ],
+          "summary": "US Launches Missile and Drone Strikes in Iran, Trump Says Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "8a91c9ec4661db13",
+          "title": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmExb2JaSDZueC1iOE5idGRfTHF3SGJlUTBFa0lSOGFiUGRDQVV1N2dyTXlrSnlkd052Qm5EeXJVQmJUUWh4QVlEbEtYcE8xVGtwdlBuci1VeUlnTXM2VW5STUFmWE1GQ0hudHhPSktlQU15TW9nMUZmbVVWTEVyRFVHMHVxSTJtWDc1aXpzSmNGbDRiVnZGQ3c2d0wwX3hvNzg0TFlMUENiU18yTWpBQg?oc=5",
+          "source": "Bloomberg.com",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T10:48:30.000Z",
+          "snippet": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War Bloomberg.com",
+          "score": 17,
+          "flags": [],
+          "tone": "negative",
+          "content_hash": "89cce0abba6979aa",
+          "cluster_id": "76e4d32c593c",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmExb2JaSDZueC1iOE5idGRfTHF3SGJlUTBFa0lSOGFiUGRDQVV1N2dyTXlrSnlkd052Qm5EeXJVQmJUUWh4QVlEbEtYcE8xVGtwdlBuci1VeUlnTXM2VW5STUFmWE1GQ0hudHhPSktlQU15TW9nMUZmbVVWTEVyRFVHMHVxSTJtWDc1aXpzSmNGbDRiVnZGQ3c2d0wwX3hvNzg0TFlMUENiU18yTWpBQg?oc=5"
+            }
+          ],
+          "summary": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "eca97d49456d2eaa",
+          "title": "Modi Calls for Energy Security Measures as Iran War Flares Up",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUNaU2psOEx4N0dsMmFjbVVzTkpaRkZWWjJDRDJPbEVIUmI0djAxajljVTllN21pZW1BU2pEUWpCNlFrdXVfVmpkbDl2VEJQcXc1MGRiZ0plaWoySEFPUUo3Wm1qdmpQekpYUjdyU0pyVk9rcTB5a2xORnByZ2RkVGktanE3dWxkclRRMWNkeGNkSmNHdHRhSE9nSHRqNTZPMGJyTkVZcGpKeXl5V1pISUpR?oc=5",
+          "source": "Bloomberg.com",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T10:35:15.000Z",
+          "snippet": "Modi Calls for Energy Security Measures as Iran War Flares Up Bloomberg.com",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "1975732f462dfee8",
+          "cluster_id": "e81ad18425f4",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUNaU2psOEx4N0dsMmFjbVVzTkpaRkZWWjJDRDJPbEVIUmI0djAxajljVTllN21pZW1BU2pEUWpCNlFrdXVfVmpkbDl2VEJQcXc1MGRiZ0plaWoySEFPUUo3Wm1qdmpQekpYUjdyU0pyVk9rcTB5a2xORnByZ2RkVGktanE3dWxkclRRMWNkeGNkSmNHdHRhSE9nSHRqNTZPMGJyTkVZcGpKeXl5V1pISUpR?oc=5"
+            }
+          ],
+          "summary": "Modi Calls for Energy Security Measures as Iran War Flares Up Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "03c4317def839d0f",
+          "title": "QatarEnergy Suspends Port Operations After Iranian Threat",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3BEdjBCbXpka0oyQ1U5VnZDaVltVTZQdmtxZUItaml0Yklvczl5cjZib0FWUHhQSlBwWjl3Z0tYRG1OZXRreUpOcUFpX3BYdFZPUjdDX1QyNXRvQ29NQnpHVHc4Wk9JZWJDTTR3NkR0ajhKQ2hyeU1iZk8wWW1wYnV5Yk5odnBYbHBwZ1hsTmNGeXZhVjhzeWUzYlpwUHUzM09Xd3R5dU9kV0Zh?oc=5",
+          "source": "Bloomberg.com",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T09:06:58.000Z",
+          "snippet": "QatarEnergy Suspends Port Operations After Iranian Threat Bloomberg.com",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "8aff5908fe1e61a9",
+          "cluster_id": "5e3ce8149d7e",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3BEdjBCbXpka0oyQ1U5VnZDaVltVTZQdmtxZUItaml0Yklvczl5cjZib0FWUHhQSlBwWjl3Z0tYRG1OZXRreUpOcUFpX3BYdFZPUjdDX1QyNXRvQ29NQnpHVHc4Wk9JZWJDTTR3NkR0ajhKQ2hyeU1iZk8wWW1wYnV5Yk5odnBYbHBwZ1hsTmNGeXZhVjhzeWUzYlpwUHUzM09Xd3R5dU9kV0Zh?oc=5"
+            }
+          ],
+          "summary": "QatarEnergy Suspends Port Operations After Iranian Threat Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "209e99ae7c45f417",
+          "title": "David W. Brown, RV World Inc: Profile and Biography",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kaDZQejJ1SU9ScW9CZGw0SWg1cjBIcGtpSzZwWEFLaHc0YWkxYnNRbktzVGY2cVY2REpvcnlNeFlwSGNiTWRvazVKZF9LWkdIWHhTU2tSbExjT0dBTHc?oc=5",
+          "source": "Bloomberg",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T09:02:03.000Z",
+          "snippet": "David W. Brown, RV World Inc: Profile and Biography Bloomberg",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "e8f7daff3185a233",
+          "cluster_id": "4059d551eba6",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kaDZQejJ1SU9ScW9CZGw0SWg1cjBIcGtpSzZwWEFLaHc0YWkxYnNRbktzVGY2cVY2REpvcnlNeFlwSGNiTWRvazVKZF9LWkdIWHhTU2tSbExjT0dBTHc?oc=5"
+            }
+          ],
+          "summary": "David W. Brown, RV World Inc: Profile and Biography Bloomberg…",
+          "status": "NEW"
+        },
+        {
+          "id": "00a5076cbe8ddd01",
+          "title": "Peter Coolen, Wepublic BV: Profile and Biography",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15MXd0MDJzZjhQbUx5eFFpMzlSd0tJZ2R6ZjhwSHJ5ZmtWdXRGaHExcnhIUTQ1U3V6QW5DSC1DdXMzTjdQc0JUaWtQbHNxNzZrREJ6Mk8zWFdyek1QMFE?oc=5",
+          "source": "Bloomberg",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T09:08:42.000Z",
+          "snippet": "Peter Coolen, Wepublic BV: Profile and Biography Bloomberg",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "15d245d7c784ea00",
+          "cluster_id": "37cda77c8e6c",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15MXd0MDJzZjhQbUx5eFFpMzlSd0tJZ2R6ZjhwSHJ5ZmtWdXRGaHExcnhIUTQ1U3V6QW5DSC1DdXMzTjdQc0JUaWtQbHNxNzZrREJ6Mk8zWFdyek1QMFE?oc=5"
+            }
+          ],
+          "summary": "Peter Coolen, Wepublic BV: Profile and Biography Bloomberg…",
+          "status": "NEW"
+        },
+        {
+          "id": "5f6cc23435e1e2c5",
+          "title": "Charting the Global Economy: Cuba Pressure Campaign Crests",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVHJTZFhYTDhnVlBVb29UT2FRcW5xNEhNMmpmNWlrbW5ib1hUYVB5V01tQzMwQm9RRzNnakEwSC01S09qUnF1TDczMl9WS1BoSGFuZ3l3OHRXYnpKUDJTLVdZWHg5ZGlWdy1Hbjl6UWVtX0NLNDhpdXBzeUNxSkdyZkRpZDF3Q0ZhNWdCcmx3Z0ZPR2tsX0szYXd6MEJqNlZhZHBNbEN5Vmp2c0dR?oc=5",
+          "source": "Bloomberg.com",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T10:00:00.000Z",
+          "snippet": "Charting the Global Economy: Cuba Pressure Campaign Crests Bloomberg.com",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "8a59d691235cc921",
+          "cluster_id": "04e486b708f4",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVHJTZFhYTDhnVlBVb29UT2FRcW5xNEhNMmpmNWlrbW5ib1hUYVB5V01tQzMwQm9RRzNnakEwSC01S09qUnF1TDczMl9WS1BoSGFuZ3l3OHRXYnpKUDJTLVdZWHg5ZGlWdy1Hbjl6UWVtX0NLNDhpdXBzeUNxSkdyZkRpZDF3Q0ZhNWdCcmx3Z0ZPR2tsX0szYXd6MEJqNlZhZHBNbEN5Vmp2c0dR?oc=5"
+            }
+          ],
+          "summary": "Charting the Global Economy: Cuba Pressure Campaign Crests Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "59793bcb3b9ba8b5",
+          "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T09:16:02.000Z",
+          "snippet": "North Korean economy supported by Russia and China ties, but gains are uneven Reuters",
+          "score": 17,
+          "flags": [],
+          "tone": "positive",
+          "content_hash": "d8cc7176911cc7a7",
+          "cluster_id": "7deaed83bbe3",
+          "duplicate_count": 4,
+          "also_in": [
+            "Reuters",
+            "Internazionale"
+          ],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5"
+            },
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5"
+            },
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGRMTGp1empxeVZVYVJTZG9oNWdZbHdvdDh4YnZjdmJBRFpvRUhDOEFhUVNQeF9LQVZiYlZFODdJc3lUaXc5NTZja1ZlS29qMnpjUkh6LUF1LU82aWdpdDlndmRmRTYtT1AzUVFMdWVDWnpmdUtVOUVpRjF2blpMSFVZdTdnaEYzYjlhZ0ZTZmNSZm9yZGpPWmV3VktBdG0wTWI5Y0czMWwwTG0zWG8tR1JYMkdMUUFoSTJJ?oc=5"
+            },
+            {
+              "source": "Internazionale",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUGwyMV9MNk1mTFZRa2hzeEtVdFowS2pFSXZGX0hqZWNLcnNqeFFzVTZQWVJjWGtWVkRQbjdiSjBhTzBlaGpTOWxQc2JLR01rYWpyM1RfTEZYVF92WHY0anFjaDZFek5NZTRsV1l4aUxWTkd4RThHSXB4ZkNDUGxWR2xwVHoxcWk3b2dqT2FuNDA0T1BZS1oxNlJMcVJqWXV4eTNpb0FzTVAzVkxDaktwR0V0MkRXODVsNWhOWWRkSVRfcGJ5UUJBdnpfS3pzUnBKMU4wNzJfRQ?oc=5"
+            }
+          ],
+          "summary": "North Korean economy supported by Russia and China ties, but gains are uneven Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "9b87e944391c10e2",
+          "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T11:26:54.000Z",
+          "snippet": "US, Israel strike Iran in major escalation of 10-month-old war Reuters",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "60deb6a03fd28165",
+          "cluster_id": "d4fb32a92d87",
+          "duplicate_count": 2,
+          "also_in": [
+            "Reuters"
+          ],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
+            },
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
+            }
+          ],
+          "summary": "US, Israel strike Iran in major escalation of 10-month-old war Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "34d8c27c2329a85b",
+          "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T09:14:16.000Z",
+          "snippet": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "51b37edbc9102b04",
+          "cluster_id": "8adee5d7d5e4",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5"
+            }
+          ],
+          "summary": "With strikes on Cuba and Iran Trump looks past risks to his legacy Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "510ff48943af2d32",
+          "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T09:12:07.000Z",
+          "snippet": "US Embassy in Riyadh is hit, no casualties, WSJ reports Reuters",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "2ba5f547b79f68d9",
+          "cluster_id": "cf769cd8f846",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5"
+            }
+          ],
+          "summary": "US Embassy in Riyadh is hit, no casualties, WSJ reports Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "b368397620a0a41e",
+          "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T11:16:31.000Z",
+          "snippet": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities Reuters",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "089fd85e1ef6f0c9",
+          "cluster_id": "0184de6a6d46",
+          "duplicate_count": 4,
+          "also_in": [
+            "Reuters",
+            "Modern Diplomacy",
+            "The Straits Times"
+          ],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5"
+            },
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5"
+            },
+            {
+              "source": "Modern Diplomacy",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWNBM3hQekZBMGlrUVFBMlZJTTh4MFZubndocGlOdGZaSHk4UUlHNF9wa2lncGd2N2VxaU9LVy1mRFZKSUZPcXhTTnpLTVlDbVp5emlnWXBPZUhwUEliVTVERFVtRGhselFJdHpKWlJkZFE4WlZmTmY2bUlBUXd0NGlGbFRESjlMNGNtaTNmQkRjVjE0aVFiQlQxMkVBRS1ic05QSnlCZ0wwTkpZMEZEbll5S212SXpFdGlEWk9R?oc=5"
+            },
+            {
+              "source": "The Straits Times",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1lsSFRSUEZxdzhOSm1SaUVRdkkyR2pDYTZIaHJ0VE5IWmhHaHhacDg0RkpyYmFST3lXV185a0o3MzVNcDh6cHcwb053bnJIeVhxcTE5MDczSWNFUzczRlBnaXFSelhHY1RITE9IWGh0WUdJeGN3YUZ5S244M1BIU3BReWRrSmlwLVJrV09QNmRySFB0LW5WcUFxR1JQYXAwNnBPeC04WDk4eGFtdWY4SjJFMi1aTGFVRE1PRTlXS2xGUQ?oc=5"
+            }
+          ],
+          "summary": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "487528cdf1e322b4",
+          "title": "Reaction to renewed US and Israeli strikes on Iran",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T11:01:43.000Z",
+          "snippet": "Reaction to renewed US and Israeli strikes on Iran Reuters",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "52ca7e4df6bea9b8",
+          "cluster_id": "56b251f97ec6",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5"
+            }
+          ],
+          "summary": "Reaction to renewed US and Israeli strikes on Iran Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "12f26b9bedde92b6",
+          "title": "Peter Greig, Greco Developments Ltd: Profile and Biography",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYMS1OVER6MXR0RF9BaGNaQ2dJZnU4SjVIU3JkZFJMNUtVVDM0Tml6SjJLY1d4Q2J4RUN3Ni1QLUE2QlBjbHBhLWc0TG9IOXd5NFRtMUk5SEFOZ0d0WktZbzdPRXpKM2Z5UUd2Y0FfVQ?oc=5",
+          "source": "Bloomberg.com",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T01:37:59.000Z",
+          "snippet": "Peter Greig, Greco Developments Ltd: Profile and Biography Bloomberg.com",
+          "score": 16.6,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "69e8f17a5873a9a3",
+          "cluster_id": "c996a00f5081",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYMS1OVER6MXR0RF9BaGNaQ2dJZnU4SjVIU3JkZFJMNUtVVDM0Tml6SjJLY1d4Q2J4RUN3Ni1QLUE2QlBjbHBhLWc0TG9IOXd5NFRtMUk5SEFOZ0d0WktZbzdPRXpKM2Z5UUd2Y0FfVQ?oc=5"
+            }
+          ],
+          "summary": "Peter Greig, Greco Developments Ltd: Profile and Biography Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "22b6086cb45719e9",
+          "title": "Lagarde enters 2027 with inflation still far from ECB’s 2% goal",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUhpX0loSDdDck9zUjdqd0Q4aXhhZnVTNWt4WGdzVHJmX1o2LTQ5dUlCV2dlcldzaVYyX0JvNjBhcE5tNUxVdTUzenJCd0tJcXk0aHBCVFRUWEJrOFNxa0lHeVVNemNrdkxMcHY5VVRzRGVZSHFGTlJtZjJxRUZyOFdlOU9EYlhiU3VPNFRzdkh1WVdIcjN1RGFTemh2QkJNZ1JyaTV5akhwc283QWxiampvT2c?oc=5",
+          "source": "Luxembourg Times",
+          "section": "global",
+          "subsection": "europe",
+          "geo": "europe",
+          "feedWeight": 5,
+          "published_at": "2027-01-01T17:00:00.000Z",
+          "snippet": "Lagarde enters 2027 with inflation still far from ECB’s 2% goal Luxembourg Times",
+          "score": 16.5,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "0e6380f1fed9cb3b",
+          "cluster_id": "bab04eb82767",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Luxembourg Times",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUhpX0loSDdDck9zUjdqd0Q4aXhhZnVTNWt4WGdzVHJmX1o2LTQ5dUlCV2dlcldzaVYyX0JvNjBhcE5tNUxVdTUzenJCd0tJcXk0aHBCVFRUWEJrOFNxa0lHeVVNemNrdkxMcHY5VVRzRGVZSHFGTlJtZjJxRUZyOFdlOU9EYlhiU3VPNFRzdkh1WVdIcjN1RGFTemh2QkJNZ1JyaTV5akhwc283QWxiampvT2c?oc=5"
+            }
+          ],
+          "summary": "Lagarde enters 2027 with inflation still far from ECB’s 2% goal Luxembourg Times…",
+          "status": "NEW"
+        },
+        {
+          "id": "1d59c02f5b459a5b",
+          "title": "Central Banks Are Buying Insurance. Debtors Will Pay the Premium",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNl9UczkyLTE0WXhPY25qSlZfVk95RG0yTTcyd0lYYWJTMk9TVFZMb1VYTEZjN3pkWEpfWXRkT3h4RGxiQkx6b3ZlTVZUeXA2M0JSSWJzbkYwczl1MmRQUE1hdDVtUnhZeFgwOHFsZXhOOUt3WnFVTkxDX05pb2ZERWgxN043MWR3N2J4Z3hTZ2dIT0tFRlJXZDdMWEpwUWs?oc=5",
+          "source": "Modern Diplomacy",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-01T14:39:51.000Z",
+          "snippet": "Central Banks Are Buying Insurance. Debtors Will Pay the Premium Modern Diplomacy",
+          "score": 16.1,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "42bb6c0c3bcc3e0f",
+          "cluster_id": "ba917a4816d8",
+          "duplicate_count": 2,
+          "also_in": [
+            "Modern Diplomacy"
+          ],
+          "all_links": [
+            {
+              "source": "Modern Diplomacy",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNl9UczkyLTE0WXhPY25qSlZfVk95RG0yTTcyd0lYYWJTMk9TVFZMb1VYTEZjN3pkWEpfWXRkT3h4RGxiQkx6b3ZlTVZUeXA2M0JSSWJzbkYwczl1MmRQUE1hdDVtUnhZeFgwOHFsZXhOOUt3WnFVTkxDX05pb2ZERWgxN043MWR3N2J4Z3hTZ2dIT0tFRlJXZDdMWEpwUWs?oc=5"
+            },
+            {
+              "source": "Modern Diplomacy",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNl9UczkyLTE0WXhPY25qSlZfVk95RG0yTTcyd0lYYWJTMk9TVFZMb1VYTEZjN3pkWEpfWXRkT3h4RGxiQkx6b3ZlTVZUeXA2M0JSSWJzbkYwczl1MmRQUE1hdDVtUnhZeFgwOHFsZXhOOUt3WnFVTkxDX05pb2ZERWgxN043MWR3N2J4Z3hTZ2dIT0tFRlJXZDdMWEpwUWs?oc=5"
+            }
+          ],
+          "summary": "Central Banks Are Buying Insurance. Debtors Will Pay the Premium Modern Diplomacy…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T18:40:52.750Z"
+        },
+        {
+          "id": "2f84fb8ceab49d8a",
+          "title": "AI Hacking, $30 Oil Collapse, Debt Ceiling Standoff: Wall Street's Five New Year 'Tail Risks'",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZHF4dUF5YWNMLWRhYkFaTWVaNHYzSVFBd2ZJVEU0N0RqYkZ0Q096MVQ5eThra1RNNHRSSXR0WnlPRVIwNEZnM3FnbFByTzBVNTRGV0drUjlJQVlDUFJQN3I2QTVlbHVCOUVNUC1KRlY4WU83SFE?oc=5",
+          "source": "BigGo Finance",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T02:35:00.000Z",
+          "snippet": "AI Hacking, $30 Oil Collapse, Debt Ceiling Standoff: Wall Street's Five New Year 'Tail Risks' BigGo Finance",
+          "score": 15.9,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "f65183921482d610",
+          "cluster_id": "f594e9cadd93",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBZHF4dUF5YWNMLWRhYkFaTWVaNHYzSVFBd2ZJVEU0N0RqYkZ0Q096MVQ5eThra1RNNHRSSXR0WnlPRVIwNEZnM3FnbFByTzBVNTRGV0drUjlJQVlDUFJQN3I2QTVlbHVCOUVNUC1KRlY4WU83SFE?oc=5"
+            }
+          ],
+          "summary": "AI Hacking, $30 Oil Collapse, Debt Ceiling Standoff: Wall Street's Five New Year 'Tail Risks' BigGo Finance…",
+          "status": "NEW"
+        },
+        {
+          "id": "d7a074d58a745944",
+          "title": "After India-EU FTA signing, focus shifts to investment pact and rules for investors",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVWNxSmxLSGZmdmNLYzFvTmZtT0liOWlUUXZqdTRWNHZLZXBHR1JjUmE2N2dlalB6REF1UXljU0VRV2JsNm9aNkhQOVpqT3Z6S1VjSlItYV9pLUVTMkZvSERnQXdhTG52VVZoazNrYmdQTkloX2lsNlBJV0dLN1NncXdZeElNMTNpajkxVGJUUmFFOE1VU2lnSy1IN24tVzN0bTVCdTlVNzJHdThiZ09wTE5SYi1RSmxKWHZGTjB3czhDSl84VHlROTY0aG13eVNHaU5aaTlkdEpDSnY2VmVzSE9oQXZaZFdSMWZSWXQ3MTZoS1JCZnfSAfsBQVVfeXFMTVdYR2JscGdCS3NjX3UwMGZ6UjhQOEhNSDdKTzBjT0VWck1iQW5WUlM2MmpndWVYeGhZQVJGQlNqU2xfel9pTzRCRko5QnBGT3FudDNGc3dVZW1fUkloUHhCZU5hZE9vZFN0WVJiWFpGc1NzMnppQ1ZmeVdINUFQY0NKS2lGYzJkbzFfbUZHVWt3eUlkQ3RrN1R6S2NZWHRDLTZrUDU3NGVVODdyV1dQYzRjOWtrTHVXdU42Q04wNE5XS3JGbnc0YWJfVENmVm1qVDktOFE2ajYxbkttN0l0STFyNjZjcXVOUUxJc082VjhEVFFSakw1MzJsbDg?oc=5",
+          "source": "The Economic Times",
+          "section": "global",
+          "subsection": "europe",
+          "geo": "europe",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T07:13:42.000Z",
+          "snippet": "After India-EU FTA signing, focus shifts to investment pact and rules for investors The Economic Times",
+          "score": 15.7,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "0efdb5d2dfe373b2",
+          "cluster_id": "b54a8c0818a2",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Economic Times",
+              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVWNxSmxLSGZmdmNLYzFvTmZtT0liOWlUUXZqdTRWNHZLZXBHR1JjUmE2N2dlalB6REF1UXljU0VRV2JsNm9aNkhQOVpqT3Z6S1VjSlItYV9pLUVTMkZvSERnQXdhTG52VVZoazNrYmdQTkloX2lsNlBJV0dLN1NncXdZeElNMTNpajkxVGJUUmFFOE1VU2lnSy1IN24tVzN0bTVCdTlVNzJHdThiZ09wTE5SYi1RSmxKWHZGTjB3czhDSl84VHlROTY0aG13eVNHaU5aaTlkdEpDSnY2VmVzSE9oQXZaZFdSMWZSWXQ3MTZoS1JCZnfSAfsBQVVfeXFMTVdYR2JscGdCS3NjX3UwMGZ6UjhQOEhNSDdKTzBjT0VWck1iQW5WUlM2MmpndWVYeGhZQVJGQlNqU2xfel9pTzRCRko5QnBGT3FudDNGc3dVZW1fUkloUHhCZU5hZE9vZFN0WVJiWFpGc1NzMnppQ1ZmeVdINUFQY0NKS2lGYzJkbzFfbUZHVWt3eUlkQ3RrN1R6S2NZWHRDLTZrUDU3NGVVODdyV1dQYzRjOWtrTHVXdU42Q04wNE5XS3JGbnc0YWJfVENmVm1qVDktOFE2ajYxbkttN0l0STFyNjZjcXVOUUxJc082VjhEVFFSakw1MzJsbDg?oc=5"
+            }
+          ],
+          "summary": "After India-EU FTA signing, focus shifts to investment pact and rules for investors The Economic Times…",
+          "status": "NEW"
+        },
+        {
+          "id": "d1d3bcc526b5c0b8",
+          "title": "Dieter Neller, Geiger GmbH: Profile and Biography",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oWkpBZXUzLXlWYU9KNUpIUDNqcnZnTnpWLXdYdHR6T01aaHY2MkFiLXEya2c0c0FzU3JMbV8zR3JIZUx0Q0RTMTREUXNMSWhESUZZcFVOXzYtbE9CRXc?oc=5",
+          "source": "Bloomberg",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T09:01:13.000Z",
+          "snippet": "Dieter Neller, Geiger GmbH: Profile and Biography Bloomberg",
+          "score": 15.5,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "5c5730b278f8430c",
+          "cluster_id": "e270b0898f0b",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oWkpBZXUzLXlWYU9KNUpIUDNqcnZnTnpWLXdYdHR6T01aaHY2MkFiLXEya2c0c0FzU3JMbV8zR3JIZUx0Q0RTMTREUXNMSWhESUZZcFVOXzYtbE9CRXc?oc=5"
+            }
+          ],
+          "summary": "Dieter Neller, Geiger GmbH: Profile and Biography Bloomberg…",
+          "status": "NEW"
+        },
+        {
+          "id": "61b35b9722117d55",
+          "title": "MHRE.PK",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFppcXhFZFo5ckxaUkJGZkdxRVJYaElDV2xQQUoxU3lMcXoyaHlBT2dYUGhvcWdjbHNoUUs5WngxdGJNTW1rWjRlSTdpbUNlbFBQUzRNcmZYbDl4bURYdjZteDZUdHFPYkhCelF1YnVZdzlfWmQxWXRyaDRmMlAtVV82bG90Zw?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T08:59:16.000Z",
+          "snippet": "MHRE.PK Reuters",
+          "score": 15.4,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "c6be3706789ca0ad",
+          "cluster_id": "202149b41b9a",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFppcXhFZFo5ckxaUkJGZkdxRVJYaElDV2xQQUoxU3lMcXoyaHlBT2dYUGhvcWdjbHNoUUs5WngxdGJNTW1rWjRlSTdpbUNlbFBQUzRNcmZYbDl4bURYdjZteDZUdHFPYkhCelF1YnVZdzlfWmQxWXRyaDRmMlAtVV82bG90Zw?oc=5"
+            }
+          ],
+          "summary": "MHRE.PK Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "3a47b64f6129b03d",
+          "title": "Trump: \"My Federal Reserve Chairman better not or he's FIRED!!\"",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPellJOFc3SDBNaWZiYVBZRFc2M19tVVlJdVo4NHBKMnd1MndCWmV0RVNLbGtEQTZOV0xzdThSZ0p2TnE3VnN1MjZTLWthVVpGOU9ZZENqcFhlNDFiNEFoWEM1VFAySGJOMWNlNlRzbDFRMU1rY3V1MG91ZEY3LTlwTEV6bUs5LWRTY1dKVktXYUl6VTB4U3VlS0FCejVCbktpSEw0OWZDSkZvZDMwVzhJV194c2dCdl83cEE?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T00:30:50.000Z",
+          "snippet": "Trump: \"My Federal Reserve Chairman better not or he's FIRED!!\" NewsBreak: Local News & Alerts",
+          "score": 15.3,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "5908f92939d9bd2f",
+          "cluster_id": "d1fcccb87089",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "NewsBreak: Local News & Alerts",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPellJOFc3SDBNaWZiYVBZRFc2M19tVVlJdVo4NHBKMnd1MndCWmV0RVNLbGtEQTZOV0xzdThSZ0p2TnE3VnN1MjZTLWthVVpGOU9ZZENqcFhlNDFiNEFoWEM1VFAySGJOMWNlNlRzbDFRMU1rY3V1MG91ZEY3LTlwTEV6bUs5LWRTY1dKVktXYUl6VTB4U3VlS0FCejVCbktpSEw0OWZDSkZvZDMwVzhJV194c2dCdl83cEE?oc=5"
+            }
+          ],
+          "summary": "Trump: \"My Federal Reserve Chairman better not or he's FIRED!!\" NewsBreak: Local News & Alerts…",
+          "status": "NEW"
+        },
+        {
+          "id": "b867c1be2e0d48ab",
+          "title": "China Tightens Oversight of Mini-App Commerce Platforms",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYU1vOEpEcDZZMkU3Z2FRUlkyZ2ItR0FyNUwzOHBEaWk5YmNiQjRNZVZnN2V1MW1nejNaRzdIemhWVFo5Y1FsUWRZOVk4ZDAyUHljOWpkS3ZCU1l3SWVHMS1PdkJuSkp2d2N2MEVEc0NIcjNibU9kOGNxQjZlcWNhSkFBLTVsMi1tTTNTdHFENG54Q0s0MVcwR29sVHFuTDFkVXJiWVA2a1otQQ?oc=5",
+          "source": "Bloomberg.com",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T08:21:01.000Z",
+          "snippet": "China Tightens Oversight of Mini-App Commerce Platforms Bloomberg.com",
+          "score": 15.2,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "b14765299a7b31d8",
+          "cluster_id": "a21fd9f59104",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYU1vOEpEcDZZMkU3Z2FRUlkyZ2ItR0FyNUwzOHBEaWk5YmNiQjRNZVZnN2V1MW1nejNaRzdIemhWVFo5Y1FsUWRZOVk4ZDAyUHljOWpkS3ZCU1l3SWVHMS1PdkJuSkp2d2N2MEVEc0NIcjNibU9kOGNxQjZlcWNhSkFBLTVsMi1tTTNTdHFENG54Q0s0MVcwR29sVHFuTDFkVXJiWVA2a1otQQ?oc=5"
+            }
+          ],
+          "summary": "China Tightens Oversight of Mini-App Commerce Platforms Bloomberg.com…",
+          "status": "NEW"
+        },
+        {
+          "id": "489f332c7fcc8d87",
+          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T08:31:56.000Z",
+          "snippet": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters",
+          "score": 15.2,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "4618f7ea00eadac2",
+          "cluster_id": "a77f866f1571",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5"
+            }
+          ],
+          "summary": "Renewed attacks on Iran put fresh upward pressure on oil prices Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "571079b603e43b53",
+          "title": "Indian federation 'deeply disappointed' by suspension",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHp0S3RhYjk2QzlFeDFMWktaaDhpOU1ZQlhSYWJUYTJpVi1tNXBoVzdpOF8tdkhZUDRXelpadF90ck9zN2dGVmY0SlIyV2lwdzlxMnpWWFA4WGJ5aFBTSlZmTFdtNUFWMVlMVGJodHowMktYd1QwMlNST3dUTnJsc3kxc2p3aDhTeGRSU0NGNng0NGxOanIyRU1pNzVJWDNZ?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T08:28:02.000Z",
+          "snippet": "Indian federation 'deeply disappointed' by suspension Reuters",
+          "score": 15.2,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "74f7fdc7a4ab8e44",
+          "cluster_id": "f772de8be45c",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHp0S3RhYjk2QzlFeDFMWktaaDhpOU1ZQlhSYWJUYTJpVi1tNXBoVzdpOF8tdkhZUDRXelpadF90ck9zN2dGVmY0SlIyV2lwdzlxMnpWWFA4WGJ5aFBTSlZmTFdtNUFWMVlMVGJodHowMktYd1QwMlNST3dUTnJsc3kxc2p3aDhTeGRSU0NGNng0NGxOanIyRU1pNzVJWDNZ?oc=5"
+            }
+          ],
+          "summary": "Indian federation 'deeply disappointed' by suspension Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "1b0e0c63e97c22b7",
+          "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T08:22:12.000Z",
+          "snippet": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports Reuters",
+          "score": 15.2,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "59af851077f2e62e",
+          "cluster_id": "a158ac5b6db5",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5"
+            }
+          ],
+          "summary": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "d04a671b1a3c9e55",
+          "title": "US-Israeli attacks raise question over fate of Iran’s new supreme leader",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+          "source": "Reuters",
+          "section": "global",
+          "subsection": "markets",
+          "geo": "global",
+          "feedWeight": 7,
+          "published_at": "2027-01-02T08:23:20.000Z",
+          "snippet": "US-Israeli attacks raise question over fate of Iran’s new supreme leader Reuters",
+          "score": 15.2,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "0b2ac222271e7f8c",
+          "cluster_id": "23e4366df448",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5"
+            }
+          ],
+          "summary": "US-Israeli attacks raise question over fate of Iran’s new supreme leader Reuters…",
+          "status": "NEW"
+        },
+        {
+          "id": "f05f9d291d57ba6f",
+          "title": "Wall Street Stocks Fall as Oil and Treasury Yields Surge",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTkg4WkdZV2VMbWhjcS02SEVHdmpsTEV3cjFBMkJOb0RDalR4RjV0bTczZEN2MGNlY2FPN1VzRXAwZERUZkYyeWZ5bzlJbHo1NjJiZ0dzQkVFcVEwOUI3TDVn?oc=5",
+          "source": "cwibc.co.id",
+          "section": "global",
+          "subsection": "us",
+          "geo": "us",
+          "feedWeight": 5,
+          "published_at": "2027-01-02T00:13:10.000Z",
+          "snippet": "Wall Street Stocks Fall as Oil and Treasury Yields Surge cwibc.co.id",
+          "score": 15.2,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "ea4d4bf169a08565",
+          "cluster_id": "15a4637ec93c",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "cwibc.co.id",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTkg4WkdZV2VMbWhjcS02SEVHdmpsTEV3cjFBMkJOb0RDalR4RjV0bTczZEN2MGNlY2FPN1VzRXAwZERUZkYyeWZ5bzlJbHo1NjJiZ0dzQkVFcVEwOUI3TDVn?oc=5"
+            }
+          ],
+          "summary": "Wall Street Stocks Fall as Oil and Treasury Yields Surge cwibc.co.id…",
+          "status": "NEW"
+        }
+      ]
+    },
+    "realestate": {
+      "title": "Real Estate Intelligence",
+      "stories": [
+        {
+          "id": "2067f3899d3df708",
+          "title": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVR2Y2NpYTJDNC1JMmhBVURkWmp1MWt3ZTBocUdwX3FDUkNkVFZBT1BzOTRnaTJfc29jU3RwcXNPZHYyT3dSa2xia0w0R2ZTMW9FVU1XOUJRZHZhanBSLXlrbXU0TEw0YTEzbEFoX0ZTckF4VkREdG4tMUFPRlJmb19VRXBnYkMzbGdzSmhsUUVfZkx0VHNheFczREV1c3diaEhqMFVCd1I5LU11T0FvZVZmUm5McnJBWUpCNU1LaWQ4dw?oc=5",
+          "source": "kalkine.ca",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-30T13:58:00.000Z",
+          "snippet": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure kalkine.ca",
+          "score": 36,
+          "flags": [
+            {
+              "id": "refi",
+              "label": "REFINANCING",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "dd20841bd016ae45",
+          "cluster_id": "6f626767c6b7",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVR2Y2NpYTJDNC1JMmhBVURkWmp1MWt3ZTBocUdwX3FDUkNkVFZBT1BzOTRnaTJfc29jU3RwcXNPZHYyT3dSa2xia0w0R2ZTMW9FVU1XOUJRZHZhanBSLXlrbXU0TEw0YTEzbEFoX0ZTckF4VkREdG4tMUFPRlJmb19VRXBnYkMzbGdzSmhsUUVfZkx0VHNheFczREV1c3diaEhqMFVCd1I5LU11T0FvZVZmUm5McnJBWUpCNU1LaWQ4dw?oc=5"
+            }
+          ],
+          "summary": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure kalkine.ca…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-30T18:12:44.022Z"
+        },
+        {
+          "id": "bf6172ed26f69d84",
+          "title": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOURxSGFRbUVnZDNPRmZkSWxqZnZKNm1NVHJCWlpuV1hCZ1ZzZG9odm9MSHpmdWVydWUwMi0zaGtxaGlyckcyU0JMQ3dyWG85WmI5T1JYNGM1dmFEaU14NWl5aEZUbDR2Z1dnRDU5SUxmWHFQbE9mRndTNHgtcFBLWjZLMFRpemxubndDZE55X3ZZOTRrSzJsVTAwcGxEdm4xaG9tTGQ5b2F0bTNsR1RBZGp6QmFybmtFQVQ3OXM4d3RNaDBVcUtjWDEweGhFdjJaRzlTV2ZQMlIxRHNBOVVXdWlVMmNOcGpXN1ZaRTJyZS1BLWpNWmN5YjcxemttajE3dV9UMnFMMHVyQQ?oc=5",
+          "source": "Kalkine Media",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T16:55:00.000Z",
+          "snippet": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings Kalkine Media",
+          "score": 35,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "e033d0d3f73273de",
+          "cluster_id": "086a0d1b1132",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Kalkine Media",
+              "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOURxSGFRbUVnZDNPRmZkSWxqZnZKNm1NVHJCWlpuV1hCZ1ZzZG9odm9MSHpmdWVydWUwMi0zaGtxaGlyckcyU0JMQ3dyWG85WmI5T1JYNGM1dmFEaU14NWl5aEZUbDR2Z1dnRDU5SUxmWHFQbE9mRndTNHgtcFBLWjZLMFRpemxubndDZE55X3ZZOTRrSzJsVTAwcGxEdm4xaG9tTGQ5b2F0bTNsR1RBZGp6QmFybmtFQVQ3OXM4d3RNaDBVcUtjWDEweGhFdjJaRzlTV2ZQMlIxRHNBOVVXdWlVMmNOcGpXN1ZaRTJyZS1BLWpNWmN5YjcxemttajE3dV9UMnFMMHVyQQ?oc=5"
+            }
+          ],
+          "summary": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings Kalkine Media…",
+          "status": "ONGOING",
+          "first_seen": "2027-01-01T13:29:52.140Z"
+        },
+        {
+          "id": "5fe6854a5e4ca01a",
+          "title": "Regional REIT’s Reduced Distribution Puts Debt Repair Ahead of Yield",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTl9DN3FlelY4MW93ZlhkejNKZWFRN1l3MmF6S3B1TERxcVlFdURLb0JDUjNPdF92MjFSR05pb3FRY2dQbmRIX3U2dkI2WTBPMk1rRUtTSWlrNFdrR2pjdmE4TWNiTVZwcWFZRU5iTDRubjM3U05fQzk4eW9Wbk82NlVZSkxxdFdNQ2pIeTlRR05HVXJGTmJ2SGk2OTF6Rm90TW1pbkE3UmNyVnVIOHBv?oc=5",
+          "source": "kalkine.co.uk",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2027-01-02T05:00:00.000Z",
+          "snippet": "Regional REIT’s Reduced Distribution Puts Debt Repair Ahead of Yield kalkine.co.uk",
+          "score": 31.8,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "3964c882b7b86216",
+          "cluster_id": "d5fbccb036d5",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "kalkine.co.uk",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTl9DN3FlelY4MW93ZlhkejNKZWFRN1l3MmF6S3B1TERxcVlFdURLb0JDUjNPdF92MjFSR05pb3FRY2dQbmRIX3U2dkI2WTBPMk1rRUtTSWlrNFdrR2pjdmE4TWNiTVZwcWFZRU5iTDRubjM3U05fQzk4eW9Wbk82NlVZSkxxdFdNQ2pIeTlRR05HVXJGTmJ2SGk2OTF6Rm90TW1pbkE3UmNyVnVIOHBv?oc=5"
+            }
+          ],
+          "summary": "Regional REIT’s Reduced Distribution Puts Debt Repair Ahead of Yield kalkine.co.uk…",
+          "status": "NEW"
+        },
+        {
+          "id": "0b41231c582f330b",
+          "title": "News | London & Regional offloads £25 million London offices",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWWxBVVV4Z3E4dmFVODFScFBjVy1nRnZEVHJXWnJ5NE9VQmlpSTFXdDJNOVlMclQ2U2R0dEhLeVotNzg2cUdabFc3Z0x2S0xYV0sxSDAxZ0tra19VNGh2T0N6cjZYbUpKWTN2S0M5N2prS2xuMmZRTlc4czdOZkVwWUx6NzFxbi01RE5yT2piQ2RwdnZIOTR3?oc=5",
+          "source": "CoStar",
+          "section": "realestate",
+          "subsection": "uk-transactions",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-30T18:17:26.000Z",
+          "snippet": "News | London & Regional offloads £25 million London offices CoStar",
+          "score": 31,
+          "flags": [
+            {
+              "id": "big-deal",
+              "label": "£20m+ DEAL",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "030bd5fd88528d27",
+          "cluster_id": "49b436b223a6",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "CoStar",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWWxBVVV4Z3E4dmFVODFScFBjVy1nRnZEVHJXWnJ5NE9VQmlpSTFXdDJNOVlMclQ2U2R0dEhLeVotNzg2cUdabFc3Z0x2S0xYV0sxSDAxZ0tra19VNGh2T0N6cjZYbUpKWTN2S0M5N2prS2xuMmZRTlc4czdOZkVwWUx6NzFxbi01RE5yT2piQ2RwdnZIOTR3?oc=5"
+            }
+          ],
+          "summary": "News | London & Regional offloads £25 million London offices CoStar…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-30T12:41:07.474Z"
+        },
+        {
+          "id": "92cde17e51d39527",
+          "title": "Medical Properties Trust Stock In Focus After Debt Refinance Extends Maturities To 2029",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTVVbkluRGZDQ0xyZlJiY181Y21jc0ZWV3BVYmt5aHNKWGRqWE1oVEdGT3pEYkM5VFV1NHgzcGtxaXBuVml0a0NxamFLYnU2X0l5Z1pwYTNUTXpid0pTYTRNMHdZZ0c2WE14eDQ2ZzJBeXFYYXZBSjdRdjFNRVl2VGE5ZFFKYWNNbW5oTWVoSDVqNUlNV1daMjNPdEg3WU8tbElRdC1QTG5wX1RaQzQ5YldELU1kWHFpNzR2MEt5Z0R5QmVNdXpHa2dyWFd3Z00tTGlteFN6RHZPMXPSAeABQVVfeXFMT3ptdTFpX1ZKUmVibXRuZllVRERvWHNOLXZMcXNBdGFycjAyNWM4Q0dsYjkwVFRMYjd6OElTa29HelRnaVZFNWh4WnRYcmU0MUU2R2FHNEI3ODQtM2lfT1VDTFFpdzJra0xMM2ZPUTVBXzZZSko5WkhtVDhwOEUzMDVGWU45UnZOLW1jbVVPcnh0WWpXM2ZXd2lPOUs3VElZS0R3MmJSQ3ZFZVF6X3NWTkY0N2UxMFdycjNGMWxMWFdYRHdaazJwV3pGblJlbEN3eDNXV0xqTHg2YlZiVEdSa0o?oc=5",
+          "source": "Simply Wall St",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T21:10:43.000Z",
+          "snippet": "Medical Properties Trust Stock In Focus After Debt Refinance Extends Maturities To 2029 Simply Wall St",
+          "score": 30.2,
+          "flags": [
+            {
+              "id": "refi",
+              "label": "REFINANCING",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "bf11c9034879ee84",
+          "cluster_id": "2963b41840cd",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcTVVbkluRGZDQ0xyZlJiY181Y21jc0ZWV3BVYmt5aHNKWGRqWE1oVEdGT3pEYkM5VFV1NHgzcGtxaXBuVml0a0NxamFLYnU2X0l5Z1pwYTNUTXpid0pTYTRNMHdZZ0c2WE14eDQ2ZzJBeXFYYXZBSjdRdjFNRVl2VGE5ZFFKYWNNbW5oTWVoSDVqNUlNV1daMjNPdEg3WU8tbElRdC1QTG5wX1RaQzQ5YldELU1kWHFpNzR2MEt5Z0R5QmVNdXpHa2dyWFd3Z00tTGlteFN6RHZPMXPSAeABQVVfeXFMT3ptdTFpX1ZKUmVibXRuZllVRERvWHNOLXZMcXNBdGFycjAyNWM4Q0dsYjkwVFRMYjd6OElTa29HelRnaVZFNWh4WnRYcmU0MUU2R2FHNEI3ODQtM2lfT1VDTFFpdzJra0xMM2ZPUTVBXzZZSko5WkhtVDhwOEUzMDVGWU45UnZOLW1jbVVPcnh0WWpXM2ZXd2lPOUs3VElZS0R3MmJSQ3ZFZVF6X3NWTkY0N2UxMFdycjNGMWxMWFdYRHdaazJwV3pGblJlbEN3eDNXV0xqTHg2YlZiVEdSa0o?oc=5"
+            }
+          ],
+          "summary": "Medical Properties Trust Stock In Focus After Debt Refinance Extends Maturities To 2029 Simply Wall St…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T22:28:13.241Z"
+        },
+        {
+          "id": "64758aa57265a58c",
+          "title": "News | Ottawa office-to-apartment conversion enters receivership as area vacancies rise",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOS0weWhPTGhlX0diRkR5ODAwckpMVGRzaVBRTF9wUFBxSXlBbWRsSGkwUVh0WHJlZWZnQ3ZrWTlzQjkzbjdHdGVTQ3hPMUNFNkQyd3VXSEhEdmNIaFBuLXpvTDR5SU11cWZPQ3JDMGVsNVRILUo4UkNHYmdOVWdnOFNZS0JKeFdSX21WTXhINlRZV2VnSm5NWVVtQXRKa3BraFBfaFdJR1hNbGhXS0E4bzRIXzB6ZkNNOVFXVXJ3?oc=5",
+          "source": "CoStar",
+          "section": "realestate",
+          "subsection": "uk-transactions",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-31T21:16:46.000Z",
+          "snippet": "News | Ottawa office-to-apartment conversion enters receivership as area vacancies rise CoStar",
+          "score": 22.2,
+          "flags": [
+            {
+              "id": "distress",
+              "label": "DISTRESS",
+              "tone": "negative"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "0d272f288b27054a",
+          "cluster_id": "ca2f61e48826",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "CoStar",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOS0weWhPTGhlX0diRkR5ODAwckpMVGRzaVBRTF9wUFBxSXlBbWRsSGkwUVh0WHJlZWZnQ3ZrWTlzQjkzbjdHdGVTQ3hPMUNFNkQyd3VXSEhEdmNIaFBuLXpvTDR5SU11cWZPQ3JDMGVsNVRILUo4UkNHYmdOVWdnOFNZS0JKeFdSX21WTXhINlRZV2VnSm5NWVVtQXRKa3BraFBfaFdJR1hNbGhXS0E4bzRIXzB6ZkNNOVFXVXJ3?oc=5"
+            }
+          ],
+          "summary": "News | Ottawa office-to-apartment conversion enters receivership as area vacancies rise CoStar…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T22:28:13.241Z"
+        },
+        {
+          "id": "585b44ba452327c8",
+          "title": "Get Into Real Estate the Easy Way: 7 Great REIT ETFs to Buy for 2027",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKYlJRcFVzSWw2akl1VWRjT3dQU3hKeFNVZWNpR1V2dzBXeUdoWmZGVnRBQk9BWFFMSUc3Q1hhQXRoZVZZYm9xNlI0ZUlqVWlwZTVUcDJaY01XUFdYTmNBTGZ3al9yS1hXQXhwQ3ZEYk9ZTVFQWW1WSg?oc=5",
+          "source": "US News Money",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-30T19:28:00.000Z",
+          "snippet": "Get Into Real Estate the Easy Way: 7 Great REIT ETFs to Buy for 2027 US News Money",
+          "score": 21,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "neutral",
+          "content_hash": "66b337ca6656fe36",
+          "cluster_id": "b15936adda61",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "US News Money",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKYlJRcFVzSWw2akl1VWRjT3dQU3hKeFNVZWNpR1V2dzBXeUdoWmZGVnRBQk9BWFFMSUc3Q1hhQXRoZVZZYm9xNlI0ZUlqVWlwZTVUcDJaY01XUFdYTmNBTGZ3al9yS1hXQXhwQ3ZEYk9ZTVFQWW1WSg?oc=5"
+            }
+          ],
+          "summary": "Get Into Real Estate the Easy Way: 7 Great REIT ETFs to Buy for 2027 US News Money…",
+          "status": "NEW"
+        },
+        {
+          "id": "2c256c5921b62224",
+          "title": "News | Pacific Oak REIT faces property sales, potential loss of Manhattan tower",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb3cwN2VzZk5ocjdNNkI5WjhJWTdDZDRITmtLRm5xbWFwOGduMUM3TXIxZ1RibHkta2I3ZjN2dUlKdzJVSzhKZnhWc0ZHYWVUa2E3Sl9QT0NjQzZoa2hqSzRtR3ZpQ29OeVdJMEhPSWdqNU5LcExJZkVBclVYUm9QTTRyV0pOUTlKQ3FtTW5aNl9rdURUM1N4V3pESlM1OFpBblVnbDVRb0w2enBvUG5xMUdB?oc=5",
+          "source": "CoStar",
+          "section": "realestate",
+          "subsection": "uk-transactions",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-30T22:38:18.000Z",
+          "snippet": "News | Pacific Oak REIT faces property sales, potential loss of Manhattan tower CoStar",
+          "score": 20,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "negative",
+          "content_hash": "a27351191ddd34ef",
+          "cluster_id": "ad2d3e281a76",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "CoStar",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb3cwN2VzZk5ocjdNNkI5WjhJWTdDZDRITmtLRm5xbWFwOGduMUM3TXIxZ1RibHkta2I3ZjN2dUlKdzJVSzhKZnhWc0ZHYWVUa2E3Sl9QT0NjQzZoa2hqSzRtR3ZpQ29OeVdJMEhPSWdqNU5LcExJZkVBclVYUm9QTTRyV0pOUTlKQ3FtTW5aNl9rdURUM1N4V3pESlM1OFpBblVnbDVRb0w2enBvUG5xMUdB?oc=5"
+            }
+          ],
+          "summary": "News | Pacific Oak REIT faces property sales, potential loss of Manhattan tower CoStar…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-30T22:39:52.166Z"
+        },
+        {
+          "id": "4d821e25b0640fa5",
+          "title": "RECI’s High Income Faces a Credit and NAV Test in European Property Debt",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ0dWTVhtYWlFZ3ZIMmdIRkRQRzl0NEp2aGI1YnM3dGtBX3I0a2JDb21GaTB3R0t0TW9CUklpNll0dVJXZ1Q2a21MejF3d1NfY29Dc1BtUnZqcjFnTTlpZHBqc19pVWtDWTF5dnhUb3JONUR1T0t1T3FMSWkzU21RQlQzRUFyek5IbUxoeUpKeHFsVDU5aE11Vk9oTHlMdHZDZFRDV3QtblVZSWI0Zk5lVlU4ak8?oc=5",
+          "source": "kalkine.co.uk",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2027-01-02T05:00:00.000Z",
+          "snippet": "RECI’s High Income Faces a Credit and NAV Test in European Property Debt kalkine.co.uk",
+          "score": 19.8,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "eefaa85fb38a337e",
+          "cluster_id": "0aafdef597a1",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "kalkine.co.uk",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ0dWTVhtYWlFZ3ZIMmdIRkRQRzl0NEp2aGI1YnM3dGtBX3I0a2JDb21GaTB3R0t0TW9CUklpNll0dVJXZ1Q2a21MejF3d1NfY29Dc1BtUnZqcjFnTTlpZHBqc19pVWtDWTF5dnhUb3JONUR1T0t1T3FMSWkzU21RQlQzRUFyek5IbUxoeUpKeHFsVDU5aE11Vk9oTHlMdHZDZFRDV3QtblVZSWI0Zk5lVlU4ak8?oc=5"
+            }
+          ],
+          "summary": "RECI’s High Income Faces a Credit and NAV Test in European Property Debt kalkine.co.uk…",
+          "status": "NEW"
+        },
+        {
+          "id": "3e8898dfd1c7ecf9",
+          "title": "News | Alberta investor enters Toronto office market with $63 million acquisition",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMmNqc1p2d0JpMEJHVVFiSlFmSU9Wd0ZVcmRQTjgzbWw2WGR0cWxhaktlaTRlb0RlMFd0RE8tR3ZCMmZ1bHFIcVctdk1jN0tXYWJXSDZ5MmZOYUJLZzU5cTBSYXNiMi1FbzZHRjVENUVQN1J0WnpMTFVXM3FqWGVmSjF6V3JPOHZzYzNodFZQTk1jVEVybC1hbEJ4dVl2ZXNveFhFRDFHS25vc1JldWlKNnZla3Q?oc=5",
+          "source": "CoStar",
+          "section": "realestate",
+          "subsection": "uk-transactions",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-31T20:30:44.000Z",
+          "snippet": "News | Alberta investor enters Toronto office market with $63 million acquisition CoStar",
+          "score": 19.1,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "84c89d026bf6282b",
+          "cluster_id": "8477ad042980",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "CoStar",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMmNqc1p2d0JpMEJHVVFiSlFmSU9Wd0ZVcmRQTjgzbWw2WGR0cWxhaktlaTRlb0RlMFd0RE8tR3ZCMmZ1bHFIcVctdk1jN0tXYWJXSDZ5MmZOYUJLZzU5cTBSYXNiMi1FbzZHRjVENUVQN1J0WnpMTFVXM3FqWGVmSjF6V3JPOHZzYzNodFZQTk1jVEVybC1hbEJ4dVl2ZXNveFhFRDFHS25vc1JldWlKNnZla3Q?oc=5"
+            }
+          ],
+          "summary": "News | Alberta investor enters Toronto office market with $63 million acquisition CoStar…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T22:28:13.241Z"
+        },
+        {
+          "id": "3c54c053ae122936",
+          "title": "How Might a Higher Interest Rate Backdrop Shape Melcor Developments' Lot Sales and Shareholder Payouts?",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU1ZfVGp1LXlZdWtPZjhwLWVSd0JuMUU4M2k5SEl3b1FvdEVjVElQbUMyTE1PRS12OHFPS1dLS0dUYl9JM1FzZ2cxQkJNQnFQZ1N3emg5azVHVDJKUFdTQ1JpdmswaG5BTm9vcGFpZk5wY3ppRHZmbzhuaUNsRVMzUHl4TTN4Skxpa2lENGhtcG5OV3pGM3VSTzVqX1V5VGhYTlROVUJjV1JDSU5BM2JBSnY0VE9rOWl4bFJrNHJWRzR5YVh6T1F5bE1mS3RpOEVxVjhJdVNZWnU?oc=5",
+          "source": "kalkine.ca",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T07:53:00.000Z",
+          "snippet": "How Might a Higher Interest Rate Backdrop Shape Melcor Developments' Lot Sales and Shareholder Payouts? kalkine.ca",
+          "score": 19,
+          "flags": [],
+          "tone": "negative",
+          "content_hash": "0a50f055cd0eb744",
+          "cluster_id": "51a05bc5e865",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "kalkine.ca",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU1ZfVGp1LXlZdWtPZjhwLWVSd0JuMUU4M2k5SEl3b1FvdEVjVElQbUMyTE1PRS12OHFPS1dLS0dUYl9JM1FzZ2cxQkJNQnFQZ1N3emg5azVHVDJKUFdTQ1JpdmswaG5BTm9vcGFpZk5wY3ppRHZmbzhuaUNsRVMzUHl4TTN4Skxpa2lENGhtcG5OV3pGM3VSTzVqX1V5VGhYTlROVUJjV1JDSU5BM2JBSnY0VE9rOWl4bFJrNHJWRzR5YVh6T1F5bE1mS3RpOEVxVjhJdVNZWnU?oc=5"
+            }
+          ],
+          "summary": "How Might a Higher Interest Rate Backdrop Shape Melcor Developments' Lot Sales and Shareholder Payouts?…",
+          "status": "NEW"
+        },
+        {
+          "id": "696b6f98ffb7d2bd",
+          "title": "SA listed property ends 2026 with uneven recovery as Reits outperform equities",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVHBzTGwyUmt1YWFDYTJMcUtKQmtVWnlaNjFka1NIMjlwdEx4Q3VjaUxMWE5BWjh0Z3ZQQkhlc3N2clhiZXNrT0I5UEF5N0NzS1ZRdGR0ejVuWTd0dk9ZQWdscUxYTDBCaEo4TWVJT0lWS3FNdzhpeVVSODNENG5femdUT3JzTjRla043V2Y0bFRoQUR0NjNSYko0eTBFaDJ5RTMyTXpzVzVFWU93OURFMDFCVGo1Qk11TmphX0k1Qmh2VlBEdG9VWGh3?oc=5",
+          "source": "Business Day",
+          "section": "realestate",
+          "subsection": "sa-cre",
+          "geo": "sa",
+          "feedWeight": 6,
+          "published_at": "2026-12-31T15:13:44.000Z",
+          "snippet": "SA listed property ends 2026 with uneven recovery as Reits outperform equities Business Day",
+          "score": 19,
+          "flags": [
+            {
+              "id": "reit",
+              "label": "REIT UPDATE",
+              "tone": "neutral"
+            }
+          ],
+          "tone": "positive",
+          "content_hash": "b1b4758982961ddf",
+          "cluster_id": "d6f3d02570dc",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "Business Day",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVHBzTGwyUmt1YWFDYTJMcUtKQmtVWnlaNjFka1NIMjlwdEx4Q3VjaUxMWE5BWjh0Z3ZQQkhlc3N2clhiZXNrT0I5UEF5N0NzS1ZRdGR0ejVuWTd0dk9ZQWdscUxYTDBCaEo4TWVJT0lWS3FNdzhpeVVSODNENG5femdUT3JzTjRla043V2Y0bFRoQUR0NjNSYko0eTBFaDJ5RTMyTXpzVzVFWU93OURFMDFCVGo1Qk11TmphX0k1Qmh2VlBEdG9VWGh3?oc=5"
+            }
+          ],
+          "summary": "SA listed property ends 2026 with uneven recovery as Reits outperform equities Business Day…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T18:20:56.815Z"
+        },
+        {
+          "id": "490b7a5f0e89363f",
+          "title": "Lendlease exits Italy as debt balloons towards $1bn",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNN2dKZ19Bc19oaWVNYklNNVpMaXF2T1BzaF9pckY5TWYyNkd3LWdsWGVlb2E1UzdpenB2U0ZlZDJVbjZ5c3hpWmFMSlZEUFpZWUR4aHh0cFZ3U0k0SnloNEdTZmxHb0NoVl95bFFPalN3d0JSS0QwUzZNU016OW5uejNmQzdUOGd4SkVQVE9fV1lBOVdZZ2NyaWlodko1RU9rRFZLNkY1cGFxN0hIM0pCVlFZZWNORXljT3R0V3VTc1hOS2JXLXl3bGVuSWkzUF9rdU1hWmthTktSQTlJcWNKbVl2YjMyczZqcjBsbmx4R0FpV1c0NG9EbXVOalRUM2NDSkFiM21SU2Z5Zw?oc=5",
+          "source": "The Australian",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2026-12-31T05:47:00.000Z",
+          "snippet": "Lendlease exits Italy as debt balloons towards $1bn The Australian",
+          "score": 18,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "4f0ac9bda6d3d213",
+          "cluster_id": "acfacae43e77",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "The Australian",
+              "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNN2dKZ19Bc19oaWVNYklNNVpMaXF2T1BzaF9pckY5TWYyNkd3LWdsWGVlb2E1UzdpenB2U0ZlZDJVbjZ5c3hpWmFMSlZEUFpZWUR4aHh0cFZ3U0k0SnloNEdTZmxHb0NoVl95bFFPalN3d0JSS0QwUzZNU016OW5uejNmQzdUOGd4SkVQVE9fV1lBOVdZZ2NyaWlodko1RU9rRFZLNkY1cGFxN0hIM0pCVlFZZWNORXljT3R0V3VTc1hOS2JXLXl3bGVuSWkzUF9rdU1hWmthTktSQTlJcWNKbVl2YjMyczZqcjBsbmx4R0FpV1c0NG9EbXVOalRUM2NDSkFiM21SU2Z5Zw?oc=5"
+            }
+          ],
+          "summary": "Lendlease exits Italy as debt balloons towards $1bn The Australian…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T12:56:55.661Z"
+        },
+        {
+          "id": "a794cc92dcb3b678",
+          "title": "News | Financial firm signs office lease in Omaha, Nebraska",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX29PWmJSTmh4bV9VaXotaE1aTXI2SktjajFwNXdMNk1TUDZqeTZHLWNSWW9WVHFpQWZBTEZsR2RGdFRRbEdaX3RCeVhrQVNwdklZZlNWRFNWZzI0UDB4RlVxZ0pRYTJjMTVobklxS0ozNGNMMkdvZ0o4Q1FlM09qb3BmNC1ualNaNHo5QWN1dzVwZmxVSjNB?oc=5",
+          "source": "CoStar",
+          "section": "realestate",
+          "subsection": "uk-transactions",
+          "geo": "uk",
+          "feedWeight": 7,
+          "published_at": "2026-12-31T00:55:41.000Z",
+          "snippet": "News | Financial firm signs office lease in Omaha, Nebraska CoStar",
+          "score": 17,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "af5dddc1df05fc38",
+          "cluster_id": "f5a1d86d858e",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "CoStar",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX29PWmJSTmh4bV9VaXotaE1aTXI2SktjajFwNXdMNk1TUDZqeTZHLWNSWW9WVHFpQWZBTEZsR2RGdFRRbEdaX3RCeVhrQVNwdklZZlNWRFNWZzI0UDB4RlVxZ0pRYTJjMTVobklxS0ozNGNMMkdvZ0o4Q1FlM09qb3BmNC1ualNaNHo5QWN1dzVwZmxVSjNB?oc=5"
+            }
+          ],
+          "summary": "News | Financial firm signs office lease in Omaha, Nebraska CoStar…",
+          "status": "ONGOING",
+          "first_seen": "2026-12-31T12:56:55.661Z"
+        },
+        {
+          "id": "dfa3620279bc4071",
+          "title": "Limited payout machines: draft rules allow ten a site",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYUIxeXZZbEZEb0QwSnNVb0JraDF2cENMMDd6VzNZY0haWGRNR3N1WkF5cl9GTTFKZjAyT1RNVU1velpFQ0tMX2pwX3hNTTVhUnM1TFN2UmctYUd1Ulh6dEtmZVg1OV8xTGN3UHNtNnJWcDhKSXMzRFZSVjlXX0xOUWg0WHVCNF9QSFdhSGNqQUh6WFJxN05aS3NOOTdsQWtrR2dXak5VckltclpoU3Y3UXhwV0FYWWh6RkQyWDFHMTYtMUJBRzlIc1VkTG1fTGEzZVVnSlMyWUpJbm90all3RFM1OFdGYVFfLXNmZzlhUjk?oc=5",
+          "source": "businessnewssouthafrica.co.za",
+          "section": "realestate",
+          "subsection": "sa-cre",
+          "geo": "sa",
+          "feedWeight": 6,
+          "published_at": "2027-01-02T10:30:00.000Z",
+          "snippet": "Limited payout machines: draft rules allow ten a site businessnewssouthafrica.co.za",
+          "score": 16,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "31423dbaab33b814",
+          "cluster_id": "3aa6fb9bb204",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "businessnewssouthafrica.co.za",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYUIxeXZZbEZEb0QwSnNVb0JraDF2cENMMDd6VzNZY0haWGRNR3N1WkF5cl9GTTFKZjAyT1RNVU1velpFQ0tMX2pwX3hNTTVhUnM1TFN2UmctYUd1Ulh6dEtmZVg1OV8xTGN3UHNtNnJWcDhKSXMzRFZSVjlXX0xOUWg0WHVCNF9QSFdhSGNqQUh6WFJxN05aS3NOOTdsQWtrR2dXak5VckltclpoU3Y3UXhwV0FYWWh6RkQyWDFHMTYtMUJBRzlIc1VkTG1fTGEzZVVnSlMyWUpJbm90all3RFM1OFdGYVFfLXNmZzlhUjk?oc=5"
+            }
+          ],
+          "summary": "Limited payout machines: draft rules allow ten a site businessnewssouthafrica.co.za…",
+          "status": "NEW"
+        },
+        {
+          "id": "9532d930178c1ceb",
+          "title": "UPSA medical outreach moves to Greater Accra next week",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTlHRXV6SFd3RTZpZEh6UXZ6RVhSLVZaMHdUS3psSzZ3YzZFQmpuLWhILTRPdk9ROVZobFFIMDEzREVRc2lPVEYxQi1uS3B3ZFdiSlEwRUc5V0NHTGhleDFvSFFjcVlvVEgtUGlmeU5QdFQ4ZVZpOVBhTmxPMDBwWTVSdUppcUk?oc=5",
+          "source": "NewsGhana",
+          "section": "realestate",
+          "subsection": "sa-cre",
+          "geo": "sa",
+          "feedWeight": 6,
+          "published_at": "2027-01-02T09:53:47.000Z",
+          "snippet": "UPSA medical outreach moves to Greater Accra next week NewsGhana",
+          "score": 16,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "a1887bf1c011da1b",
+          "cluster_id": "68104f8e1478",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "NewsGhana",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTlHRXV6SFd3RTZpZEh6UXZ6RVhSLVZaMHdUS3psSzZ3YzZFQmpuLWhILTRPdk9ROVZobFFIMDEzREVRc2lPVEYxQi1uS3B3ZFdiSlEwRUc5V0NHTGhleDFvSFFjcVlvVEgtUGlmeU5QdFQ4ZVZpOVBhTmxPMDBwWTVSdUppcUk?oc=5"
+            }
+          ],
+          "summary": "UPSA medical outreach moves to Greater Accra next week NewsGhana…",
+          "status": "NEW"
+        },
+        {
+          "id": "614dcc5e896621a6",
+          "title": "Ivory Coast pledges 13th-month pay and higher minimum wage",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGlqRnZuTWdJYmNnY1ZibGtXVGkteDZwdlV5bElvTl9XS01SUXBHNFVWMGwyYmdMMEpNVkphU244T2JjS3JoMDFCTXZ2YVRvdWhtZTN1NmlSXzd5ejJNczd6S3VoUEstMHZ6WjdENmR6LWQ0NmZDazRyRmhmSVM0ZkdxODhKSVJZdUtzUQ?oc=5",
+          "source": "NewsGhana",
+          "section": "realestate",
+          "subsection": "sa-cre",
+          "geo": "sa",
+          "feedWeight": 6,
+          "published_at": "2027-01-02T09:51:42.000Z",
+          "snippet": "Ivory Coast pledges 13th-month pay and higher minimum wage NewsGhana",
+          "score": 16,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "b555c9d913161001",
+          "cluster_id": "b373591a8f08",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "NewsGhana",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGlqRnZuTWdJYmNnY1ZibGtXVGkteDZwdlV5bElvTl9XS01SUXBHNFVWMGwyYmdMMEpNVkphU244T2JjS3JoMDFCTXZ2YVRvdWhtZTN1NmlSXzd5ejJNczd6S3VoUEstMHZ6WjdENmR6LWQ0NmZDazRyRmhmSVM0ZkdxODhKSVJZdUtzUQ?oc=5"
+            }
+          ],
+          "summary": "Ivory Coast pledges 13th-month pay and higher minimum wage NewsGhana…",
+          "status": "NEW"
+        },
+        {
+          "id": "60c1f4810ac56889",
+          "title": "Kenya ends 2026 with inflation above central bank target",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVBjd2h3Zm5vaS1TNUFEeWduLTdIVkZiZmQ3SjM1NDN1RTNkNEJUODEtUklFNkVYazY0cFZuMk1XVnJHNWdCcExnNWZSaXhuS19YcGdjanJwMmxsNWo4WFRHRk4yWUs0MEE4M3UzWVFTQm40RlVJa1ItYmZBU0haRVNFNnNNWXJBcmc?oc=5",
+          "source": "NewsGhana",
+          "section": "realestate",
+          "subsection": "sa-cre",
+          "geo": "sa",
+          "feedWeight": 6,
+          "published_at": "2027-01-01T12:21:26.000Z",
+          "snippet": "Kenya ends 2026 with inflation above central bank target NewsGhana",
+          "score": 15.7,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "cbcfe52aea54c856",
+          "cluster_id": "17ebe64d04ec",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "NewsGhana",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVBjd2h3Zm5vaS1TNUFEeWduLTdIVkZiZmQ3SjM1NDN1RTNkNEJUODEtUklFNkVYazY0cFZuMk1XVnJHNWdCcExnNWZSaXhuS19YcGdjanJwMmxsNWo4WFRHRk4yWUs0MEE4M3UzWVFTQm40RlVJa1ItYmZBU0haRVNFNnNNWXJBcmc?oc=5"
+            }
+          ],
+          "summary": "Kenya ends 2026 with inflation above central bank target NewsGhana…",
+          "status": "NEW"
+        },
+        {
+          "id": "46a53b1ed2f338e6",
+          "title": "Novistra Capital - Cross-border investment banking",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95Zk1RYWxOUHBCQmdfZnNRU1lHZWJfMjlKb0UwRmhjMWJhOTZlLXFtcDdKTWcwZzRKZm96bXVQdWtxRjRVVUl2SVRXV2Q?oc=5",
+          "source": "yespress.io",
+          "section": "realestate",
+          "subsection": "uk-transactions",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2027-01-01T02:37:07.000Z",
+          "snippet": "Novistra Capital - Cross-border investment banking yespress.io",
+          "score": 15.6,
+          "flags": [],
+          "tone": "neutral",
+          "content_hash": "6c7f7160b85c7f89",
+          "cluster_id": "d604de2849b4",
+          "duplicate_count": 1,
+          "also_in": [],
+          "all_links": [
+            {
+              "source": "yespress.io",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95Zk1RYWxOUHBCQmdfZnNRU1lHZWJfMjlKb0UwRmhjMWJhOTZlLXFtcDdKTWcwZzRKZm96bXVQdWtxRjRVVUl2SVRXV2Q?oc=5"
+            }
+          ],
+          "summary": "Novistra Capital - Cross-border investment banking yespress.io…",
+          "status": "NEW"
+        },
+        {
+          "id": "e185ecac407a8558",
+          "title": "Starwood Property Trust (NYSE:STWD) Stock Bumped Up to Hold by Wall Street Zen",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1pUdTFpR2ZPaHcwdU9KWWEzNG1hN2RtSnFfYjZ5NnFwTmNEY2Q5Qmd3YWQ0ZEdxZ0hPVkNpZ3ZyNGRELWlmQ001dm5CUGlGWThDLUFkN1VxYjBIM19YMlpxMk1oWHROWjBnMWhMbFBGVTBZcFcwejdQMjliN1JHRDJNbzhrWlVUTzZZRFBYYko2dnRhcmRkd0Vva1N0NWpqcHpiRjdOMVA5UjlMZUNZUGZaa2VFa1Z6c1FQVXFKVXg1NFVTZ0xBU3VJa2t0VTJXRGRZSQ?oc=5",
+          "source": "MarketBeat",
+          "section": "realestate",
+          "subsection": "uk-debt",
+          "geo": "uk",
+          "feedWeight": 8,
+          "published_at": "2027-01-02T06:25:51.000Z",
+          "snippet": "Starwood Property Trust (NYSE:STWD) Stock Bumped Up to Hold by Wall Street Zen MarketBeat",
+          "score": 15.3,
+          "flags": [],
+          "tone": "positive",
+          "content_hash": "596c4e9fcba14dfc",
+          "cluster_id": "238ff73722f2",
+          "duplicate_count": 2,
+          "also_in": [
+            "Simply Wall St"
+          ],
+          "all_links": [
+            {
+              "source": "MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1pUdTFpR2ZPaHcwdU9KWWEzNG1hN2RtSnFfYjZ5NnFwTmNEY2Q5Qmd3YWQ0ZEdxZ0hPVkNpZ3ZyNGRELWlmQ001dm5CUGlGWThDLUFkN1VxYjBIM19YMlpxMk1oWHROWjBnMWhMbFBGVTBZcFcwejdQMjliN1JHRDJNbzhrWlVUTzZZRFBYYko2dnRhcmRkd0Vva1N0NWpqcHpiRjdOMVA5UjlMZUNZUGZaa2VFa1Z6c1FQVXFKVXg1NFVTZ0xBU3VJa2t0VTJXRGRZSQ?oc=5"
+            },
+            {
+              "source": "Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSExPYlVPQXZTclJBSlM3T3dWWnBVcHNiaWVLUGhwV1RYX3k2amlWN0JkWDZtTWQyclZVcXMzQXhrMVBEc2RxNUhTdzB1NENlRDVXYzB1ZXNTY0N2TkRPaGZueU41RDZFbEJ6VFZxd3R1ZF9nS0JuSVUxSWZSMm96emkzQVNscy1QZmRkSGJELTIxQQ?oc=5"
+            }
+          ],
+          "summary": "Starwood Property Trust (NYSE:STWD) Stock Bumped Up to Hold by Wall Street Zen MarketBeat…",
+          "status": "NEW"
+        }
+      ]
+    }
+  },
+  "markets": [
+    {
+      "key": "ftse100",
+      "label": "FTSE 100",
+      "symbol": "^FTSE",
+      "group": "index",
+      "price": 10960.29,
+      "prevClose": 10802.3,
+      "change": 157.9900000000016,
+      "pct": 1.46,
+      "currency": "GBP",
+      "asof": "2026-12-31T16:28:01.000Z",
+      "ok": true
+    },
+    {
+      "key": "ftse250",
+      "label": "FTSE 250",
+      "symbol": "^FTMC",
+      "group": "index",
+      "price": 24768,
+      "prevClose": 24541.1,
+      "change": 226.90000000000146,
+      "pct": 0.92,
+      "currency": "GBP",
+      "asof": "2026-12-31T16:28:01.000Z",
+      "ok": true
+    },
+    {
+      "key": "sp500",
+      "label": "S&P 500",
+      "symbol": "^GSPC",
+      "group": "index",
+      "price": 7265.61,
+      "prevClose": 7378.44,
+      "change": -112.82999999999993,
+      "pct": -1.53,
+      "currency": "USD",
+      "asof": "2026-12-31T21:30:26.000Z",
+      "ok": true
+    },
+    {
+      "key": "nasdaq",
+      "label": "Nasdaq Comp.",
+      "symbol": "^IXIC",
+      "group": "index",
+      "price": 24493.168,
+      "prevClose": 25028.96,
+      "change": -535.7919999999976,
+      "pct": -2.14,
+      "currency": "USD",
+      "asof": "2026-12-31T22:15:59.000Z",
+      "ok": true
+    },
+    {
+      "key": "dow",
+      "label": "Dow Jones",
+      "symbol": "^DJI",
+      "group": "index",
+      "price": 49520.78,
+      "prevClose": 50106.46,
+      "change": -585.6800000000003,
+      "pct": -1.17,
+      "currency": "USD",
+      "asof": "2026-12-31T21:30:41.000Z",
+      "ok": true
+    },
+    {
+      "key": "jse",
+      "label": "JSE All Share",
+      "symbol": "^J203.JO",
+      "group": "index",
+      "price": 111013.65,
+      "prevClose": 111711.5,
+      "change": -697.8500000000058,
+      "pct": -0.62,
+      "currency": "ZAR",
+      "asof": "2026-12-31T10:01:00.000Z",
+      "ok": true
+    },
+    {
+      "key": "gilt10",
+      "label": "UK 10y Gilt",
+      "symbol": "GB10YR.GB",
+      "group": "rate",
+      "ok": false,
+      "error": "HTTP 404",
+      "price": null,
+      "pct": null
+    },
+    {
+      "key": "ust10",
+      "label": "US 10y Treasury",
+      "symbol": "^TNX",
+      "group": "rate",
+      "price": 5.2,
+      "prevClose": 5.028,
+      "change": 0.1720000000000006,
+      "pct": 3.42,
+      "currency": "USD",
+      "asof": "2026-12-31T19:59:54.000Z",
+      "ok": true
+    },
+    {
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "symbol": "GBPUSD=X",
+      "group": "fx",
+      "price": 1.2677,
+      "prevClose": 1.2786,
+      "change": -0.01089999999999991,
+      "pct": -0.85,
+      "currency": "USD",
+      "asof": "2027-01-01T22:29:43.000Z",
+      "ok": true
+    },
+    {
+      "key": "gbpzar",
+      "label": "GBP/ZAR",
+      "symbol": "GBPZAR=X",
+      "group": "fx",
+      "price": 22.8345,
+      "prevClose": 22.6562,
+      "change": 0.17830000000000013,
+      "pct": 0.79,
+      "currency": "ZAR",
+      "asof": "2027-01-01T22:28:43.000Z",
+      "ok": true
+    },
+    {
+      "key": "usdzar",
+      "label": "USD/ZAR",
+      "symbol": "USDZAR=X",
+      "group": "fx",
+      "price": 18.0398,
+      "prevClose": 17.7089,
+      "change": 0.33089999999999975,
+      "pct": 1.87,
+      "currency": "ZAR",
+      "asof": "2027-01-01T21:59:37.000Z",
+      "ok": true
+    },
+    {
+      "key": "eurgbp",
+      "label": "EUR/GBP",
+      "symbol": "EURGBP=X",
+      "group": "fx",
+      "price": 0.8315,
+      "prevClose": 0.8367,
+      "change": -0.005199999999999982,
+      "pct": -0.62,
+      "currency": "GBP",
+      "asof": "2027-01-01T22:29:43.000Z",
+      "ok": true
+    },
+    {
+      "key": "brent",
+      "label": "Brent Crude",
+      "symbol": "BZ=F",
+      "group": "commodity",
+      "price": 90.26,
+      "prevClose": 90.15,
+      "change": 0.10999999999999943,
+      "pct": 0.12,
+      "currency": "USD",
+      "asof": "2026-12-31T21:59:50.000Z",
+      "ok": true
+    },
+    {
+      "key": "gold",
+      "label": "Gold",
+      "symbol": "GC=F",
+      "group": "commodity",
+      "price": 3588.9,
+      "prevClose": 3603.1,
+      "change": -14.199999999999818,
+      "pct": -0.39,
+      "currency": "USD",
+      "asof": "2026-12-31T21:59:55.000Z",
+      "ok": true
+    },
+    {
+      "key": "bitcoin",
+      "label": "Bitcoin",
+      "symbol": "BTC-USD",
+      "group": "crypto",
+      "price": 47091.03,
+      "prevClose": 48033.08,
+      "change": -942.0500000000029,
+      "pct": -1.96,
+      "currency": "USD",
+      "asof": "2027-01-02T12:01:23.000Z",
+      "ok": true
+    }
+  ],
+  "whatMattersToMe": {
+    "top5": [
+      {
+        "title": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure",
+        "summary": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure kalkine.ca…",
+        "source": "kalkine.ca",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVR2Y2NpYTJDNC1JMmhBVURkWmp1MWt3ZTBocUdwX3FDUkNkVFZBT1BzOTRnaTJfc29jU3RwcXNPZHYyT3dSa2xia0w0R2ZTMW9FVU1XOUJRZHZhanBSLXlrbXU0TEw0YTEzbEFoX0ZTckF4VkREdG4tMUFPRlJmb19VRXBnYkMzbGdzSmhsUUVfZkx0VHNheFczREV1c3diaEhqMFVCd1I5LU11T0FvZVZmUm5McnJBWUpCNU1LaWQ4dw?oc=5",
+        "tone": "neutral",
+        "flags": [
+          {
+            "id": "refi",
+            "label": "REFINANCING",
+            "tone": "neutral"
+          }
+        ],
+        "status": "ONGOING",
+        "section": "realestate",
+        "published_at": "2026-12-30T13:58:00.000Z",
+        "score": 36,
+        "also_in": []
+      },
+      {
+        "title": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings",
+        "summary": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings Kalkine Media…",
+        "source": "Kalkine Media",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOURxSGFRbUVnZDNPRmZkSWxqZnZKNm1NVHJCWlpuV1hCZ1ZzZG9odm9MSHpmdWVydWUwMi0zaGtxaGlyckcyU0JMQ3dyWG85WmI5T1JYNGM1dmFEaU14NWl5aEZUbDR2Z1dnRDU5SUxmWHFQbE9mRndTNHgtcFBLWjZLMFRpemxubndDZE55X3ZZOTRrSzJsVTAwcGxEdm4xaG9tTGQ5b2F0bTNsR1RBZGp6QmFybmtFQVQ3OXM4d3RNaDBVcUtjWDEweGhFdjJaRzlTV2ZQMlIxRHNBOVVXdWlVMmNOcGpXN1ZaRTJyZS1BLWpNWmN5YjcxemttajE3dV9UMnFMMHVyQQ?oc=5",
+        "tone": "neutral",
+        "flags": [
+          {
+            "id": "reit",
+            "label": "REIT UPDATE",
+            "tone": "neutral"
+          }
+        ],
+        "status": "ONGOING",
+        "section": "realestate",
+        "published_at": "2026-12-31T16:55:00.000Z",
+        "score": 35,
+        "also_in": []
+      },
+      {
+        "title": "Chinese court declares Evergrande onshore unit bankrupt",
+        "summary": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy…",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+        "tone": "negative",
+        "flags": [
+          {
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
+          }
+        ],
+        "status": "ONGOING",
+        "section": "uk",
+        "published_at": "2027-01-01T08:16:17.000Z",
+        "score": 32.1,
+        "also_in": []
+      },
+      {
+        "title": "Regional REIT’s Reduced Distribution Puts Debt Repair Ahead of Yield",
+        "summary": "Regional REIT’s Reduced Distribution Puts Debt Repair Ahead of Yield kalkine.co.uk…",
+        "source": "kalkine.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTl9DN3FlelY4MW93ZlhkejNKZWFRN1l3MmF6S3B1TERxcVlFdURLb0JDUjNPdF92MjFSR05pb3FRY2dQbmRIX3U2dkI2WTBPMk1rRUtTSWlrNFdrR2pjdmE4TWNiTVZwcWFZRU5iTDRubjM3U05fQzk4eW9Wbk82NlVZSkxxdFdNQ2pIeTlRR05HVXJGTmJ2SGk2OTF6Rm90TW1pbkE3UmNyVnVIOHBv?oc=5",
+        "tone": "neutral",
+        "flags": [
+          {
+            "id": "reit",
+            "label": "REIT UPDATE",
+            "tone": "neutral"
+          }
+        ],
+        "status": "NEW",
+        "section": "realestate",
+        "published_at": "2027-01-02T05:00:00.000Z",
+        "score": 31.8,
+        "also_in": []
+      },
+      {
+        "title": "News | London & Regional offloads £25 million London offices",
+        "summary": "News | London & Regional offloads £25 million London offices CoStar…",
+        "source": "CoStar",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWWxBVVV4Z3E4dmFVODFScFBjVy1nRnZEVHJXWnJ5NE9VQmlpSTFXdDJNOVlMclQ2U2R0dEhLeVotNzg2cUdabFc3Z0x2S0xYV0sxSDAxZ0tra19VNGh2T0N6cjZYbUpKWTN2S0M5N2prS2xuMmZRTlc4czdOZkVwWUx6NzFxbi01RE5yT2piQ2RwdnZIOTR3?oc=5",
+        "tone": "neutral",
+        "flags": [
+          {
+            "id": "big-deal",
+            "label": "£20m+ DEAL",
+            "tone": "neutral"
+          }
+        ],
+        "status": "ONGOING",
+        "section": "realestate",
+        "published_at": "2026-12-30T18:17:26.000Z",
+        "score": 31,
+        "also_in": []
+      }
+    ],
+    "creTop3": [
+      {
+        "title": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure",
+        "summary": "Commercial Real Estate Refinancing Risks Put Banks and Property Markets Under Pressure kalkine.ca…",
+        "source": "kalkine.ca",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVR2Y2NpYTJDNC1JMmhBVURkWmp1MWt3ZTBocUdwX3FDUkNkVFZBT1BzOTRnaTJfc29jU3RwcXNPZHYyT3dSa2xia0w0R2ZTMW9FVU1XOUJRZHZhanBSLXlrbXU0TEw0YTEzbEFoX0ZTckF4VkREdG4tMUFPRlJmb19VRXBnYkMzbGdzSmhsUUVfZkx0VHNheFczREV1c3diaEhqMFVCd1I5LU11T0FvZVZmUm5McnJBWUpCNU1LaWQ4dw?oc=5",
+        "tone": "neutral",
+        "flags": [
+          {
+            "id": "refi",
+            "label": "REFINANCING",
+            "tone": "neutral"
+          }
+        ],
+        "status": "ONGOING",
+        "section": "realestate",
+        "published_at": "2026-12-30T13:58:00.000Z",
+        "score": 36,
+        "also_in": []
+      },
+      {
+        "title": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings",
+        "summary": "SEGRO (LSE:SGRO) Eases On New Year's Eve As FTSE 100 Watchers Track Lease Income, Debt and the Valuation of Buildings Kalkine Media…",
+        "source": "Kalkine Media",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOURxSGFRbUVnZDNPRmZkSWxqZnZKNm1NVHJCWlpuV1hCZ1ZzZG9odm9MSHpmdWVydWUwMi0zaGtxaGlyckcyU0JMQ3dyWG85WmI5T1JYNGM1dmFEaU14NWl5aEZUbDR2Z1dnRDU5SUxmWHFQbE9mRndTNHgtcFBLWjZLMFRpemxubndDZE55X3ZZOTRrSzJsVTAwcGxEdm4xaG9tTGQ5b2F0bTNsR1RBZGp6QmFybmtFQVQ3OXM4d3RNaDBVcUtjWDEweGhFdjJaRzlTV2ZQMlIxRHNBOVVXdWlVMmNOcGpXN1ZaRTJyZS1BLWpNWmN5YjcxemttajE3dV9UMnFMMHVyQQ?oc=5",
+        "tone": "neutral",
+        "flags": [
+          {
+            "id": "reit",
+            "label": "REIT UPDATE",
+            "tone": "neutral"
+          }
+        ],
+        "status": "ONGOING",
+        "section": "realestate",
+        "published_at": "2026-12-31T16:55:00.000Z",
+        "score": 35,
+        "also_in": []
+      },
+      {
+        "title": "Chinese court declares Evergrande onshore unit bankrupt",
+        "summary": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy…",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+        "tone": "negative",
+        "flags": [
+          {
+            "id": "distress",
+            "label": "DISTRESS",
+            "tone": "negative"
+          }
+        ],
+        "status": "ONGOING",
+        "section": "uk",
+        "published_at": "2027-01-01T08:16:17.000Z",
+        "score": 32.1,
+        "also_in": []
+      }
+    ],
+    "implications": [
+      "US 10y treasury at 5.2 sets the global rate backdrop influencing cross-border capital into London offices.",
+      "8 refinancing/distress item(s) flagged today — watch for read-across to debt availability and office valuations.",
+      "5 sizeable transaction(s) flagged (£20m+) — pricing evidence for the investment market.",
+      "FTSE 100 up 1.46% — broad risk sentiment proxy for listed property.",
+      "GBP/USD at 1.2677 affects overseas-buyer appetite for London assets."
+    ],
+    "oneLiner": "Rates and refinancing remain the dominant swing factors for UK office values and debt availability."
+  },
+  "changes": {
+    "previousId": "2027-01-01-evening",
+    "addedCount": 72,
+    "carriedCount": 18,
+    "newHeadlines": [
+      {
+        "title": "Regional REIT’s Reduced Distribution Puts Debt Repair Ahead of Yield",
+        "source": "kalkine.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTl9DN3FlelY4MW93ZlhkejNKZWFRN1l3MmF6S3B1TERxcVlFdURLb0JDUjNPdF92MjFSR05pb3FRY2dQbmRIX3U2dkI2WTBPMk1rRUtTSWlrNFdrR2pjdmE4TWNiTVZwcWFZRU5iTDRubjM3U05fQzk4eW9Wbk82NlVZSkxxdFdNQ2pIeTlRR05HVXJGTmJ2SGk2OTF6Rm90TW1pbkE3UmNyVnVIOHBv?oc=5",
+        "flags": [
+          {
+            "id": "reit",
+            "label": "REIT UPDATE",
+            "tone": "neutral"
+          }
+        ]
+      },
+      {
+        "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - ABC News - Breaking News, Latest News and Videos",
+        "source": "Google News",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDdJOE0wdGVfTXpTUnR1OVRZMnRMaElZLUVMUW1SajNiYk1wV1J3Mm5XcUJIeWNHWWdvRE5ZR3B5VlpydXg4WXVXU3ZlTWZCYUNURFVMZE5ocDR6ZmlOOG93NVExVVNGNWVPNHl3ZDVRaFRHbXJqYUM1NDRqR2FidGJ5MFlJaUZ4RWowTHA0TjVjUENZOWlpX2NMTTlLMHhwR2xxdGRaOXFCY0pnSFZ5VmZHN3jSAboBQVVfeXFMTV9YTzk0SVlLYXhDRmE3M1B2VFQ2RG9rS2pIXzNtdUdaTmVEMXNON3JEYVpPT3ExbUNsSllsc3drdVBxWEp0Wm9SSE16eVY3ZkpuSkd4VkI0UzRhTHVFWkpmWmhWTkVEdUJBT0hPdElGaWpyeTk0ZFFVTU80THBJMDl2NTd2cmhZenpteFJzVWFkNnBTLUV3eno1N3FLV2NjMnVLaFRhWExxOVFGOTV6UFBEMlNfQ01wc0J3?oc=5",
+        "flags": []
+      },
+      {
+        "title": "US Board Of Governors Of The Federal Reserve System Issues Guidance On Examinations Of Insured Depository Institutions Prior To Membership As, Or Merger Resulting In, A State Member Bank",
+        "source": "Legal 500",
+        "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPeEZRS1VNTFA1MzN5TktpZE9jTFhYVFo3cWs0aTlFVEs4amVCUVR6RzFpUE1IVjFNcmNDLWxrNWVicmFudUQwR2hEOTdBblFSenM2bzdCXzJzUkpqZFhNcTFqeTVsNUQya3ZSZm9semtuQjNWTHlZTTBZa3p6MlQ1NTFGWEhqM2dTOVhFX3pnTG14QURERXVqcVRhYnBMRnBrWnV4ZnJSaG1weXd2Tk5NZ0VtLXhHWGtpMVhiSlR3RXVOU25ydjhpTEpCU0E3V1JwYkYyMVZYaFR5OWdSUFVwaFJnV0JIQmlvc0lEa2prS1d3dUpzdVppQmZiYnVhU3JIRWRzOUlGRk5KS2NJS0FSZkk0LW12ODZvVktKZUxUU1dhR0EyRG1wLXZPNzhWYjJNQTlDNUxtcE1BbXh6UEhERVk1Z19qVmR1ajF2Y1R6LWVCNnBNdk5vMU9DdlY4N3RBYUluekl6cnJpek85RXNNelJn?oc=5",
+        "flags": []
+      },
+      {
+        "title": "China's banks put more new money into bonds than loans as returns shrink",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmZCVGwzQXB1RlVIYm90S1REelZQcEdudTZqM3pjWGN5aG8xSnM2MnZiMzYxRVpvSE5Lakt0SV9PbXZIZWgxazhMV0ZOVnBJSTFxLXoteXo0TTJlRVVlN1RSbk93VkdsaUhmZkxUVDhpY2dVUDlOWjRKVEN3bmgxbnlERURVTms0QWhIVnhPR1d4ME50ZGhF?oc=5",
+        "flags": []
+      },
+      {
+        "title": "Get Into Real Estate the Easy Way: 7 Great REIT ETFs to Buy for 2027",
+        "source": "US News Money",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKYlJRcFVzSWw2akl1VWRjT3dQU3hKeFNVZWNpR1V2dzBXeUdoWmZGVnRBQk9BWFFMSUc3Q1hhQXRoZVZZYm9xNlI0ZUlqVWlwZTVUcDJaY01XUFdYTmNBTGZ3al9yS1hXQXhwQ3ZEYk9ZTVFQWW1WSg?oc=5",
+        "flags": [
+          {
+            "id": "reit",
+            "label": "REIT UPDATE",
+            "tone": "neutral"
+          }
+        ]
+      },
+      {
+        "title": "One killed, 12 injured by debris from air defence interception in Dubai, media office says",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5",
+        "flags": []
+      },
+      {
+        "title": "Inflation could hit 6pc, warns Bank of England",
+        "source": "The Telegraph",
+        "url": "https://www.telegraph.co.uk/business/2026/04/30/interest-rates-uk-bank-of-england-oil-prices-iran-war-ftse/",
+        "flags": []
+      },
+      {
+        "title": "Bank of England ‘flying blind’ on inflation",
+        "source": "The Telegraph",
+        "url": "https://www.telegraph.co.uk/business/2026/04/22/inflation-uk-iran-war-fuel-prices-trump-ftse-100-markets/",
+        "flags": []
+      }
+    ]
+  },
+  "allStoryIds": [
+    "2067f3899d3df708",
+    "bf6172ed26f69d84",
+    "9af213c80bcc0ec6",
+    "5fe6854a5e4ca01a",
+    "0b41231c582f330b",
+    "92cde17e51d39527",
+    "8dadbad7b7308e15",
+    "d15e3f459eb0ba47",
+    "7111253051f51d37",
+    "acb23f855a4374da",
+    "8faf73bb1eeffd4f",
+    "64758aa57265a58c",
+    "af428ae3a004d95a",
+    "6b9b56d5bfa385b8",
+    "86408fa66cc1e467",
+    "65370b326e233c71",
+    "789b6a39262070a4",
+    "50c4336563f5bffc",
+    "5764976aab02d377",
+    "b498d531f1915626",
+    "585b44ba452327c8",
+    "da6fff138b206a28",
+    "3707615aee6a0281",
+    "8e10909475f99426",
+    "3b414aaaea14e43d",
+    "e005c6e2c4506291",
+    "2c256c5921b62224",
+    "4d821e25b0640fa5",
+    "3e8898dfd1c7ecf9",
+    "f4f3d9554476faee",
+    "5a1f54b5109e083c",
+    "8c3091046919605e",
+    "3c54c053ae122936",
+    "696b6f98ffb7d2bd",
+    "2153aea51e96b6a0",
+    "c1cd827762a6fc50",
+    "6a7acf6dbc51dd0d",
+    "72ea05b3045998cc",
+    "46949ed4d4ca9d97",
+    "490b7a5f0e89363f",
+    "c27768402fb5c9b4",
+    "a9cea5503be570c7",
+    "201dc8e0b08d8149",
+    "46e6efb3c1ab0134",
+    "56ebddea64dc82a0",
+    "d7bdb738a6a4258c",
+    "8ffc6649a5eb3b39",
+    "23f5819a0a9144cf",
+    "ba971f516a83c7d3",
+    "8a91c9ec4661db13",
+    "eca97d49456d2eaa",
+    "03c4317def839d0f",
+    "209e99ae7c45f417",
+    "00a5076cbe8ddd01",
+    "5f6cc23435e1e2c5",
+    "59793bcb3b9ba8b5",
+    "9b87e944391c10e2",
+    "34d8c27c2329a85b",
+    "510ff48943af2d32",
+    "b368397620a0a41e",
+    "487528cdf1e322b4",
+    "00085588fa98a796",
+    "a794cc92dcb3b678",
+    "12f26b9bedde92b6",
+    "72ffd718b676db7d",
+    "22b6086cb45719e9",
+    "1d59c02f5b459a5b",
+    "4bbeb86f0a535106",
+    "c61786dbb891ab5c",
+    "8719dfe63616ad47",
+    "9aae9c72a89e1b0a",
+    "dfa3620279bc4071",
+    "9532d930178c1ceb",
+    "614dcc5e896621a6",
+    "2f84fb8ceab49d8a",
+    "b254ffdf25a648a8",
+    "d7a074d58a745944",
+    "60c1f4810ac56889",
+    "46a53b1ed2f338e6",
+    "d1d3bcc526b5c0b8",
+    "61b35b9722117d55",
+    "2df1699503066ba7",
+    "3a47b64f6129b03d",
+    "e185ecac407a8558",
+    "b867c1be2e0d48ab",
+    "489f332c7fcc8d87",
+    "571079b603e43b53",
+    "1b0e0c63e97c22b7",
+    "d04a671b1a3c9e55",
+    "f05f9d291d57ba6f"
+  ]
+}
